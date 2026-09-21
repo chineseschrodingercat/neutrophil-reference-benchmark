@@ -1,0 +1,19 @@
+gsm	sample	source_title	cells	features	RNA_features	ADT_features	symptom	barcode_unique	RNA_sum	ADT_sum	CD66b_present	CD15_present	CD16_present	CD14_present	CD193_present	CD3_present	CD19_present	CD56_present
+GSM8029950	carotid_5	carotid_5, GEX	2143	36884	36601	283	Symptomatic	True	19146949	4323347	True	True	True	True	True	True	True	True
+GSM8029952	carotid_7	carotid_7, GEX	4673	36884	36601	283	Asymptomatic	True	36121060	4767554	True	True	True	True	True	True	True	True
+GSM8029954	carotid_8	carotid_8, GEX	5912	36884	36601	283	Symptomatic	True	26960569	3663800	True	True	True	True	True	True	True	True
+GSM8029956	carotid_10	carotid_10, GEX	4368	36884	36601	283	Symptomatic	True	26790596	16923293	True	True	True	True	True	True	True	True
+GSM8029958	carotid_11	carotid_11, GEX	4473	36884	36601	283	Symptomatic	True	25104593	2912871	True	True	True	True	True	True	True	True
+GSM8029960	carotid_12	carotid_12, GEX	4657	36884	36601	283	Symptomatic	True	64562653	6487346	True	True	True	True	True	True	True	True
+GSM8029962	carotid_4	carotid_4, scRNA-seq	2715	36601	36601	0	Symptomatic	True	17421412	0	False	False	False	False	False	False	False	False
+GSM8029963	carotid_6	carotid_6, scRNA-seq	6691	36601	36601	0	Asymptomatic	True	62347836	0	False	False	False	False	False	False	False	False
+GSM8029964	carotid_9	carotid_9, scRNA-seq	5432	36601	36601	0	Symptomatic	True	46980427	0	False	False	False	False	False	False	False	False
+GSM8029965	carotid_13	carotid_13, scRNA-seq	3543	36601	36601	0	Symptomatic	True	13356212	0	False	False	False	False	False	False	False	False
+GSM8029966	carotid_14	carotid_14, scRNA-seq	4335	36601	36601	0	Symptomatic	True	52699020	0	False	False	False	False	False	False	False	False
+GSM8029967	carotid_15	carotid_15, scRNA-seq	5147	36601	36601	0	Asymptomatic	True	29668021	0	False	False	False	False	False	False	False	False
+GSM8029968	carotid_16	carotid_16, scRNA-seq	5648	36601	36601	0	Asymptomatic	True	37189747	0	False	False	False	False	False	False	False	False
+GSM8029969	carotid_17	carotid_17, scRNA-seq	6299	36601	36601	0	Asymptomatic	True	46032358	0	False	False	False	False	False	False	False	False
+GSM8029970	carotid_18	carotid_18, scRNA-seq	4843	36601	36601	0	Symptomatic	True	31749458	0	False	False	False	False	False	False	False	False
+GSM8029971	carotid_19	carotid_19, scRNA-seq	4937	36601	36601	0	Asymptomatic	True	31441655	0	False	False	False	False	False	False	False	False
+GSM8029972	carotid_20	carotid_20, scRNA-seq	2316	36601	36601	0	Asymptomatic	True	12674149	0	False	False	False	False	False	False	False	False
+GSM8029973	carotid_21	carotid_21, scRNA-seq	3810	36601	36601	0	Symptomatic	True	12262737	0	False	False	False	False	False	False	False	False

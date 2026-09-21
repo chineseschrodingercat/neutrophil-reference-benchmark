@@ -1,0 +1,94 @@
+{
+  "status": "selected_with_training_control_criterion",
+  "chosen_rule": "M4_anchor",
+  "candidate_definitions": {
+    "M2": {
+      "min_neut_hits": 2,
+      "min_anchor_hits": 0,
+      "monocyte_max_hits": 2,
+      "other_panel_max_hits": 1
+    },
+    "M3": {
+      "min_neut_hits": 3,
+      "min_anchor_hits": 0,
+      "monocyte_max_hits": 2,
+      "other_panel_max_hits": 1
+    },
+    "M3_no_mono": {
+      "min_neut_hits": 3,
+      "min_anchor_hits": 0,
+      "monocyte_max_hits": 0,
+      "other_panel_max_hits": 1
+    },
+    "M3_anchor": {
+      "min_neut_hits": 3,
+      "min_anchor_hits": 1,
+      "monocyte_max_hits": 2,
+      "other_panel_max_hits": 1
+    },
+    "M3_anchor_no_mono": {
+      "min_neut_hits": 3,
+      "min_anchor_hits": 1,
+      "monocyte_max_hits": 0,
+      "other_panel_max_hits": 1
+    },
+    "M4_anchor": {
+      "min_neut_hits": 4,
+      "min_anchor_hits": 1,
+      "monocyte_max_hits": 2,
+      "other_panel_max_hits": 1
+    },
+    "M4_anchor_no_mono": {
+      "min_neut_hits": 4,
+      "min_anchor_hits": 1,
+      "monocyte_max_hits": 0,
+      "other_panel_max_hits": 1
+    },
+    "M3_two_anchors": {
+      "min_neut_hits": 3,
+      "min_anchor_hits": 2,
+      "monocyte_max_hits": 2,
+      "other_panel_max_hits": 1
+    },
+    "M3_two_anchors_no_mono": {
+      "min_neut_hits": 3,
+      "min_anchor_hits": 2,
+      "monocyte_max_hits": 0,
+      "other_panel_max_hits": 1
+    }
+  },
+  "neutrophil_markers": [
+    "FCGR3B",
+    "CSF3R",
+    "CXCR2",
+    "CEACAM8",
+    "FPR1",
+    "LTF",
+    "MPO",
+    "ELANE",
+    "MMP8",
+    "MMP9"
+  ],
+  "anchor_markers": [
+    "FCGR3B",
+    "CSF3R",
+    "CXCR2",
+    "CEACAM8",
+    "LTF"
+  ],
+  "other_competitor_panels": [
+    "T",
+    "NK",
+    "B",
+    "epithelial",
+    "erythroid"
+  ],
+  "training_eligibility": "negative FPR <=1% overall and <=2% author monocyte/MoMacDC, worst-patient myeloid FPR <=5%; sorted NDN and LDN sensitivity each >=50%; highest minimum sensitivity wins",
+  "qc": "UMI>=300, detected_genes>=200, mitochondrial_pct<=20, same as Phase9",
+  "source_features_sha256": "9738be91704c36af5e2621a5efda028f922f8282fe96c7f099d93e82b6be6cfb",
+  "training_grid_sha256": "5cb1e865e6fae5fade8b96ef9f723ce8daac54a9af07fc8f03270bd846950964",
+  "heldout_controls_read_for_selection": false,
+  "chang_or_s2_read_for_selection": false,
+  "phase6_v2_read_for_selection": false,
+  "interpretation": "post-Phase9 control-derived identity recovery sensitivity analysis, not a revision of frozen Phase9/Phase6 rules"
+}

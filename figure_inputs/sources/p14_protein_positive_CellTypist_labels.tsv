@@ -1,0 +1,1379 @@
+dataset	sample	method	label	n
+kwok	kwok__CS01	CellTypist_Low	Classical monocytes	1627
+kwok	kwok__CS01	CellTypist_Low	Tcm/Naive helper T cells	54
+kwok	kwok__CS01	CellTypist_Low	Regulatory T cells	34
+kwok	kwok__CS01	CellTypist_Low	Monocytes	27
+kwok	kwok__CS01	CellTypist_Low	Transitional NK	9
+kwok	kwok__CS01	CellTypist_Low	Transitional B cells	4
+kwok	kwok__CS01	CellTypist_Low	Double-positive thymocytes	3
+kwok	kwok__CS01	CellTypist_Low	Trm cytotoxic T cells	3
+kwok	kwok__CS01	CellTypist_Low	Epithelial cells	3
+kwok	kwok__CS01	CellTypist_Low	MEMP	2
+kwok	kwok__CS01	CellTypist_Low	Myelocytes	2
+kwok	kwok__CS01	CellTypist_Low	NK cells	2
+kwok	kwok__CS01	CellTypist_Low	Follicular B cells	2
+kwok	kwok__CS01	CellTypist_Low	Memory B cells	2
+kwok	kwok__CS01	CellTypist_Low	Non-classical monocytes	1
+kwok	kwok__CS01	CellTypist_Low	Late erythroid	1
+kwok	kwok__CS01	CellTypist_Low	Granulocytes	1
+kwok	kwok__CS01	CellTypist_Low	Tem/Temra cytotoxic T cells	1
+kwok	kwok__CS01	CellTypist_Low	Intermediate macrophages	1
+kwok	kwok__CS01	CellTypist_Low	Alveolar macrophages	1
+kwok	kwok__CS01	CellTypist_Low	Plasma cells	1
+kwok	kwok__CS01	CellTypist_High	Monocytes	1777
+kwok	kwok__CS01	CellTypist_High	T cells	3
+kwok	kwok__CS01	CellTypist_High	Double-positive thymocytes	1
+kwok	kwok__CS02	CellTypist_Low	Classical monocytes	999
+kwok	kwok__CS02	CellTypist_Low	Tcm/Naive helper T cells	90
+kwok	kwok__CS02	CellTypist_Low	Regulatory T cells	28
+kwok	kwok__CS02	CellTypist_Low	Monocytes	8
+kwok	kwok__CS02	CellTypist_Low	Follicular B cells	5
+kwok	kwok__CS02	CellTypist_Low	Trm cytotoxic T cells	4
+kwok	kwok__CS02	CellTypist_Low	Transitional NK	3
+kwok	kwok__CS02	CellTypist_Low	Alveolar macrophages	3
+kwok	kwok__CS02	CellTypist_Low	MEMP	2
+kwok	kwok__CS02	CellTypist_Low	CD16+ NK cells	1
+kwok	kwok__CS02	CellTypist_Low	Late erythroid	1
+kwok	kwok__CS02	CellTypist_Low	NK cells	1
+kwok	kwok__CS02	CellTypist_High	Monocytes	1140
+kwok	kwok__CS02	CellTypist_High	ILC	2
+kwok	kwok__CS02	CellTypist_High	T cells	2
+kwok	kwok__CS02	CellTypist_High	Myelocytes	1
+kwok	kwok__CS03	CellTypist_Low	Classical monocytes	3307
+kwok	kwok__CS03	CellTypist_Low	Tcm/Naive helper T cells	100
+kwok	kwok__CS03	CellTypist_Low	Monocytes	58
+kwok	kwok__CS03	CellTypist_Low	Regulatory T cells	54
+kwok	kwok__CS03	CellTypist_Low	Trm cytotoxic T cells	19
+kwok	kwok__CS03	CellTypist_Low	Transitional B cells	8
+kwok	kwok__CS03	CellTypist_Low	Transitional NK	5
+kwok	kwok__CS03	CellTypist_Low	Myelocytes	4
+kwok	kwok__CS03	CellTypist_Low	Alveolar macrophages	4
+kwok	kwok__CS03	CellTypist_Low	Age-associated B cells	3
+kwok	kwok__CS03	CellTypist_Low	Non-classical monocytes	3
+kwok	kwok__CS03	CellTypist_Low	NK cells	3
+kwok	kwok__CS03	CellTypist_Low	Late erythroid	3
+kwok	kwok__CS03	CellTypist_Low	DC2	2
+kwok	kwok__CS03	CellTypist_Low	Kidney-resident macrophages	2
+kwok	kwok__CS03	CellTypist_Low	ILC	2
+kwok	kwok__CS03	CellTypist_Low	Follicular B cells	2
+kwok	kwok__CS03	CellTypist_Low	Memory B cells	2
+kwok	kwok__CS03	CellTypist_Low	MEMP	1
+kwok	kwok__CS03	CellTypist_Low	Germinal center B cells	1
+kwok	kwok__CS03	CellTypist_Low	Tem/Temra cytotoxic T cells	1
+kwok	kwok__CS03	CellTypist_Low	Plasmablasts	1
+kwok	kwok__CS03	CellTypist_Low	Mast cells	1
+kwok	kwok__CS03	CellTypist_Low	Epithelial cells	1
+kwok	kwok__CS03	CellTypist_Low	Tem/Effector helper T cells PD1+	1
+kwok	kwok__CS03	CellTypist_High	Monocytes	3581
+kwok	kwok__CS03	CellTypist_High	T cells	5
+kwok	kwok__CS03	CellTypist_High	Epithelial cells	1
+kwok	kwok__CS03	CellTypist_High	ILC	1
+kwok	kwok__CS05	CellTypist_Low	Classical monocytes	3924
+kwok	kwok__CS05	CellTypist_Low	Monocytes	63
+kwok	kwok__CS05	CellTypist_Low	Tcm/Naive helper T cells	37
+kwok	kwok__CS05	CellTypist_Low	Regulatory T cells	33
+kwok	kwok__CS05	CellTypist_Low	Late erythroid	3
+kwok	kwok__CS05	CellTypist_Low	Non-classical monocytes	2
+kwok	kwok__CS05	CellTypist_Low	Trm cytotoxic T cells	2
+kwok	kwok__CS05	CellTypist_Low	Erythrophagocytic macrophages	2
+kwok	kwok__CS05	CellTypist_Low	Transitional NK	2
+kwok	kwok__CS05	CellTypist_Low	MEMP	1
+kwok	kwok__CS05	CellTypist_Low	DC2	1
+kwok	kwok__CS05	CellTypist_Low	Transitional B cells	1
+kwok	kwok__CS05	CellTypist_Low	Small pre-B cells	1
+kwok	kwok__CS05	CellTypist_Low	Mast cells	1
+kwok	kwok__CS05	CellTypist_Low	Age-associated B cells	1
+kwok	kwok__CS05	CellTypist_Low	Tem/Temra cytotoxic T cells	1
+kwok	kwok__CS05	CellTypist_Low	Epithelial cells	1
+kwok	kwok__CS05	CellTypist_Low	Follicular B cells	1
+kwok	kwok__CS05	CellTypist_Low	Memory B cells	1
+kwok	kwok__CS05	CellTypist_High	Monocytes	4078
+kwok	kwok__CS08	CellTypist_Low	Classical monocytes	2358
+kwok	kwok__CS08	CellTypist_Low	Tcm/Naive helper T cells	28
+kwok	kwok__CS08	CellTypist_Low	Monocytes	18
+kwok	kwok__CS08	CellTypist_Low	Regulatory T cells	10
+kwok	kwok__CS08	CellTypist_Low	Transitional NK	3
+kwok	kwok__CS08	CellTypist_Low	Follicular B cells	2
+kwok	kwok__CS08	CellTypist_Low	Trm cytotoxic T cells	2
+kwok	kwok__CS08	CellTypist_Low	Alveolar macrophages	1
+kwok	kwok__CS08	CellTypist_Low	Mast cells	1
+kwok	kwok__CS08	CellTypist_Low	Erythrophagocytic macrophages	1
+kwok	kwok__CS08	CellTypist_Low	Late erythroid	1
+kwok	kwok__CS08	CellTypist_Low	Non-classical monocytes	1
+kwok	kwok__CS08	CellTypist_High	Monocytes	2423
+kwok	kwok__CS08	CellTypist_High	T cells	3
+kwok	kwok__CS11	CellTypist_Low	Classical monocytes	3423
+kwok	kwok__CS11	CellTypist_Low	Tcm/Naive helper T cells	64
+kwok	kwok__CS11	CellTypist_Low	Monocytes	50
+kwok	kwok__CS11	CellTypist_Low	Regulatory T cells	19
+kwok	kwok__CS11	CellTypist_Low	Myelocytes	6
+kwok	kwok__CS11	CellTypist_Low	NK cells	3
+kwok	kwok__CS11	CellTypist_Low	Epithelial cells	3
+kwok	kwok__CS11	CellTypist_Low	Follicular B cells	3
+kwok	kwok__CS11	CellTypist_Low	Transitional NK	3
+kwok	kwok__CS11	CellTypist_Low	Memory B cells	2
+kwok	kwok__CS11	CellTypist_Low	Non-classical monocytes	2
+kwok	kwok__CS11	CellTypist_Low	DC2	2
+kwok	kwok__CS11	CellTypist_Low	Late erythroid	2
+kwok	kwok__CS11	CellTypist_Low	Tem/Temra cytotoxic T cells	1
+kwok	kwok__CS11	CellTypist_Low	T(agonist)	1
+kwok	kwok__CS11	CellTypist_Low	Trm cytotoxic T cells	1
+kwok	kwok__CS11	CellTypist_Low	Transitional B cells	1
+kwok	kwok__CS11	CellTypist_Low	Erythrophagocytic macrophages	1
+kwok	kwok__CS11	CellTypist_Low	Alveolar macrophages	1
+kwok	kwok__CS11	CellTypist_High	Monocytes	3579
+kwok	kwok__CS11	CellTypist_High	Macrophages	3
+kwok	kwok__CS11	CellTypist_High	Granulocytes	2
+kwok	kwok__CS11	CellTypist_High	T cells	2
+kwok	kwok__CS11	CellTypist_High	Myelocytes	2
+kwok	kwok__CS14	CellTypist_Low	Classical monocytes	3285
+kwok	kwok__CS14	CellTypist_Low	Tcm/Naive helper T cells	124
+kwok	kwok__CS14	CellTypist_Low	Regulatory T cells	69
+kwok	kwok__CS14	CellTypist_Low	Monocytes	37
+kwok	kwok__CS14	CellTypist_Low	Transitional NK	10
+kwok	kwok__CS14	CellTypist_Low	Follicular B cells	7
+kwok	kwok__CS14	CellTypist_Low	Non-classical monocytes	6
+kwok	kwok__CS14	CellTypist_Low	Trm cytotoxic T cells	6
+kwok	kwok__CS14	CellTypist_Low	Myelocytes	5
+kwok	kwok__CS14	CellTypist_Low	Memory B cells	4
+kwok	kwok__CS14	CellTypist_Low	Late erythroid	4
+kwok	kwok__CS14	CellTypist_Low	NK cells	3
+kwok	kwok__CS14	CellTypist_Low	MEMP	3
+kwok	kwok__CS14	CellTypist_Low	Mast cells	2
+kwok	kwok__CS14	CellTypist_Low	Alveolar macrophages	2
+kwok	kwok__CS14	CellTypist_Low	Transitional B cells	2
+kwok	kwok__CS14	CellTypist_Low	Tem/Temra cytotoxic T cells	1
+kwok	kwok__CS14	CellTypist_Low	Type 17 helper T cells	1
+kwok	kwok__CS14	CellTypist_Low	Type 1 helper T cells	1
+kwok	kwok__CS14	CellTypist_Low	Small pre-B cells	1
+kwok	kwok__CS14	CellTypist_Low	CD8a/a	1
+kwok	kwok__CS14	CellTypist_Low	Double-positive thymocytes	1
+kwok	kwok__CS14	CellTypist_Low	Intestinal macrophages	1
+kwok	kwok__CS14	CellTypist_Low	Age-associated B cells	1
+kwok	kwok__CS14	CellTypist_High	Monocytes	3571
+kwok	kwok__CS14	CellTypist_High	T cells	4
+kwok	kwok__CS14	CellTypist_High	Macrophages	1
+kwok	kwok__CS14	CellTypist_High	Myelocytes	1
+kwok	kwok__HV58	CellTypist_Low	Classical monocytes	1433
+kwok	kwok__HV58	CellTypist_Low	Regulatory T cells	126
+kwok	kwok__HV58	CellTypist_Low	Monocytes	117
+kwok	kwok__HV58	CellTypist_Low	Tcm/Naive helper T cells	94
+kwok	kwok__HV58	CellTypist_Low	Memory B cells	27
+kwok	kwok__HV58	CellTypist_Low	Myelocytes	24
+kwok	kwok__HV58	CellTypist_Low	Trm cytotoxic T cells	17
+kwok	kwok__HV58	CellTypist_Low	Late erythroid	14
+kwok	kwok__HV58	CellTypist_Low	Transitional NK	10
+kwok	kwok__HV58	CellTypist_Low	Non-classical monocytes	9
+kwok	kwok__HV58	CellTypist_Low	Erythrophagocytic macrophages	8
+kwok	kwok__HV58	CellTypist_Low	Mast cells	6
+kwok	kwok__HV58	CellTypist_Low	MEMP	6
+kwok	kwok__HV58	CellTypist_Low	Transitional B cells	5
+kwok	kwok__HV58	CellTypist_Low	Alveolar macrophages	4
+kwok	kwok__HV58	CellTypist_Low	Follicular B cells	4
+kwok	kwok__HV58	CellTypist_Low	DC2	4
+kwok	kwok__HV58	CellTypist_Low	Tem/Temra cytotoxic T cells	2
+kwok	kwok__HV58	CellTypist_Low	Epithelial cells	2
+kwok	kwok__HV58	CellTypist_Low	Double-positive thymocytes	2
+kwok	kwok__HV58	CellTypist_Low	pDC	1
+kwok	kwok__HV58	CellTypist_Low	ILC3	1
+kwok	kwok__HV58	CellTypist_Low	Megakaryocyte precursor	1
+kwok	kwok__HV58	CellTypist_Low	Age-associated B cells	1
+kwok	kwok__HV58	CellTypist_Low	NK cells	1
+kwok	kwok__HV58	CellTypist_Low	Type 1 helper T cells	1
+kwok	kwok__HV58	CellTypist_Low	CD16+ NK cells	1
+kwok	kwok__HV58	CellTypist_Low	Early erythroid	1
+kwok	kwok__HV58	CellTypist_Low	MAIT cells	1
+kwok	kwok__HV58	CellTypist_High	Monocytes	1905
+kwok	kwok__HV58	CellTypist_High	Myelocytes	5
+kwok	kwok__HV58	CellTypist_High	T cells	4
+kwok	kwok__HV58	CellTypist_High	Macrophages	4
+kwok	kwok__HV58	CellTypist_High	Double-positive thymocytes	1
+kwok	kwok__HV58	CellTypist_High	B cells	1
+kwok	kwok__HV58	CellTypist_High	ILC	1
+kwok	kwok__HV58	CellTypist_High	Mast cells	1
+kwok	kwok__HV58	CellTypist_High	Epithelial cells	1
+kwok	kwok__HV68	CellTypist_Low	Classical monocytes	1740
+kwok	kwok__HV68	CellTypist_Low	Monocytes	138
+kwok	kwok__HV68	CellTypist_Low	Regulatory T cells	91
+kwok	kwok__HV68	CellTypist_Low	Tcm/Naive helper T cells	59
+kwok	kwok__HV68	CellTypist_Low	Myelocytes	25
+kwok	kwok__HV68	CellTypist_Low	Transitional NK	11
+kwok	kwok__HV68	CellTypist_Low	Trm cytotoxic T cells	10
+kwok	kwok__HV68	CellTypist_Low	Follicular B cells	8
+kwok	kwok__HV68	CellTypist_Low	Erythrophagocytic macrophages	7
+kwok	kwok__HV68	CellTypist_Low	Late erythroid	7
+kwok	kwok__HV68	CellTypist_Low	Non-classical monocytes	6
+kwok	kwok__HV68	CellTypist_Low	Memory B cells	5
+kwok	kwok__HV68	CellTypist_Low	DC2	3
+kwok	kwok__HV68	CellTypist_Low	Mast cells	2
+kwok	kwok__HV68	CellTypist_Low	Double-positive thymocytes	1
+kwok	kwok__HV68	CellTypist_Low	MEMP	1
+kwok	kwok__HV68	CellTypist_Low	CD16+ NK cells	1
+kwok	kwok__HV68	CellTypist_Low	Alveolar macrophages	1
+kwok	kwok__HV68	CellTypist_Low	ILC	1
+kwok	kwok__HV68	CellTypist_Low	Intestinal macrophages	1
+kwok	kwok__HV68	CellTypist_Low	Small pre-B cells	1
+kwok	kwok__HV68	CellTypist_Low	NK cells	1
+kwok	kwok__HV68	CellTypist_Low	CD8a/a	1
+kwok	kwok__HV68	CellTypist_Low	Transitional B cells	1
+kwok	kwok__HV68	CellTypist_Low	Tem/Temra cytotoxic T cells	1
+kwok	kwok__HV68	CellTypist_Low	Kupffer cells	1
+kwok	kwok__HV68	CellTypist_Low	Treg(diff)	1
+kwok	kwok__HV68	CellTypist_Low	Granulocytes	1
+kwok	kwok__HV68	CellTypist_Low	Epithelial cells	1
+kwok	kwok__HV68	CellTypist_High	Monocytes	2107
+kwok	kwok__HV68	CellTypist_High	T cells	12
+kwok	kwok__HV68	CellTypist_High	Myelocytes	4
+kwok	kwok__HV68	CellTypist_High	Granulocytes	2
+kwok	kwok__HV68	CellTypist_High	Macrophages	1
+kwok	kwok__HV68	CellTypist_High	Mast cells	1
+kwok	kwok__HV69	CellTypist_Low	Classical monocytes	1668
+kwok	kwok__HV69	CellTypist_Low	Tcm/Naive helper T cells	133
+kwok	kwok__HV69	CellTypist_Low	Monocytes	93
+kwok	kwok__HV69	CellTypist_Low	Regulatory T cells	75
+kwok	kwok__HV69	CellTypist_Low	Myelocytes	20
+kwok	kwok__HV69	CellTypist_Low	Trm cytotoxic T cells	13
+kwok	kwok__HV69	CellTypist_Low	Memory B cells	10
+kwok	kwok__HV69	CellTypist_Low	Transitional NK	9
+kwok	kwok__HV69	CellTypist_Low	Late erythroid	7
+kwok	kwok__HV69	CellTypist_Low	Non-classical monocytes	4
+kwok	kwok__HV69	CellTypist_Low	Mast cells	3
+kwok	kwok__HV69	CellTypist_Low	Transitional B cells	3
+kwok	kwok__HV69	CellTypist_Low	Erythrophagocytic macrophages	3
+kwok	kwok__HV69	CellTypist_Low	DC2	3
+kwok	kwok__HV69	CellTypist_Low	Follicular B cells	3
+kwok	kwok__HV69	CellTypist_Low	NK cells	2
+kwok	kwok__HV69	CellTypist_Low	MEMP	2
+kwok	kwok__HV69	CellTypist_Low	Granulocytes	1
+kwok	kwok__HV69	CellTypist_Low	Proliferative germinal center B cells	1
+kwok	kwok__HV69	CellTypist_Low	Alveolar macrophages	1
+kwok	kwok__HV69	CellTypist_Low	pDC	1
+kwok	kwok__HV69	CellTypist_Low	Epithelial cells	1
+kwok	kwok__HV69	CellTypist_Low	Double-positive thymocytes	1
+kwok	kwok__HV69	CellTypist_High	Monocytes	2046
+kwok	kwok__HV69	CellTypist_High	T cells	9
+kwok	kwok__HV69	CellTypist_High	Macrophages	1
+kwok	kwok__HV69	CellTypist_High	Myelocytes	1
+kwok	kwok__HV78	CellTypist_Low	Classical monocytes	2150
+kwok	kwok__HV78	CellTypist_Low	Monocytes	143
+kwok	kwok__HV78	CellTypist_Low	Regulatory T cells	103
+kwok	kwok__HV78	CellTypist_Low	Tcm/Naive helper T cells	98
+kwok	kwok__HV78	CellTypist_Low	Late erythroid	11
+kwok	kwok__HV78	CellTypist_Low	Myelocytes	11
+kwok	kwok__HV78	CellTypist_Low	Transitional NK	10
+kwok	kwok__HV78	CellTypist_Low	Follicular B cells	8
+kwok	kwok__HV78	CellTypist_Low	Trm cytotoxic T cells	7
+kwok	kwok__HV78	CellTypist_Low	Non-classical monocytes	6
+kwok	kwok__HV78	CellTypist_Low	Epithelial cells	5
+kwok	kwok__HV78	CellTypist_Low	Mast cells	5
+kwok	kwok__HV78	CellTypist_Low	NK cells	5
+kwok	kwok__HV78	CellTypist_Low	MEMP	4
+kwok	kwok__HV78	CellTypist_Low	Kupffer cells	2
+kwok	kwok__HV78	CellTypist_Low	Transitional B cells	2
+kwok	kwok__HV78	CellTypist_Low	Early erythroid	1
+kwok	kwok__HV78	CellTypist_Low	Small pre-B cells	1
+kwok	kwok__HV78	CellTypist_Low	CMP	1
+kwok	kwok__HV78	CellTypist_Low	Tem/Temra cytotoxic T cells	1
+kwok	kwok__HV78	CellTypist_Low	Treg(diff)	1
+kwok	kwok__HV78	CellTypist_Low	CD16+ NK cells	1
+kwok	kwok__HV78	CellTypist_Low	Megakaryocyte precursor	1
+kwok	kwok__HV78	CellTypist_Low	ILC	1
+kwok	kwok__HV78	CellTypist_Low	Early MK	1
+kwok	kwok__HV78	CellTypist_Low	DC2	1
+kwok	kwok__HV78	CellTypist_Low	Age-associated B cells	1
+kwok	kwok__HV78	CellTypist_Low	Erythrophagocytic macrophages	1
+kwok	kwok__HV78	CellTypist_Low	Memory B cells	1
+kwok	kwok__HV78	CellTypist_Low	Alveolar macrophages	1
+kwok	kwok__HV78	CellTypist_Low	ETP	1
+kwok	kwok__HV78	CellTypist_Low	Naive B cells	1
+kwok	kwok__HV78	CellTypist_Low	T(agonist)	1
+kwok	kwok__HV78	CellTypist_High	Monocytes	2580
+kwok	kwok__HV78	CellTypist_High	T cells	4
+kwok	kwok__HV78	CellTypist_High	Macrophages	2
+kwok	kwok__HV78	CellTypist_High	Myelocytes	1
+kwok	kwok__HV89	CellTypist_Low	Classical monocytes	1310
+kwok	kwok__HV89	CellTypist_Low	Tcm/Naive helper T cells	105
+kwok	kwok__HV89	CellTypist_Low	Regulatory T cells	79
+kwok	kwok__HV89	CellTypist_Low	Monocytes	71
+kwok	kwok__HV89	CellTypist_Low	Non-classical monocytes	5
+kwok	kwok__HV89	CellTypist_Low	Trm cytotoxic T cells	3
+kwok	kwok__HV89	CellTypist_Low	Late erythroid	2
+kwok	kwok__HV89	CellTypist_Low	Transitional NK	2
+kwok	kwok__HV89	CellTypist_Low	Small pre-B cells	2
+kwok	kwok__HV89	CellTypist_Low	ILC	1
+kwok	kwok__HV89	CellTypist_Low	Kupffer cells	1
+kwok	kwok__HV89	CellTypist_Low	Erythrophagocytic macrophages	1
+kwok	kwok__HV89	CellTypist_Low	Transitional B cells	1
+kwok	kwok__HV89	CellTypist_Low	Naive B cells	1
+kwok	kwok__HV89	CellTypist_Low	Neutrophils	1
+kwok	kwok__HV89	CellTypist_Low	Treg(diff)	1
+kwok	kwok__HV89	CellTypist_Low	NK cells	1
+kwok	kwok__HV89	CellTypist_Low	Myelocytes	1
+kwok	kwok__HV89	CellTypist_Low	Memory B cells	1
+kwok	kwok__HV89	CellTypist_Low	MEMP	1
+kwok	kwok__HV89	CellTypist_High	Monocytes	1575
+kwok	kwok__HV89	CellTypist_High	Macrophages	6
+kwok	kwok__HV89	CellTypist_High	T cells	4
+kwok	kwok__HV89	CellTypist_High	Myelocytes	2
+kwok	kwok__HV89	CellTypist_High	Epithelial cells	1
+kwok	kwok__HV89	CellTypist_High	Plasma cells	1
+kwok	kwok__HV89	CellTypist_High	pDC	1
+kwok	kwok__HV96	CellTypist_Low	Classical monocytes	1556
+kwok	kwok__HV96	CellTypist_Low	Tcm/Naive helper T cells	117
+kwok	kwok__HV96	CellTypist_Low	Regulatory T cells	117
+kwok	kwok__HV96	CellTypist_Low	Monocytes	60
+kwok	kwok__HV96	CellTypist_Low	Myelocytes	37
+kwok	kwok__HV96	CellTypist_Low	Memory B cells	30
+kwok	kwok__HV96	CellTypist_Low	Trm cytotoxic T cells	24
+kwok	kwok__HV96	CellTypist_Low	Late erythroid	19
+kwok	kwok__HV96	CellTypist_Low	Transitional NK	16
+kwok	kwok__HV96	CellTypist_Low	NK cells	11
+kwok	kwok__HV96	CellTypist_Low	Alveolar macrophages	8
+kwok	kwok__HV96	CellTypist_Low	Follicular B cells	7
+kwok	kwok__HV96	CellTypist_Low	Non-classical monocytes	7
+kwok	kwok__HV96	CellTypist_Low	MEMP	6
+kwok	kwok__HV96	CellTypist_Low	Mast cells	5
+kwok	kwok__HV96	CellTypist_Low	DC2	3
+kwok	kwok__HV96	CellTypist_Low	Double-positive thymocytes	3
+kwok	kwok__HV96	CellTypist_Low	Tem/Temra cytotoxic T cells	3
+kwok	kwok__HV96	CellTypist_Low	Intestinal macrophages	2
+kwok	kwok__HV96	CellTypist_Low	Erythrophagocytic macrophages	2
+kwok	kwok__HV96	CellTypist_Low	Treg(diff)	1
+kwok	kwok__HV96	CellTypist_Low	Transitional B cells	1
+kwok	kwok__HV96	CellTypist_Low	Tcm/Naive cytotoxic T cells	1
+kwok	kwok__HV96	CellTypist_Low	Epithelial cells	1
+kwok	kwok__HV96	CellTypist_Low	ILC	1
+kwok	kwok__HV96	CellTypist_Low	CD16- NK cells	1
+kwok	kwok__HV96	CellTypist_Low	Kupffer cells	1
+kwok	kwok__HV96	CellTypist_Low	DC1	1
+kwok	kwok__HV96	CellTypist_Low	Naive B cells	1
+kwok	kwok__HV96	CellTypist_Low	ILC3	1
+kwok	kwok__HV96	CellTypist_Low	Small pre-B cells	1
+kwok	kwok__HV96	CellTypist_Low	Age-associated B cells	1
+kwok	kwok__HV96	CellTypist_High	Monocytes	2016
+kwok	kwok__HV96	CellTypist_High	T cells	17
+kwok	kwok__HV96	CellTypist_High	Macrophages	6
+kwok	kwok__HV96	CellTypist_High	Myelocytes	5
+kwok	kwok__HV96	CellTypist_High	B cells	1
+kwok	kwok__S066	CellTypist_Low	Classical monocytes	3731
+kwok	kwok__S066	CellTypist_Low	Monocytes	128
+kwok	kwok__S066	CellTypist_Low	Regulatory T cells	93
+kwok	kwok__S066	CellTypist_Low	Tcm/Naive helper T cells	65
+kwok	kwok__S066	CellTypist_Low	Myelocytes	12
+kwok	kwok__S066	CellTypist_Low	Transitional NK	10
+kwok	kwok__S066	CellTypist_Low	Trm cytotoxic T cells	10
+kwok	kwok__S066	CellTypist_Low	Non-classical monocytes	7
+kwok	kwok__S066	CellTypist_Low	Mast cells	7
+kwok	kwok__S066	CellTypist_Low	Intestinal macrophages	6
+kwok	kwok__S066	CellTypist_Low	Late erythroid	5
+kwok	kwok__S066	CellTypist_Low	Follicular B cells	3
+kwok	kwok__S066	CellTypist_Low	MEMP	3
+kwok	kwok__S066	CellTypist_Low	DC2	2
+kwok	kwok__S066	CellTypist_Low	Erythrophagocytic macrophages	2
+kwok	kwok__S066	CellTypist_Low	Epithelial cells	1
+kwok	kwok__S066	CellTypist_Low	Memory B cells	1
+kwok	kwok__S066	CellTypist_Low	Plasma cells	1
+kwok	kwok__S066	CellTypist_Low	CD8a/a	1
+kwok	kwok__S066	CellTypist_Low	Tem/Effector helper T cells	1
+kwok	kwok__S066	CellTypist_Low	ILC	1
+kwok	kwok__S066	CellTypist_Low	Small pre-B cells	1
+kwok	kwok__S066	CellTypist_Low	NK cells	1
+kwok	kwok__S066	CellTypist_High	Monocytes	4083
+kwok	kwok__S066	CellTypist_High	Myelocytes	4
+kwok	kwok__S066	CellTypist_High	T cells	4
+kwok	kwok__S066	CellTypist_High	Macrophages	1
+kwok	kwok__S066_CONV	CellTypist_Low	Classical monocytes	2795
+kwok	kwok__S066_CONV	CellTypist_Low	Monocytes	111
+kwok	kwok__S066_CONV	CellTypist_Low	Regulatory T cells	96
+kwok	kwok__S066_CONV	CellTypist_Low	Tcm/Naive helper T cells	78
+kwok	kwok__S066_CONV	CellTypist_Low	Transitional NK	12
+kwok	kwok__S066_CONV	CellTypist_Low	Trm cytotoxic T cells	10
+kwok	kwok__S066_CONV	CellTypist_Low	Myelocytes	10
+kwok	kwok__S066_CONV	CellTypist_Low	MEMP	8
+kwok	kwok__S066_CONV	CellTypist_Low	Non-classical monocytes	6
+kwok	kwok__S066_CONV	CellTypist_Low	Follicular B cells	5
+kwok	kwok__S066_CONV	CellTypist_Low	Late erythroid	5
+kwok	kwok__S066_CONV	CellTypist_Low	Age-associated B cells	4
+kwok	kwok__S066_CONV	CellTypist_Low	DC2	4
+kwok	kwok__S066_CONV	CellTypist_Low	Memory B cells	3
+kwok	kwok__S066_CONV	CellTypist_Low	Erythrophagocytic macrophages	3
+kwok	kwok__S066_CONV	CellTypist_Low	Mast cells	3
+kwok	kwok__S066_CONV	CellTypist_Low	Double-positive thymocytes	2
+kwok	kwok__S066_CONV	CellTypist_Low	Tem/Temra cytotoxic T cells	2
+kwok	kwok__S066_CONV	CellTypist_Low	Epithelial cells	2
+kwok	kwok__S066_CONV	CellTypist_Low	Intestinal macrophages	2
+kwok	kwok__S066_CONV	CellTypist_Low	Transitional B cells	2
+kwok	kwok__S066_CONV	CellTypist_Low	Cycling B cells	1
+kwok	kwok__S066_CONV	CellTypist_Low	T(agonist)	1
+kwok	kwok__S066_CONV	CellTypist_Low	Germinal center B cells	1
+kwok	kwok__S066_CONV	CellTypist_Low	MAIT cells	1
+kwok	kwok__S066_CONV	CellTypist_Low	Neutrophils	1
+kwok	kwok__S066_CONV	CellTypist_Low	Granulocytes	1
+kwok	kwok__S066_CONV	CellTypist_Low	Naive B cells	1
+kwok	kwok__S066_CONV	CellTypist_Low	Megakaryocytes/platelets	1
+kwok	kwok__S066_CONV	CellTypist_Low	Alveolar macrophages	1
+kwok	kwok__S066_CONV	CellTypist_Low	Fibroblasts	1
+kwok	kwok__S066_CONV	CellTypist_Low	Kupffer cells	1
+kwok	kwok__S066_CONV	CellTypist_Low	Tem/Effector helper T cells	1
+kwok	kwok__S066_CONV	CellTypist_Low	Macrophages	1
+kwok	kwok__S066_CONV	CellTypist_High	Monocytes	3161
+kwok	kwok__S066_CONV	CellTypist_High	T cells	13
+kwok	kwok__S066_CONV	CellTypist_High	Myelocytes	1
+kwok	kwok__S066_CONV	CellTypist_High	Macrophages	1
+kwok	kwok__S072	CellTypist_Low	Classical monocytes	4698
+kwok	kwok__S072	CellTypist_Low	Monocytes	163
+kwok	kwok__S072	CellTypist_Low	Regulatory T cells	116
+kwok	kwok__S072	CellTypist_Low	Tcm/Naive helper T cells	79
+kwok	kwok__S072	CellTypist_Low	Non-classical monocytes	29
+kwok	kwok__S072	CellTypist_Low	Trm cytotoxic T cells	12
+kwok	kwok__S072	CellTypist_Low	Transitional NK	3
+kwok	kwok__S072	CellTypist_Low	Neutrophils	3
+kwok	kwok__S072	CellTypist_Low	Late erythroid	3
+kwok	kwok__S072	CellTypist_Low	Intermediate macrophages	2
+kwok	kwok__S072	CellTypist_Low	Age-associated B cells	2
+kwok	kwok__S072	CellTypist_Low	Tem/Trm cytotoxic T cells	1
+kwok	kwok__S072	CellTypist_Low	Tem/Temra cytotoxic T cells	1
+kwok	kwok__S072	CellTypist_Low	Intestinal macrophages	1
+kwok	kwok__S072	CellTypist_Low	NK cells	1
+kwok	kwok__S072	CellTypist_Low	Follicular B cells	1
+kwok	kwok__S072	CellTypist_Low	Epithelial cells	1
+kwok	kwok__S072	CellTypist_Low	Naive B cells	1
+kwok	kwok__S072	CellTypist_Low	CD16+ NK cells	1
+kwok	kwok__S072	CellTypist_High	Monocytes	5113
+kwok	kwok__S072	CellTypist_High	Macrophages	3
+kwok	kwok__S072	CellTypist_High	T cells	2
+kwok	kwok__S076	CellTypist_Low	Classical monocytes	3453
+kwok	kwok__S076	CellTypist_Low	Regulatory T cells	78
+kwok	kwok__S076	CellTypist_Low	Tcm/Naive helper T cells	63
+kwok	kwok__S076	CellTypist_Low	Monocytes	28
+kwok	kwok__S076	CellTypist_Low	MEMP	7
+kwok	kwok__S076	CellTypist_Low	Trm cytotoxic T cells	6
+kwok	kwok__S076	CellTypist_Low	Non-classical monocytes	6
+kwok	kwok__S076	CellTypist_Low	Transitional NK	5
+kwok	kwok__S076	CellTypist_Low	Memory B cells	4
+kwok	kwok__S076	CellTypist_Low	Follicular B cells	4
+kwok	kwok__S076	CellTypist_Low	Late erythroid	4
+kwok	kwok__S076	CellTypist_Low	Mast cells	3
+kwok	kwok__S076	CellTypist_Low	Double-positive thymocytes	2
+kwok	kwok__S076	CellTypist_Low	Tem/Temra cytotoxic T cells	1
+kwok	kwok__S076	CellTypist_Low	Myelocytes	1
+kwok	kwok__S076	CellTypist_Low	Small pre-B cells	1
+kwok	kwok__S076	CellTypist_Low	ILC	1
+kwok	kwok__S076	CellTypist_Low	CD16+ NK cells	1
+kwok	kwok__S076	CellTypist_High	Monocytes	3661
+kwok	kwok__S076	CellTypist_High	T cells	5
+kwok	kwok__S076	CellTypist_High	Plasma cells	1
+kwok	kwok__S076	CellTypist_High	Epithelial cells	1
+kwok	kwok__S078	CellTypist_Low	Classical monocytes	2810
+kwok	kwok__S078	CellTypist_Low	Regulatory T cells	136
+kwok	kwok__S078	CellTypist_Low	Monocytes	110
+kwok	kwok__S078	CellTypist_Low	Tcm/Naive helper T cells	78
+kwok	kwok__S078	CellTypist_Low	Non-classical monocytes	8
+kwok	kwok__S078	CellTypist_Low	Transitional NK	7
+kwok	kwok__S078	CellTypist_Low	Trm cytotoxic T cells	6
+kwok	kwok__S078	CellTypist_Low	Late erythroid	5
+kwok	kwok__S078	CellTypist_Low	Follicular B cells	3
+kwok	kwok__S078	CellTypist_Low	Mast cells	3
+kwok	kwok__S078	CellTypist_Low	MEMP	2
+kwok	kwok__S078	CellTypist_Low	Erythrophagocytic macrophages	1
+kwok	kwok__S078	CellTypist_Low	Naive B cells	1
+kwok	kwok__S078	CellTypist_Low	pDC	1
+kwok	kwok__S078	CellTypist_Low	Myelocytes	1
+kwok	kwok__S078	CellTypist_Low	DC2	1
+kwok	kwok__S078	CellTypist_Low	Megakaryocytes/platelets	1
+kwok	kwok__S078	CellTypist_Low	Memory B cells	1
+kwok	kwok__S078	CellTypist_Low	Alveolar macrophages	1
+kwok	kwok__S078	CellTypist_Low	Tem/Temra cytotoxic T cells	1
+kwok	kwok__S078	CellTypist_High	Monocytes	3172
+kwok	kwok__S078	CellTypist_High	T cells	4
+kwok	kwok__S078	CellTypist_High	Mast cells	1
+kwok	kwok__S080	CellTypist_Low	Classical monocytes	3219
+kwok	kwok__S080	CellTypist_Low	Monocytes	83
+kwok	kwok__S080	CellTypist_Low	Regulatory T cells	69
+kwok	kwok__S080	CellTypist_Low	Tcm/Naive helper T cells	63
+kwok	kwok__S080	CellTypist_Low	Myelocytes	13
+kwok	kwok__S080	CellTypist_Low	Transitional NK	12
+kwok	kwok__S080	CellTypist_Low	Trm cytotoxic T cells	5
+kwok	kwok__S080	CellTypist_Low	Non-classical monocytes	4
+kwok	kwok__S080	CellTypist_Low	Follicular B cells	3
+kwok	kwok__S080	CellTypist_Low	Erythrophagocytic macrophages	3
+kwok	kwok__S080	CellTypist_Low	Memory B cells	2
+kwok	kwok__S080	CellTypist_Low	MEMP	2
+kwok	kwok__S080	CellTypist_Low	ILC3	1
+kwok	kwok__S080	CellTypist_Low	Transitional B cells	1
+kwok	kwok__S080	CellTypist_Low	Alveolar macrophages	1
+kwok	kwok__S080	CellTypist_Low	Megakaryocyte precursor	1
+kwok	kwok__S080	CellTypist_Low	Epithelial cells	1
+kwok	kwok__S080	CellTypist_Low	Age-associated B cells	1
+kwok	kwok__S080	CellTypist_Low	Cycling monocytes	1
+kwok	kwok__S080	CellTypist_Low	pDC	1
+kwok	kwok__S080	CellTypist_Low	Tem/Temra cytotoxic T cells	1
+kwok	kwok__S080	CellTypist_Low	Kidney-resident macrophages	1
+kwok	kwok__S080	CellTypist_High	Monocytes	3481
+kwok	kwok__S080	CellTypist_High	T cells	3
+kwok	kwok__S080	CellTypist_High	Macrophages	2
+kwok	kwok__S080	CellTypist_High	Myelocytes	2
+kwok	kwok__S082	CellTypist_Low	Classical monocytes	3409
+kwok	kwok__S082	CellTypist_Low	Tcm/Naive helper T cells	207
+kwok	kwok__S082	CellTypist_Low	Monocytes	117
+kwok	kwok__S082	CellTypist_Low	Regulatory T cells	116
+kwok	kwok__S082	CellTypist_Low	Non-classical monocytes	16
+kwok	kwok__S082	CellTypist_Low	Trm cytotoxic T cells	4
+kwok	kwok__S082	CellTypist_Low	Late erythroid	4
+kwok	kwok__S082	CellTypist_Low	Mast cells	3
+kwok	kwok__S082	CellTypist_Low	Erythrophagocytic macrophages	3
+kwok	kwok__S082	CellTypist_Low	MEMP	3
+kwok	kwok__S082	CellTypist_Low	Transitional NK	3
+kwok	kwok__S082	CellTypist_Low	Tem/Temra cytotoxic T cells	2
+kwok	kwok__S082	CellTypist_Low	Age-associated B cells	2
+kwok	kwok__S082	CellTypist_Low	Cycling T cells	1
+kwok	kwok__S082	CellTypist_Low	Follicular B cells	1
+kwok	kwok__S082	CellTypist_Low	Type 1 helper T cells	1
+kwok	kwok__S082	CellTypist_Low	Proliferative germinal center B cells	1
+kwok	kwok__S082	CellTypist_Low	DC2	1
+kwok	kwok__S082	CellTypist_Low	Neutrophils	1
+kwok	kwok__S082	CellTypist_Low	Naive B cells	1
+kwok	kwok__S082	CellTypist_Low	Type 17 helper T cells	1
+kwok	kwok__S082	CellTypist_Low	pDC	1
+kwok	kwok__S082	CellTypist_Low	Treg(diff)	1
+kwok	kwok__S082	CellTypist_Low	Epithelial cells	1
+kwok	kwok__S082	CellTypist_High	Monocytes	3893
+kwok	kwok__S082	CellTypist_High	Macrophages	3
+kwok	kwok__S082	CellTypist_High	T cells	2
+kwok	kwok__S082	CellTypist_High	Epithelial cells	1
+kwok	kwok__S082	CellTypist_High	Granulocytes	1
+kwok	kwok__S089	CellTypist_Low	Classical monocytes	3545
+kwok	kwok__S089	CellTypist_Low	Monocytes	85
+kwok	kwok__S089	CellTypist_Low	Regulatory T cells	85
+kwok	kwok__S089	CellTypist_Low	Tcm/Naive helper T cells	55
+kwok	kwok__S089	CellTypist_Low	Transitional NK	9
+kwok	kwok__S089	CellTypist_Low	Late erythroid	8
+kwok	kwok__S089	CellTypist_Low	Trm cytotoxic T cells	7
+kwok	kwok__S089	CellTypist_Low	Follicular B cells	6
+kwok	kwok__S089	CellTypist_Low	Non-classical monocytes	5
+kwok	kwok__S089	CellTypist_Low	Intestinal macrophages	4
+kwok	kwok__S089	CellTypist_Low	Transitional B cells	4
+kwok	kwok__S089	CellTypist_Low	DC2	3
+kwok	kwok__S089	CellTypist_Low	MEMP	2
+kwok	kwok__S089	CellTypist_Low	Mast cells	2
+kwok	kwok__S089	CellTypist_Low	Epithelial cells	2
+kwok	kwok__S089	CellTypist_Low	ILC	2
+kwok	kwok__S089	CellTypist_Low	pDC	2
+kwok	kwok__S089	CellTypist_Low	Tem/Temra cytotoxic T cells	2
+kwok	kwok__S089	CellTypist_Low	Pro-B cells	2
+kwok	kwok__S089	CellTypist_Low	NK cells	2
+kwok	kwok__S089	CellTypist_Low	Memory B cells	2
+kwok	kwok__S089	CellTypist_Low	Neutrophil-myeloid progenitor	1
+kwok	kwok__S089	CellTypist_Low	Treg(diff)	1
+kwok	kwok__S089	CellTypist_Low	Plasmablasts	1
+kwok	kwok__S089	CellTypist_Low	T(agonist)	1
+kwok	kwok__S089	CellTypist_Low	CRTAM+ gamma-delta T cells	1
+kwok	kwok__S089	CellTypist_Low	Erythrophagocytic macrophages	1
+kwok	kwok__S089	CellTypist_Low	Small pre-B cells	1
+kwok	kwok__S089	CellTypist_Low	Megakaryocytes/platelets	1
+kwok	kwok__S089	CellTypist_Low	Double-positive thymocytes	1
+kwok	kwok__S089	CellTypist_High	Monocytes	3837
+kwok	kwok__S089	CellTypist_High	T cells	3
+kwok	kwok__S089	CellTypist_High	Granulocytes	2
+kwok	kwok__S089	CellTypist_High	Cycling cells	1
+kwok	kwok__S089_CONV	CellTypist_Low	Classical monocytes	3298
+kwok	kwok__S089_CONV	CellTypist_Low	Regulatory T cells	147
+kwok	kwok__S089_CONV	CellTypist_Low	Monocytes	126
+kwok	kwok__S089_CONV	CellTypist_Low	Tcm/Naive helper T cells	111
+kwok	kwok__S089_CONV	CellTypist_Low	Transitional NK	19
+kwok	kwok__S089_CONV	CellTypist_Low	Trm cytotoxic T cells	19
+kwok	kwok__S089_CONV	CellTypist_Low	Non-classical monocytes	18
+kwok	kwok__S089_CONV	CellTypist_Low	Erythrophagocytic macrophages	12
+kwok	kwok__S089_CONV	CellTypist_Low	Myelocytes	11
+kwok	kwok__S089_CONV	CellTypist_Low	Memory B cells	7
+kwok	kwok__S089_CONV	CellTypist_Low	DC2	7
+kwok	kwok__S089_CONV	CellTypist_Low	Late erythroid	7
+kwok	kwok__S089_CONV	CellTypist_Low	Follicular B cells	7
+kwok	kwok__S089_CONV	CellTypist_Low	NK cells	5
+kwok	kwok__S089_CONV	CellTypist_Low	Epithelial cells	4
+kwok	kwok__S089_CONV	CellTypist_Low	Mast cells	3
+kwok	kwok__S089_CONV	CellTypist_Low	MEMP	3
+kwok	kwok__S089_CONV	CellTypist_Low	pDC	3
+kwok	kwok__S089_CONV	CellTypist_Low	ILC	2
+kwok	kwok__S089_CONV	CellTypist_Low	ILC3	2
+kwok	kwok__S089_CONV	CellTypist_Low	Treg(diff)	2
+kwok	kwok__S089_CONV	CellTypist_Low	Tem/Effector helper T cells PD1+	1
+kwok	kwok__S089_CONV	CellTypist_Low	Transitional B cells	1
+kwok	kwok__S089_CONV	CellTypist_Low	Double-positive thymocytes	1
+kwok	kwok__S089_CONV	CellTypist_Low	Small pre-B cells	1
+kwok	kwok__S089_CONV	CellTypist_Low	Tem/Temra cytotoxic T cells	1
+kwok	kwok__S089_CONV	CellTypist_Low	Memory CD4+ cytotoxic T cells	1
+kwok	kwok__S089_CONV	CellTypist_Low	MAIT cells	1
+kwok	kwok__S089_CONV	CellTypist_Low	Tem/Trm cytotoxic T cells	1
+kwok	kwok__S089_CONV	CellTypist_Low	Cycling T cells	1
+kwok	kwok__S089_CONV	CellTypist_Low	CD16- NK cells	1
+kwok	kwok__S089_CONV	CellTypist_Low	HSC/MPP	1
+kwok	kwok__S089_CONV	CellTypist_Low	Age-associated B cells	1
+kwok	kwok__S089_CONV	CellTypist_High	Monocytes	3801
+kwok	kwok__S089_CONV	CellTypist_High	T cells	20
+kwok	kwok__S089_CONV	CellTypist_High	Macrophages	2
+kwok	kwok__S089_CONV	CellTypist_High	DC	1
+kwok	kwok__S089_CONV	CellTypist_High	Epithelial cells	1
+kwok	kwok__S090	CellTypist_Low	Classical monocytes	2881
+kwok	kwok__S090	CellTypist_Low	Monocytes	59
+kwok	kwok__S090	CellTypist_Low	Tcm/Naive helper T cells	25
+kwok	kwok__S090	CellTypist_Low	Regulatory T cells	19
+kwok	kwok__S090	CellTypist_Low	Non-classical monocytes	3
+kwok	kwok__S090	CellTypist_Low	Trm cytotoxic T cells	3
+kwok	kwok__S090	CellTypist_Low	MEMP	2
+kwok	kwok__S090	CellTypist_Low	Late erythroid	2
+kwok	kwok__S090	CellTypist_High	Monocytes	2991
+kwok	kwok__S090	CellTypist_High	Macrophages	2
+kwok	kwok__S090	CellTypist_High	T cells	1
+kwok	kwok__S090_CONV	CellTypist_Low	Classical monocytes	2360
+kwok	kwok__S090_CONV	CellTypist_Low	Regulatory T cells	143
+kwok	kwok__S090_CONV	CellTypist_Low	Tcm/Naive helper T cells	142
+kwok	kwok__S090_CONV	CellTypist_Low	Monocytes	125
+kwok	kwok__S090_CONV	CellTypist_Low	Transitional NK	14
+kwok	kwok__S090_CONV	CellTypist_Low	Myelocytes	14
+kwok	kwok__S090_CONV	CellTypist_Low	Memory B cells	13
+kwok	kwok__S090_CONV	CellTypist_Low	Non-classical monocytes	13
+kwok	kwok__S090_CONV	CellTypist_Low	Trm cytotoxic T cells	9
+kwok	kwok__S090_CONV	CellTypist_Low	Erythrophagocytic macrophages	6
+kwok	kwok__S090_CONV	CellTypist_Low	Mast cells	6
+kwok	kwok__S090_CONV	CellTypist_Low	Late erythroid	5
+kwok	kwok__S090_CONV	CellTypist_Low	DC2	4
+kwok	kwok__S090_CONV	CellTypist_Low	NK cells	3
+kwok	kwok__S090_CONV	CellTypist_Low	MEMP	3
+kwok	kwok__S090_CONV	CellTypist_Low	Transitional B cells	3
+kwok	kwok__S090_CONV	CellTypist_Low	Follicular B cells	3
+kwok	kwok__S090_CONV	CellTypist_Low	ILC	2
+kwok	kwok__S090_CONV	CellTypist_Low	ILC3	2
+kwok	kwok__S090_CONV	CellTypist_Low	ETP	2
+kwok	kwok__S090_CONV	CellTypist_Low	Age-associated B cells	2
+kwok	kwok__S090_CONV	CellTypist_Low	Tem/Temra cytotoxic T cells	2
+kwok	kwok__S090_CONV	CellTypist_Low	Small pre-B cells	1
+kwok	kwok__S090_CONV	CellTypist_Low	Plasma cells	1
+kwok	kwok__S090_CONV	CellTypist_Low	Naive B cells	1
+kwok	kwok__S090_CONV	CellTypist_Low	Double-positive thymocytes	1
+kwok	kwok__S090_CONV	CellTypist_Low	Tem/Effector helper T cells PD1+	1
+kwok	kwok__S090_CONV	CellTypist_Low	Follicular helper T cells	1
+kwok	kwok__S090_CONV	CellTypist_Low	Type 17 helper T cells	1
+kwok	kwok__S090_CONV	CellTypist_Low	Treg(diff)	1
+kwok	kwok__S090_CONV	CellTypist_High	Monocytes	2862
+kwok	kwok__S090_CONV	CellTypist_High	T cells	13
+kwok	kwok__S090_CONV	CellTypist_High	Macrophages	7
+kwok	kwok__S090_CONV	CellTypist_High	Myelocytes	2
+kwok	kwok__S091	CellTypist_Low	Classical monocytes	2436
+kwok	kwok__S091	CellTypist_Low	Monocytes	23
+kwok	kwok__S091	CellTypist_Low	Regulatory T cells	18
+kwok	kwok__S091	CellTypist_Low	Tcm/Naive helper T cells	13
+kwok	kwok__S091	CellTypist_Low	Myelocytes	2
+kwok	kwok__S091	CellTypist_Low	Non-classical monocytes	2
+kwok	kwok__S091	CellTypist_Low	Neutrophils	2
+kwok	kwok__S091	CellTypist_Low	Memory B cells	2
+kwok	kwok__S091	CellTypist_Low	Transitional B cells	1
+kwok	kwok__S091	CellTypist_Low	Tcm/Naive cytotoxic T cells	1
+kwok	kwok__S091	CellTypist_Low	Trm cytotoxic T cells	1
+kwok	kwok__S091	CellTypist_Low	Epithelial cells	1
+kwok	kwok__S091	CellTypist_Low	DC2	1
+kwok	kwok__S091	CellTypist_Low	Neutrophil-myeloid progenitor	1
+kwok	kwok__S091	CellTypist_Low	Naive B cells	1
+kwok	kwok__S091	CellTypist_Low	Tem/Temra cytotoxic T cells	1
+kwok	kwok__S091	CellTypist_Low	Transitional NK	1
+kwok	kwok__S091	CellTypist_High	Monocytes	2499
+kwok	kwok__S091	CellTypist_High	Myelocytes	1
+kwok	kwok__S091	CellTypist_High	Cycling cells	1
+kwok	kwok__S091	CellTypist_High	Epithelial cells	1
+kwok	kwok__S091	CellTypist_High	B cells	1
+kwok	kwok__S091	CellTypist_High	Macrophages	1
+kwok	kwok__S091	CellTypist_High	Early MK	1
+kwok	kwok__S091	CellTypist_High	HSC/MPP	1
+kwok	kwok__S091	CellTypist_High	T cells	1
+kwok	kwok__S091_CONV	CellTypist_Low	Classical monocytes	2503
+kwok	kwok__S091_CONV	CellTypist_Low	Monocytes	165
+kwok	kwok__S091_CONV	CellTypist_Low	Regulatory T cells	117
+kwok	kwok__S091_CONV	CellTypist_Low	Tcm/Naive helper T cells	64
+kwok	kwok__S091_CONV	CellTypist_Low	Non-classical monocytes	10
+kwok	kwok__S091_CONV	CellTypist_Low	Myelocytes	7
+kwok	kwok__S091_CONV	CellTypist_Low	Memory B cells	6
+kwok	kwok__S091_CONV	CellTypist_Low	Trm cytotoxic T cells	5
+kwok	kwok__S091_CONV	CellTypist_Low	Erythrophagocytic macrophages	5
+kwok	kwok__S091_CONV	CellTypist_Low	Transitional NK	5
+kwok	kwok__S091_CONV	CellTypist_Low	Mast cells	4
+kwok	kwok__S091_CONV	CellTypist_Low	ILC	4
+kwok	kwok__S091_CONV	CellTypist_Low	Follicular B cells	3
+kwok	kwok__S091_CONV	CellTypist_Low	Late erythroid	3
+kwok	kwok__S091_CONV	CellTypist_Low	MEMP	2
+kwok	kwok__S091_CONV	CellTypist_Low	DC2	2
+kwok	kwok__S091_CONV	CellTypist_Low	Epithelial cells	2
+kwok	kwok__S091_CONV	CellTypist_Low	Age-associated B cells	2
+kwok	kwok__S091_CONV	CellTypist_Low	Plasma cells	1
+kwok	kwok__S091_CONV	CellTypist_Low	pDC	1
+kwok	kwok__S091_CONV	CellTypist_Low	Tcm/Naive cytotoxic T cells	1
+kwok	kwok__S091_CONV	CellTypist_Low	Tem/Temra cytotoxic T cells	1
+kwok	kwok__S091_CONV	CellTypist_Low	CMP	1
+kwok	kwok__S091_CONV	CellTypist_Low	ILC3	1
+kwok	kwok__S091_CONV	CellTypist_Low	Small pre-B cells	1
+kwok	kwok__S091_CONV	CellTypist_Low	T(agonist)	1
+kwok	kwok__S091_CONV	CellTypist_Low	Macrophages	1
+kwok	kwok__S091_CONV	CellTypist_High	Monocytes	2904
+kwok	kwok__S091_CONV	CellTypist_High	T cells	10
+kwok	kwok__S091_CONV	CellTypist_High	Macrophages	3
+kwok	kwok__S091_CONV	CellTypist_High	Plasma cells	1
+kwok	kwok__S094	CellTypist_Low	Classical monocytes	4815
+kwok	kwok__S094	CellTypist_Low	Tcm/Naive helper T cells	195
+kwok	kwok__S094	CellTypist_Low	Regulatory T cells	57
+kwok	kwok__S094	CellTypist_Low	Monocytes	21
+kwok	kwok__S094	CellTypist_Low	Trm cytotoxic T cells	9
+kwok	kwok__S094	CellTypist_Low	Memory B cells	4
+kwok	kwok__S094	CellTypist_Low	Follicular B cells	3
+kwok	kwok__S094	CellTypist_Low	Erythrophagocytic macrophages	3
+kwok	kwok__S094	CellTypist_Low	Non-classical monocytes	2
+kwok	kwok__S094	CellTypist_Low	Late erythroid	2
+kwok	kwok__S094	CellTypist_Low	Transitional NK	1
+kwok	kwok__S094	CellTypist_Low	Myelocytes	1
+kwok	kwok__S094	CellTypist_High	Monocytes	5103
+kwok	kwok__S094	CellTypist_High	T cells	9
+kwok	kwok__S094	CellTypist_High	Myelocytes	1
+kwok	kwok__S094_CONV	CellTypist_Low	Classical monocytes	2211
+kwok	kwok__S094_CONV	CellTypist_Low	Regulatory T cells	130
+kwok	kwok__S094_CONV	CellTypist_Low	Monocytes	111
+kwok	kwok__S094_CONV	CellTypist_Low	Tcm/Naive helper T cells	87
+kwok	kwok__S094_CONV	CellTypist_Low	Trm cytotoxic T cells	17
+kwok	kwok__S094_CONV	CellTypist_Low	Transitional NK	12
+kwok	kwok__S094_CONV	CellTypist_Low	Late erythroid	10
+kwok	kwok__S094_CONV	CellTypist_Low	Myelocytes	9
+kwok	kwok__S094_CONV	CellTypist_Low	Erythrophagocytic macrophages	7
+kwok	kwok__S094_CONV	CellTypist_Low	Non-classical monocytes	5
+kwok	kwok__S094_CONV	CellTypist_Low	Follicular B cells	4
+kwok	kwok__S094_CONV	CellTypist_Low	Memory B cells	4
+kwok	kwok__S094_CONV	CellTypist_Low	Tem/Temra cytotoxic T cells	3
+kwok	kwok__S094_CONV	CellTypist_Low	NK cells	3
+kwok	kwok__S094_CONV	CellTypist_Low	Mast cells	3
+kwok	kwok__S094_CONV	CellTypist_Low	MEMP	2
+kwok	kwok__S094_CONV	CellTypist_Low	Transitional B cells	2
+kwok	kwok__S094_CONV	CellTypist_Low	ILC	2
+kwok	kwok__S094_CONV	CellTypist_Low	pDC	2
+kwok	kwok__S094_CONV	CellTypist_Low	Epithelial cells	2
+kwok	kwok__S094_CONV	CellTypist_Low	Early MK	1
+kwok	kwok__S094_CONV	CellTypist_Low	CRTAM+ gamma-delta T cells	1
+kwok	kwok__S094_CONV	CellTypist_Low	Kupffer cells	1
+kwok	kwok__S094_CONV	CellTypist_Low	Double-positive thymocytes	1
+kwok	kwok__S094_CONV	CellTypist_Low	Treg(diff)	1
+kwok	kwok__S094_CONV	CellTypist_Low	Plasmablasts	1
+kwok	kwok__S094_CONV	CellTypist_Low	Megakaryocyte precursor	1
+kwok	kwok__S094_CONV	CellTypist_Low	ILC3	1
+kwok	kwok__S094_CONV	CellTypist_High	Monocytes	2619
+kwok	kwok__S094_CONV	CellTypist_High	T cells	10
+kwok	kwok__S094_CONV	CellTypist_High	Macrophages	2
+kwok	kwok__S094_CONV	CellTypist_High	Plasma cells	1
+kwok	kwok__S094_CONV	CellTypist_High	B-cell lineage	1
+kwok	kwok__S094_CONV	CellTypist_High	Myelocytes	1
+kwok	kwok__S095	CellTypist_Low	Classical monocytes	2865
+kwok	kwok__S095	CellTypist_Low	Monocytes	4
+kwok	kwok__S095	CellTypist_Low	Tcm/Naive helper T cells	2
+kwok	kwok__S095	CellTypist_Low	Transitional NK	1
+kwok	kwok__S095	CellTypist_Low	Follicular B cells	1
+kwok	kwok__S095	CellTypist_Low	Non-classical monocytes	1
+kwok	kwok__S095	CellTypist_Low	Mast cells	1
+kwok	kwok__S095	CellTypist_High	Monocytes	2875
+kwok	kwok__S095_CONV	CellTypist_Low	Classical monocytes	1902
+kwok	kwok__S095_CONV	CellTypist_Low	Monocytes	129
+kwok	kwok__S095_CONV	CellTypist_Low	Tcm/Naive helper T cells	99
+kwok	kwok__S095_CONV	CellTypist_Low	Regulatory T cells	89
+kwok	kwok__S095_CONV	CellTypist_Low	Myelocytes	34
+kwok	kwok__S095_CONV	CellTypist_Low	Transitional NK	11
+kwok	kwok__S095_CONV	CellTypist_Low	Trm cytotoxic T cells	10
+kwok	kwok__S095_CONV	CellTypist_Low	Non-classical monocytes	10
+kwok	kwok__S095_CONV	CellTypist_Low	Memory B cells	10
+kwok	kwok__S095_CONV	CellTypist_Low	Late erythroid	9
+kwok	kwok__S095_CONV	CellTypist_Low	NK cells	6
+kwok	kwok__S095_CONV	CellTypist_Low	Transitional B cells	3
+kwok	kwok__S095_CONV	CellTypist_Low	Kupffer cells	3
+kwok	kwok__S095_CONV	CellTypist_Low	Erythrophagocytic macrophages	3
+kwok	kwok__S095_CONV	CellTypist_Low	MEMP	3
+kwok	kwok__S095_CONV	CellTypist_Low	Epithelial cells	3
+kwok	kwok__S095_CONV	CellTypist_Low	Tem/Temra cytotoxic T cells	2
+kwok	kwok__S095_CONV	CellTypist_Low	pDC	2
+kwok	kwok__S095_CONV	CellTypist_Low	Alveolar macrophages	2
+kwok	kwok__S095_CONV	CellTypist_Low	Age-associated B cells	2
+kwok	kwok__S095_CONV	CellTypist_Low	Mast cells	2
+kwok	kwok__S095_CONV	CellTypist_Low	Germinal center B cells	1
+kwok	kwok__S095_CONV	CellTypist_Low	DC1	1
+kwok	kwok__S095_CONV	CellTypist_Low	Double-positive thymocytes	1
+kwok	kwok__S095_CONV	CellTypist_Low	Follicular helper T cells	1
+kwok	kwok__S095_CONV	CellTypist_Low	Cycling NK cells	1
+kwok	kwok__S095_CONV	CellTypist_Low	CD8a/a	1
+kwok	kwok__S095_CONV	CellTypist_High	Monocytes	2311
+kwok	kwok__S095_CONV	CellTypist_High	T cells	21
+kwok	kwok__S095_CONV	CellTypist_High	Macrophages	4
+kwok	kwok__S095_CONV	CellTypist_High	Myelocytes	3
+kwok	kwok__S095_CONV	CellTypist_High	Epithelial cells	1
+kwok	kwok__S096	CellTypist_Low	Classical monocytes	3061
+kwok	kwok__S096	CellTypist_Low	Monocytes	201
+kwok	kwok__S096	CellTypist_Low	Regulatory T cells	90
+kwok	kwok__S096	CellTypist_Low	Tcm/Naive helper T cells	88
+kwok	kwok__S096	CellTypist_Low	Neutrophils	32
+kwok	kwok__S096	CellTypist_Low	Transitional NK	20
+kwok	kwok__S096	CellTypist_Low	Non-classical monocytes	16
+kwok	kwok__S096	CellTypist_Low	Transitional B cells	10
+kwok	kwok__S096	CellTypist_Low	Trm cytotoxic T cells	9
+kwok	kwok__S096	CellTypist_Low	Intestinal macrophages	8
+kwok	kwok__S096	CellTypist_Low	Late erythroid	8
+kwok	kwok__S096	CellTypist_Low	Epithelial cells	8
+kwok	kwok__S096	CellTypist_Low	Myelocytes	7
+kwok	kwok__S096	CellTypist_Low	Follicular B cells	5
+kwok	kwok__S096	CellTypist_Low	Small pre-B cells	4
+kwok	kwok__S096	CellTypist_Low	Neutrophil-myeloid progenitor	4
+kwok	kwok__S096	CellTypist_Low	Erythrophagocytic macrophages	3
+kwok	kwok__S096	CellTypist_Low	Age-associated B cells	3
+kwok	kwok__S096	CellTypist_Low	DC2	3
+kwok	kwok__S096	CellTypist_Low	Memory B cells	3
+kwok	kwok__S096	CellTypist_Low	Mast cells	3
+kwok	kwok__S096	CellTypist_Low	pDC	3
+kwok	kwok__S096	CellTypist_Low	Pro-B cells	2
+kwok	kwok__S096	CellTypist_Low	T(agonist)	2
+kwok	kwok__S096	CellTypist_Low	Megakaryocytes/platelets	2
+kwok	kwok__S096	CellTypist_Low	Tem/Temra cytotoxic T cells	2
+kwok	kwok__S096	CellTypist_Low	ILC	2
+kwok	kwok__S096	CellTypist_Low	Treg(diff)	1
+kwok	kwok__S096	CellTypist_Low	Monocyte precursor	1
+kwok	kwok__S096	CellTypist_Low	Alveolar macrophages	1
+kwok	kwok__S096	CellTypist_Low	Early erythroid	1
+kwok	kwok__S096	CellTypist_Low	Tem/Effector helper T cells	1
+kwok	kwok__S096	CellTypist_Low	Cycling NK cells	1
+kwok	kwok__S096	CellTypist_Low	ETP	1
+kwok	kwok__S096	CellTypist_Low	CD16- NK cells	1
+kwok	kwok__S096	CellTypist_Low	NK cells	1
+kwok	kwok__S096	CellTypist_Low	Tcm/Naive cytotoxic T cells	1
+kwok	kwok__S096	CellTypist_High	Monocytes	3549
+kwok	kwok__S096	CellTypist_High	Granulocytes	20
+kwok	kwok__S096	CellTypist_High	Monocyte precursor	9
+kwok	kwok__S096	CellTypist_High	Early MK	7
+kwok	kwok__S096	CellTypist_High	pDC	5
+kwok	kwok__S096	CellTypist_High	T cells	4
+kwok	kwok__S096	CellTypist_High	Epithelial cells	4
+kwok	kwok__S096	CellTypist_High	Mast cells	3
+kwok	kwok__S096	CellTypist_High	Myelocytes	3
+kwok	kwok__S096	CellTypist_High	HSC/MPP	2
+kwok	kwok__S096	CellTypist_High	Cycling cells	1
+kwok	kwok__S096	CellTypist_High	DC precursor	1
+kwok	kwok__S096	CellTypist_High	Megakaryocyte precursor	1
+kwok	kwok__S097	CellTypist_Low	Classical monocytes	2881
+kwok	kwok__S097	CellTypist_Low	Monocytes	107
+kwok	kwok__S097	CellTypist_Low	Neutrophils	20
+kwok	kwok__S097	CellTypist_Low	Regulatory T cells	19
+kwok	kwok__S097	CellTypist_Low	Tcm/Naive helper T cells	17
+kwok	kwok__S097	CellTypist_Low	Non-classical monocytes	10
+kwok	kwok__S097	CellTypist_Low	Transitional NK	7
+kwok	kwok__S097	CellTypist_Low	Neutrophil-myeloid progenitor	7
+kwok	kwok__S097	CellTypist_Low	Intestinal macrophages	5
+kwok	kwok__S097	CellTypist_Low	Small pre-B cells	5
+kwok	kwok__S097	CellTypist_Low	Epithelial cells	4
+kwok	kwok__S097	CellTypist_Low	T(agonist)	3
+kwok	kwok__S097	CellTypist_Low	Trm cytotoxic T cells	3
+kwok	kwok__S097	CellTypist_Low	Follicular B cells	3
+kwok	kwok__S097	CellTypist_Low	Macrophages	3
+kwok	kwok__S097	CellTypist_Low	Transitional B cells	2
+kwok	kwok__S097	CellTypist_Low	Cycling NK cells	2
+kwok	kwok__S097	CellTypist_Low	Monocyte precursor	1
+kwok	kwok__S097	CellTypist_Low	DC1	1
+kwok	kwok__S097	CellTypist_Low	Tem/Effector helper T cells	1
+kwok	kwok__S097	CellTypist_Low	Plasmablasts	1
+kwok	kwok__S097	CellTypist_Low	CRTAM+ gamma-delta T cells	1
+kwok	kwok__S097	CellTypist_Low	NK cells	1
+kwok	kwok__S097	CellTypist_Low	NKT cells	1
+kwok	kwok__S097	CellTypist_Low	Double-positive thymocytes	1
+kwok	kwok__S097	CellTypist_High	Monocytes	3077
+kwok	kwok__S097	CellTypist_High	Granulocytes	10
+kwok	kwok__S097	CellTypist_High	HSC/MPP	7
+kwok	kwok__S097	CellTypist_High	Early MK	3
+kwok	kwok__S097	CellTypist_High	Cycling cells	1
+kwok	kwok__S097	CellTypist_High	Epithelial cells	1
+kwok	kwok__S097	CellTypist_High	Mast cells	1
+kwok	kwok__S097	CellTypist_High	Megakaryocyte precursor	1
+kwok	kwok__S097	CellTypist_High	B cells	1
+kwok	kwok__S097	CellTypist_High	Promyelocytes	1
+kwok	kwok__S097	CellTypist_High	Monocyte precursor	1
+kwok	kwok__S097	CellTypist_High	pDC	1
+kwok	kwok__S097	CellTypist_High	DC precursor	1
+kwok	kwok__S098	CellTypist_Low	Classical monocytes	4146
+kwok	kwok__S098	CellTypist_Low	Tcm/Naive helper T cells	69
+kwok	kwok__S098	CellTypist_Low	Monocytes	65
+kwok	kwok__S098	CellTypist_Low	Regulatory T cells	26
+kwok	kwok__S098	CellTypist_Low	Transitional NK	5
+kwok	kwok__S098	CellTypist_Low	MEMP	3
+kwok	kwok__S098	CellTypist_Low	Tem/Temra cytotoxic T cells	3
+kwok	kwok__S098	CellTypist_Low	Erythrophagocytic macrophages	2
+kwok	kwok__S098	CellTypist_Low	Late erythroid	2
+kwok	kwok__S098	CellTypist_Low	Non-classical monocytes	2
+kwok	kwok__S098	CellTypist_Low	Memory B cells	1
+kwok	kwok__S098	CellTypist_Low	Myelocytes	1
+kwok	kwok__S098	CellTypist_Low	HSC/MPP	1
+kwok	kwok__S098	CellTypist_Low	DC2	1
+kwok	kwok__S098	CellTypist_Low	Epithelial cells	1
+kwok	kwok__S098	CellTypist_Low	Follicular B cells	1
+kwok	kwok__S098	CellTypist_Low	Megakaryocytes/platelets	1
+kwok	kwok__S098	CellTypist_High	Monocytes	4330
+kwok	kwok__S098_CONV	CellTypist_Low	Classical monocytes	2254
+kwok	kwok__S098_CONV	CellTypist_Low	Tcm/Naive helper T cells	169
+kwok	kwok__S098_CONV	CellTypist_Low	Monocytes	166
+kwok	kwok__S098_CONV	CellTypist_Low	Regulatory T cells	93
+kwok	kwok__S098_CONV	CellTypist_Low	Myelocytes	16
+kwok	kwok__S098_CONV	CellTypist_Low	Transitional NK	16
+kwok	kwok__S098_CONV	CellTypist_Low	Trm cytotoxic T cells	16
+kwok	kwok__S098_CONV	CellTypist_Low	Erythrophagocytic macrophages	7
+kwok	kwok__S098_CONV	CellTypist_Low	Late erythroid	6
+kwok	kwok__S098_CONV	CellTypist_Low	Follicular B cells	5
+kwok	kwok__S098_CONV	CellTypist_Low	Mast cells	4
+kwok	kwok__S098_CONV	CellTypist_Low	Non-classical monocytes	4
+kwok	kwok__S098_CONV	CellTypist_Low	DC2	3
+kwok	kwok__S098_CONV	CellTypist_Low	Memory B cells	3
+kwok	kwok__S098_CONV	CellTypist_Low	NK cells	3
+kwok	kwok__S098_CONV	CellTypist_Low	Transitional B cells	2
+kwok	kwok__S098_CONV	CellTypist_Low	ILC3	2
+kwok	kwok__S098_CONV	CellTypist_Low	Naive B cells	1
+kwok	kwok__S098_CONV	CellTypist_Low	Plasma cells	1
+kwok	kwok__S098_CONV	CellTypist_Low	Tem/Effector helper T cells PD1+	1
+kwok	kwok__S098_CONV	CellTypist_Low	Epithelial cells	1
+kwok	kwok__S098_CONV	CellTypist_Low	Tem/Temra cytotoxic T cells	1
+kwok	kwok__S098_CONV	CellTypist_Low	Small pre-B cells	1
+kwok	kwok__S098_CONV	CellTypist_Low	Double-positive thymocytes	1
+kwok	kwok__S098_CONV	CellTypist_Low	Kupffer cells	1
+kwok	kwok__S098_CONV	CellTypist_Low	Transitional DC	1
+kwok	kwok__S098_CONV	CellTypist_Low	Type 1 helper T cells	1
+kwok	kwok__S098_CONV	CellTypist_High	Monocytes	2761
+kwok	kwok__S098_CONV	CellTypist_High	T cells	10
+kwok	kwok__S098_CONV	CellTypist_High	Myelocytes	6
+kwok	kwok__S098_CONV	CellTypist_High	Macrophages	1
+kwok	kwok__S098_CONV	CellTypist_High	ILC	1
+kwok	kwok__S099	CellTypist_Low	Classical monocytes	3368
+kwok	kwok__S099	CellTypist_Low	Regulatory T cells	108
+kwok	kwok__S099	CellTypist_Low	Monocytes	92
+kwok	kwok__S099	CellTypist_Low	Tcm/Naive helper T cells	85
+kwok	kwok__S099	CellTypist_Low	Memory B cells	20
+kwok	kwok__S099	CellTypist_Low	Trm cytotoxic T cells	18
+kwok	kwok__S099	CellTypist_Low	Transitional NK	16
+kwok	kwok__S099	CellTypist_Low	Non-classical monocytes	11
+kwok	kwok__S099	CellTypist_Low	MEMP	11
+kwok	kwok__S099	CellTypist_Low	Follicular B cells	9
+kwok	kwok__S099	CellTypist_Low	Intestinal macrophages	7
+kwok	kwok__S099	CellTypist_Low	Alveolar macrophages	6
+kwok	kwok__S099	CellTypist_Low	Myelocytes	5
+kwok	kwok__S099	CellTypist_Low	Erythrophagocytic macrophages	5
+kwok	kwok__S099	CellTypist_Low	Mast cells	4
+kwok	kwok__S099	CellTypist_Low	Double-positive thymocytes	4
+kwok	kwok__S099	CellTypist_Low	Late erythroid	3
+kwok	kwok__S099	CellTypist_Low	Naive B cells	3
+kwok	kwok__S099	CellTypist_Low	DC2	3
+kwok	kwok__S099	CellTypist_Low	Tem/Temra cytotoxic T cells	3
+kwok	kwok__S099	CellTypist_Low	Transitional B cells	2
+kwok	kwok__S099	CellTypist_Low	Neutrophils	1
+kwok	kwok__S099	CellTypist_Low	ILC	1
+kwok	kwok__S099	CellTypist_Low	DC3	1
+kwok	kwok__S099	CellTypist_Low	Cycling T cells	1
+kwok	kwok__S099	CellTypist_Low	Neutrophil-myeloid progenitor	1
+kwok	kwok__S099	CellTypist_Low	CD8a/a	1
+kwok	kwok__S099	CellTypist_Low	Tem/Effector helper T cells	1
+kwok	kwok__S099	CellTypist_Low	Epithelial cells	1
+kwok	kwok__S099	CellTypist_Low	Tem/Trm cytotoxic T cells	1
+kwok	kwok__S099	CellTypist_Low	Treg(diff)	1
+kwok	kwok__S099	CellTypist_High	Monocytes	3777
+kwok	kwok__S099	CellTypist_High	T cells	9
+kwok	kwok__S099	CellTypist_High	Macrophages	2
+kwok	kwok__S099	CellTypist_High	Epithelial cells	1
+kwok	kwok__S099	CellTypist_High	DC	1
+kwok	kwok__S099	CellTypist_High	HSC/MPP	1
+kwok	kwok__S099	CellTypist_High	Cycling cells	1
+kwok	kwok__S099	CellTypist_High	Early MK	1
+kwok	kwok__S099_CONV	CellTypist_Low	Classical monocytes	2360
+kwok	kwok__S099_CONV	CellTypist_Low	Monocytes	178
+kwok	kwok__S099_CONV	CellTypist_Low	Tcm/Naive helper T cells	129
+kwok	kwok__S099_CONV	CellTypist_Low	Regulatory T cells	105
+kwok	kwok__S099_CONV	CellTypist_Low	Transitional NK	15
+kwok	kwok__S099_CONV	CellTypist_Low	Myelocytes	14
+kwok	kwok__S099_CONV	CellTypist_Low	Trm cytotoxic T cells	13
+kwok	kwok__S099_CONV	CellTypist_Low	Non-classical monocytes	10
+kwok	kwok__S099_CONV	CellTypist_Low	NK cells	7
+kwok	kwok__S099_CONV	CellTypist_Low	Late erythroid	7
+kwok	kwok__S099_CONV	CellTypist_Low	Memory B cells	5
+kwok	kwok__S099_CONV	CellTypist_Low	Erythrophagocytic macrophages	4
+kwok	kwok__S099_CONV	CellTypist_Low	Follicular B cells	4
+kwok	kwok__S099_CONV	CellTypist_Low	Epithelial cells	3
+kwok	kwok__S099_CONV	CellTypist_Low	DC2	3
+kwok	kwok__S099_CONV	CellTypist_Low	Mast cells	3
+kwok	kwok__S099_CONV	CellTypist_Low	ILC	3
+kwok	kwok__S099_CONV	CellTypist_Low	Transitional B cells	2
+kwok	kwok__S099_CONV	CellTypist_Low	Double-positive thymocytes	2
+kwok	kwok__S099_CONV	CellTypist_Low	MEMP	2
+kwok	kwok__S099_CONV	CellTypist_Low	Tem/Trm cytotoxic T cells	2
+kwok	kwok__S099_CONV	CellTypist_Low	Megakaryocyte precursor	1
+kwok	kwok__S099_CONV	CellTypist_Low	NKT cells	1
+kwok	kwok__S099_CONV	CellTypist_Low	Plasmablasts	1
+kwok	kwok__S099_CONV	CellTypist_Low	Age-associated B cells	1
+kwok	kwok__S099_CONV	CellTypist_Low	CMP	1
+kwok	kwok__S099_CONV	CellTypist_Low	pDC	1
+kwok	kwok__S099_CONV	CellTypist_High	Monocytes	2861
+kwok	kwok__S099_CONV	CellTypist_High	T cells	10
+kwok	kwok__S099_CONV	CellTypist_High	Myelocytes	3
+kwok	kwok__S099_CONV	CellTypist_High	Macrophages	2
+kwok	kwok__S099_CONV	CellTypist_High	HSC/MPP	1
+kwok	kwok__S101	CellTypist_Low	Classical monocytes	3804
+kwok	kwok__S101	CellTypist_Low	Tcm/Naive helper T cells	100
+kwok	kwok__S101	CellTypist_Low	Monocytes	34
+kwok	kwok__S101	CellTypist_Low	Regulatory T cells	28
+kwok	kwok__S101	CellTypist_Low	Non-classical monocytes	4
+kwok	kwok__S101	CellTypist_Low	Follicular B cells	3
+kwok	kwok__S101	CellTypist_Low	Intermediate macrophages	2
+kwok	kwok__S101	CellTypist_Low	Myelocytes	2
+kwok	kwok__S101	CellTypist_Low	Trm cytotoxic T cells	2
+kwok	kwok__S101	CellTypist_Low	CD16- NK cells	1
+kwok	kwok__S101	CellTypist_Low	Naive B cells	1
+kwok	kwok__S101	CellTypist_Low	Epithelial cells	1
+kwok	kwok__S101	CellTypist_Low	MEMP	1
+kwok	kwok__S101	CellTypist_Low	Small pre-B cells	1
+kwok	kwok__S101	CellTypist_Low	CD16+ NK cells	1
+kwok	kwok__S101	CellTypist_Low	Transitional NK	1
+kwok	kwok__S101	CellTypist_Low	T(agonist)	1
+kwok	kwok__S101	CellTypist_High	Monocytes	3981
+kwok	kwok__S101	CellTypist_High	Macrophages	4
+kwok	kwok__S101	CellTypist_High	T cells	1
+kwok	kwok__S101	CellTypist_High	Myelocytes	1
+kwok	kwok__S102	CellTypist_Low	Classical monocytes	1885
+kwok	kwok__S102	CellTypist_Low	Monocytes	67
+kwok	kwok__S102	CellTypist_Low	Regulatory T cells	41
+kwok	kwok__S102	CellTypist_Low	Tcm/Naive helper T cells	26
+kwok	kwok__S102	CellTypist_Low	Non-classical monocytes	5
+kwok	kwok__S102	CellTypist_Low	Trm cytotoxic T cells	5
+kwok	kwok__S102	CellTypist_Low	Tem/Temra cytotoxic T cells	2
+kwok	kwok__S102	CellTypist_Low	Memory B cells	2
+kwok	kwok__S102	CellTypist_Low	CD16+ NK cells	1
+kwok	kwok__S102	CellTypist_Low	Transitional NK	1
+kwok	kwok__S102	CellTypist_Low	Epithelial cells	1
+kwok	kwok__S102	CellTypist_Low	Mast cells	1
+kwok	kwok__S102	CellTypist_High	Monocytes	2036
+kwok	kwok__S102	CellTypist_High	T cells	1
+kwok	kwok__S103	CellTypist_Low	Classical monocytes	4312
+kwok	kwok__S103	CellTypist_Low	Regulatory T cells	43
+kwok	kwok__S103	CellTypist_Low	Tcm/Naive helper T cells	32
+kwok	kwok__S103	CellTypist_Low	Monocytes	25
+kwok	kwok__S103	CellTypist_Low	Trm cytotoxic T cells	5
+kwok	kwok__S103	CellTypist_Low	NK cells	3
+kwok	kwok__S103	CellTypist_Low	Non-classical monocytes	3
+kwok	kwok__S103	CellTypist_Low	Memory B cells	2
+kwok	kwok__S103	CellTypist_Low	Plasma cells	1
+kwok	kwok__S103	CellTypist_Low	Transitional B cells	1
+kwok	kwok__S103	CellTypist_Low	Naive B cells	1
+kwok	kwok__S103	CellTypist_Low	Follicular B cells	1
+kwok	kwok__S103	CellTypist_Low	MEMP	1
+kwok	kwok__S103	CellTypist_Low	Tem/Trm cytotoxic T cells	1
+kwok	kwok__S103	CellTypist_Low	Myelocytes	1
+kwok	kwok__S103	CellTypist_Low	Tem/Temra cytotoxic T cells	1
+kwok	kwok__S103	CellTypist_Low	Transitional NK	1
+kwok	kwok__S103	CellTypist_High	Monocytes	4430
+kwok	kwok__S103	CellTypist_High	T cells	2
+kwok	kwok__S103	CellTypist_High	ILC	1
+kwok	kwok__S103	CellTypist_High	Myelocytes	1
+kwok	kwok__S104	CellTypist_Low	Classical monocytes	2517
+kwok	kwok__S104	CellTypist_Low	Monocytes	158
+kwok	kwok__S104	CellTypist_Low	Tcm/Naive helper T cells	62
+kwok	kwok__S104	CellTypist_Low	Regulatory T cells	44
+kwok	kwok__S104	CellTypist_Low	Trm cytotoxic T cells	12
+kwok	kwok__S104	CellTypist_Low	Non-classical monocytes	11
+kwok	kwok__S104	CellTypist_Low	Follicular B cells	10
+kwok	kwok__S104	CellTypist_Low	Epithelial cells	5
+kwok	kwok__S104	CellTypist_Low	Transitional NK	4
+kwok	kwok__S104	CellTypist_Low	Neutrophils	3
+kwok	kwok__S104	CellTypist_Low	Mast cells	3
+kwok	kwok__S104	CellTypist_Low	ILC	3
+kwok	kwok__S104	CellTypist_Low	Myelocytes	3
+kwok	kwok__S104	CellTypist_Low	Intestinal macrophages	2
+kwok	kwok__S104	CellTypist_Low	Transitional B cells	2
+kwok	kwok__S104	CellTypist_Low	Late erythroid	2
+kwok	kwok__S104	CellTypist_Low	Erythrophagocytic macrophages	1
+kwok	kwok__S104	CellTypist_Low	Germinal center B cells	1
+kwok	kwok__S104	CellTypist_Low	Cycling T cells	1
+kwok	kwok__S104	CellTypist_Low	pDC	1
+kwok	kwok__S104	CellTypist_Low	Memory B cells	1
+kwok	kwok__S104	CellTypist_Low	T(agonist)	1
+kwok	kwok__S104	CellTypist_High	Monocytes	2836
+kwok	kwok__S104	CellTypist_High	T cells	2
+kwok	kwok__S104	CellTypist_High	Early MK	2
+kwok	kwok__S104	CellTypist_High	Epithelial cells	2
+kwok	kwok__S104	CellTypist_High	Mast cells	2
+kwok	kwok__S104	CellTypist_High	pDC	1
+kwok	kwok__S104	CellTypist_High	Macrophages	1
+kwok	kwok__S104	CellTypist_High	Megakaryocyte precursor	1
+kwok	kwok__S104_CONV	CellTypist_Low	Classical monocytes	1308
+kwok	kwok__S104_CONV	CellTypist_Low	Regulatory T cells	88
+kwok	kwok__S104_CONV	CellTypist_Low	Monocytes	81
+kwok	kwok__S104_CONV	CellTypist_Low	Tcm/Naive helper T cells	64
+kwok	kwok__S104_CONV	CellTypist_Low	Myelocytes	11
+kwok	kwok__S104_CONV	CellTypist_Low	Trm cytotoxic T cells	10
+kwok	kwok__S104_CONV	CellTypist_Low	Memory B cells	7
+kwok	kwok__S104_CONV	CellTypist_Low	Transitional NK	7
+kwok	kwok__S104_CONV	CellTypist_Low	Erythrophagocytic macrophages	6
+kwok	kwok__S104_CONV	CellTypist_Low	Follicular B cells	5
+kwok	kwok__S104_CONV	CellTypist_Low	NK cells	5
+kwok	kwok__S104_CONV	CellTypist_Low	ILC	4
+kwok	kwok__S104_CONV	CellTypist_Low	Non-classical monocytes	4
+kwok	kwok__S104_CONV	CellTypist_Low	Late erythroid	4
+kwok	kwok__S104_CONV	CellTypist_Low	Mast cells	3
+kwok	kwok__S104_CONV	CellTypist_Low	Epithelial cells	2
+kwok	kwok__S104_CONV	CellTypist_Low	DC2	2
+kwok	kwok__S104_CONV	CellTypist_Low	Tem/Temra cytotoxic T cells	1
+kwok	kwok__S104_CONV	CellTypist_Low	MAIT cells	1
+kwok	kwok__S104_CONV	CellTypist_Low	Transitional B cells	1
+kwok	kwok__S104_CONV	CellTypist_Low	Proliferative germinal center B cells	1
+kwok	kwok__S104_CONV	CellTypist_Low	Small pre-B cells	1
+kwok	kwok__S104_CONV	CellTypist_Low	Kupffer cells	1
+kwok	kwok__S104_CONV	CellTypist_Low	Age-associated B cells	1
+kwok	kwok__S104_CONV	CellTypist_High	Monocytes	1607
+kwok	kwok__S104_CONV	CellTypist_High	T cells	5
+kwok	kwok__S104_CONV	CellTypist_High	Myelocytes	4
+kwok	kwok__S104_CONV	CellTypist_High	Macrophages	1
+kwok	kwok__S104_CONV	CellTypist_High	ILC	1
+kwok	kwok__S105	CellTypist_Low	Classical monocytes	2759
+kwok	kwok__S105	CellTypist_Low	Tcm/Naive helper T cells	35
+kwok	kwok__S105	CellTypist_Low	Monocytes	28
+kwok	kwok__S105	CellTypist_Low	Transitional NK	23
+kwok	kwok__S105	CellTypist_Low	Regulatory T cells	10
+kwok	kwok__S105	CellTypist_Low	Neutrophils	9
+kwok	kwok__S105	CellTypist_Low	Intestinal macrophages	7
+kwok	kwok__S105	CellTypist_Low	Transitional B cells	5
+kwok	kwok__S105	CellTypist_Low	Epithelial cells	5
+kwok	kwok__S105	CellTypist_Low	Pro-B cells	4
+kwok	kwok__S105	CellTypist_Low	Non-classical monocytes	2
+kwok	kwok__S105	CellTypist_Low	Cycling T cells	2
+kwok	kwok__S105	CellTypist_Low	Myelocytes	2
+kwok	kwok__S105	CellTypist_Low	CD16- NK cells	2
+kwok	kwok__S105	CellTypist_Low	Follicular B cells	2
+kwok	kwok__S105	CellTypist_Low	Alveolar macrophages	1
+kwok	kwok__S105	CellTypist_Low	Small pre-B cells	1
+kwok	kwok__S105	CellTypist_Low	Cycling NK cells	1
+kwok	kwok__S105	CellTypist_Low	pDC	1
+kwok	kwok__S105	CellTypist_Low	Memory B cells	1
+kwok	kwok__S105	CellTypist_Low	Tem/Trm cytotoxic T cells	1
+kwok	kwok__S105	CellTypist_Low	CMP	1
+kwok	kwok__S105	CellTypist_Low	Tem/Effector helper T cells	1
+kwok	kwok__S105	CellTypist_High	Monocytes	2883
+kwok	kwok__S105	CellTypist_High	pDC	5
+kwok	kwok__S105	CellTypist_High	HSC/MPP	3
+kwok	kwok__S105	CellTypist_High	Granulocytes	3
+kwok	kwok__S105	CellTypist_High	Epithelial cells	2
+kwok	kwok__S105	CellTypist_High	Cycling cells	2
+kwok	kwok__S105	CellTypist_High	Mast cells	1
+kwok	kwok__S105	CellTypist_High	Myelocytes	1
+kwok	kwok__S105	CellTypist_High	Macrophages	1
+kwok	kwok__S105	CellTypist_High	Monocyte precursor	1
+kwok	kwok__S105	CellTypist_High	DC precursor	1
+kwok	kwok__S107	CellTypist_Low	Classical monocytes	1543
+kwok	kwok__S107	CellTypist_Low	Monocytes	64
+kwok	kwok__S107	CellTypist_Low	Regulatory T cells	16
+kwok	kwok__S107	CellTypist_Low	Tcm/Naive helper T cells	6
+kwok	kwok__S107	CellTypist_Low	MEMP	2
+kwok	kwok__S107	CellTypist_Low	Neutrophil-myeloid progenitor	2
+kwok	kwok__S107	CellTypist_Low	Intestinal macrophages	2
+kwok	kwok__S107	CellTypist_Low	Cycling NK cells	1
+kwok	kwok__S107	CellTypist_Low	Non-classical monocytes	1
+kwok	kwok__S107	CellTypist_Low	Proliferative germinal center B cells	1
+kwok	kwok__S107	CellTypist_Low	Plasmablasts	1
+kwok	kwok__S107	CellTypist_Low	Transitional B cells	1
+kwok	kwok__S107	CellTypist_Low	DC3	1
+kwok	kwok__S107	CellTypist_High	Monocytes	1635
+kwok	kwok__S107	CellTypist_High	Granulocytes	4
+kwok	kwok__S107	CellTypist_High	pDC	1
+kwok	kwok__S107	CellTypist_High	Cycling cells	1
+kwok	kwok__S109	CellTypist_Low	Classical monocytes	3945
+kwok	kwok__S109	CellTypist_Low	Tcm/Naive helper T cells	46
+kwok	kwok__S109	CellTypist_Low	Regulatory T cells	37
+kwok	kwok__S109	CellTypist_Low	Monocytes	33
+kwok	kwok__S109	CellTypist_Low	Neutrophils	7
+kwok	kwok__S109	CellTypist_Low	Transitional NK	6
+kwok	kwok__S109	CellTypist_Low	Epithelial cells	4
+kwok	kwok__S109	CellTypist_Low	Intestinal macrophages	3
+kwok	kwok__S109	CellTypist_Low	T(agonist)	3
+kwok	kwok__S109	CellTypist_Low	Follicular B cells	2
+kwok	kwok__S109	CellTypist_Low	Transitional B cells	2
+kwok	kwok__S109	CellTypist_Low	Neutrophil-myeloid progenitor	1
+kwok	kwok__S109	CellTypist_Low	Erythrophagocytic macrophages	1
+kwok	kwok__S109	CellTypist_Low	Trm cytotoxic T cells	1
+kwok	kwok__S109	CellTypist_Low	Late erythroid	1
+kwok	kwok__S109	CellTypist_Low	Megakaryocytes/platelets	1
+kwok	kwok__S109	CellTypist_Low	Pro-B cells	1
+kwok	kwok__S109	CellTypist_Low	DC	1
+kwok	kwok__S109	CellTypist_Low	Germinal center B cells	1
+kwok	kwok__S109	CellTypist_Low	MEMP	1
+kwok	kwok__S109	CellTypist_High	Monocytes	4090
+kwok	kwok__S109	CellTypist_High	Granulocytes	3
+kwok	kwok__S109	CellTypist_High	Epithelial cells	2
+kwok	kwok__S109	CellTypist_High	Megakaryocytes/platelets	1
+kwok	kwok__S109	CellTypist_High	T cells	1
+kwok	kwok__S113	CellTypist_Low	Classical monocytes	3301
+kwok	kwok__S113	CellTypist_Low	Tcm/Naive helper T cells	67
+kwok	kwok__S113	CellTypist_Low	Monocytes	50
+kwok	kwok__S113	CellTypist_Low	Regulatory T cells	16
+kwok	kwok__S113	CellTypist_Low	Neutrophils	4
+kwok	kwok__S113	CellTypist_Low	Follicular B cells	4
+kwok	kwok__S113	CellTypist_Low	Transitional NK	4
+kwok	kwok__S113	CellTypist_Low	Trm cytotoxic T cells	3
+kwok	kwok__S113	CellTypist_Low	Epithelial cells	2
+kwok	kwok__S113	CellTypist_Low	Late erythroid	2
+kwok	kwok__S113	CellTypist_Low	Fibroblasts	1
+kwok	kwok__S113	CellTypist_Low	Non-classical monocytes	1
+kwok	kwok__S113	CellTypist_Low	CD16- NK cells	1
+kwok	kwok__S113	CellTypist_Low	Type 1 helper T cells	1
+kwok	kwok__S113	CellTypist_Low	Intermediate macrophages	1
+kwok	kwok__S113	CellTypist_Low	Myelocytes	1
+kwok	kwok__S113	CellTypist_Low	Plasma cells	1
+kwok	kwok__S113	CellTypist_Low	CRTAM+ gamma-delta T cells	1
+kwok	kwok__S113	CellTypist_Low	Cycling T cells	1
+kwok	kwok__S113	CellTypist_Low	Memory B cells	1
+kwok	kwok__S113	CellTypist_Low	MEMP	1
+kwok	kwok__S113	CellTypist_High	Monocytes	3460
+kwok	kwok__S113	CellTypist_High	T cells	2
+kwok	kwok__S113	CellTypist_High	Myelocytes	1
+kwok	kwok__S113	CellTypist_High	Macrophages	1
+kwok	kwok__S115	CellTypist_Low	Classical monocytes	1619
+kwok	kwok__S115	CellTypist_Low	Monocytes	47
+kwok	kwok__S115	CellTypist_Low	Regulatory T cells	46
+kwok	kwok__S115	CellTypist_Low	Tcm/Naive helper T cells	20
+kwok	kwok__S115	CellTypist_Low	Trm cytotoxic T cells	8
+kwok	kwok__S115	CellTypist_Low	Neutrophils	6
+kwok	kwok__S115	CellTypist_Low	Transitional NK	5
+kwok	kwok__S115	CellTypist_Low	Late erythroid	4
+kwok	kwok__S115	CellTypist_Low	Follicular B cells	2
+kwok	kwok__S115	CellTypist_Low	Mast cells	2
+kwok	kwok__S115	CellTypist_Low	MEMP	2
+kwok	kwok__S115	CellTypist_Low	Epithelial cells	2
+kwok	kwok__S115	CellTypist_Low	Intestinal macrophages	2
+kwok	kwok__S115	CellTypist_Low	Tem/Temra cytotoxic T cells	1
+kwok	kwok__S115	CellTypist_Low	Alveolar macrophages	1
+kwok	kwok__S115	CellTypist_Low	DC1	1
+kwok	kwok__S115	CellTypist_Low	ETP	1
+kwok	kwok__S115	CellTypist_Low	Tcm/Naive cytotoxic T cells	1
+kwok	kwok__S115	CellTypist_Low	Germinal center B cells	1
+kwok	kwok__S115	CellTypist_Low	Memory B cells	1
+kwok	kwok__S115	CellTypist_Low	ILC	1
+kwok	kwok__S115	CellTypist_Low	Non-classical monocytes	1
+kwok	kwok__S115	CellTypist_High	Monocytes	1765
+kwok	kwok__S115	CellTypist_High	Monocyte precursor	3
+kwok	kwok__S115	CellTypist_High	T cells	2
+kwok	kwok__S115	CellTypist_High	Cycling cells	1
+kwok	kwok__S115	CellTypist_High	ETP	1
+kwok	kwok__S115	CellTypist_High	Macrophages	1
+kwok	kwok__S115	CellTypist_High	HSC/MPP	1
+kwok	kwok__S117	CellTypist_Low	Classical monocytes	3361
+kwok	kwok__S117	CellTypist_Low	Regulatory T cells	215
+kwok	kwok__S117	CellTypist_Low	Monocytes	112
+kwok	kwok__S117	CellTypist_Low	Tcm/Naive helper T cells	111
+kwok	kwok__S117	CellTypist_Low	Trm cytotoxic T cells	15
+kwok	kwok__S117	CellTypist_Low	Memory B cells	10
+kwok	kwok__S117	CellTypist_Low	Late erythroid	10
+kwok	kwok__S117	CellTypist_Low	Non-classical monocytes	6
+kwok	kwok__S117	CellTypist_Low	Mast cells	6
+kwok	kwok__S117	CellTypist_Low	Myelocytes	5
+kwok	kwok__S117	CellTypist_Low	NK cells	5
+kwok	kwok__S117	CellTypist_Low	Erythrophagocytic macrophages	4
+kwok	kwok__S117	CellTypist_Low	Intestinal macrophages	4
+kwok	kwok__S117	CellTypist_Low	Transitional NK	4
+kwok	kwok__S117	CellTypist_Low	MEMP	4
+kwok	kwok__S117	CellTypist_Low	Age-associated B cells	3
+kwok	kwok__S117	CellTypist_Low	Plasma cells	3
+kwok	kwok__S117	CellTypist_Low	Double-positive thymocytes	2
+kwok	kwok__S117	CellTypist_Low	Alveolar macrophages	2
+kwok	kwok__S117	CellTypist_Low	DC2	2
+kwok	kwok__S117	CellTypist_Low	Kidney-resident macrophages	2
+kwok	kwok__S117	CellTypist_Low	Treg(diff)	1
+kwok	kwok__S117	CellTypist_Low	Plasmablasts	1
+kwok	kwok__S117	CellTypist_Low	Megakaryocytes/platelets	1
+kwok	kwok__S117	CellTypist_Low	Neutrophils	1
+kwok	kwok__S117	CellTypist_Low	Tem/Temra cytotoxic T cells	1
+kwok	kwok__S117	CellTypist_Low	Germinal center B cells	1
+kwok	kwok__S117	CellTypist_Low	Cycling T cells	1
+kwok	kwok__S117	CellTypist_Low	Epithelial cells	1
+kwok	kwok__S117	CellTypist_Low	Tem/Trm cytotoxic T cells	1
+kwok	kwok__S117	CellTypist_Low	Follicular B cells	1
+kwok	kwok__S117	CellTypist_Low	ILC3	1
+kwok	kwok__S117	CellTypist_Low	Kupffer cells	1
+kwok	kwok__S117	CellTypist_Low	Granulocytes	1
+kwok	kwok__S117	CellTypist_Low	Naive B cells	1
+kwok	kwok__S117	CellTypist_Low	CD8a/b(entry)	1
+kwok	kwok__S117	CellTypist_Low	NKT cells	1
+kwok	kwok__S117	CellTypist_Low	Small pre-B cells	1
+kwok	kwok__S117	CellTypist_Low	Cycling NK cells	1
+kwok	kwok__S117	CellTypist_Low	pDC	1
+kwok	kwok__S117	CellTypist_Low	Fibroblasts	1
+kwok	kwok__S117	CellTypist_High	Monocytes	3895
+kwok	kwok__S117	CellTypist_High	T cells	3
+kwok	kwok__S117	CellTypist_High	Granulocytes	2
+kwok	kwok__S117	CellTypist_High	Early MK	2
+kwok	kwok__S117	CellTypist_High	Myelocytes	2
+kwok	kwok__S117	CellTypist_High	Megakaryocytes/platelets	1
+kwok	kwok__S117	CellTypist_High	Cycling cells	1
+kwok	kwok__S119	CellTypist_Low	Classical monocytes	3018
+kwok	kwok__S119	CellTypist_Low	Regulatory T cells	134
+kwok	kwok__S119	CellTypist_Low	Monocytes	89
+kwok	kwok__S119	CellTypist_Low	Tcm/Naive helper T cells	56
+kwok	kwok__S119	CellTypist_Low	Non-classical monocytes	18
+kwok	kwok__S119	CellTypist_Low	Transitional NK	7
+kwok	kwok__S119	CellTypist_Low	Trm cytotoxic T cells	5
+kwok	kwok__S119	CellTypist_Low	Late erythroid	3
+kwok	kwok__S119	CellTypist_Low	Treg(diff)	3
+kwok	kwok__S119	CellTypist_Low	Mast cells	2
+kwok	kwok__S119	CellTypist_Low	pDC	2
+kwok	kwok__S119	CellTypist_Low	Epithelial cells	2
+kwok	kwok__S119	CellTypist_Low	Erythrophagocytic macrophages	2
+kwok	kwok__S119	CellTypist_Low	MEMP	2
+kwok	kwok__S119	CellTypist_Low	Follicular B cells	2
+kwok	kwok__S119	CellTypist_Low	DC2	2
+kwok	kwok__S119	CellTypist_Low	Myelocytes	2
+kwok	kwok__S119	CellTypist_Low	ILC3	1
+kwok	kwok__S119	CellTypist_Low	CMP	1
+kwok	kwok__S119	CellTypist_Low	Memory B cells	1
+kwok	kwok__S119	CellTypist_Low	Intestinal macrophages	1
+kwok	kwok__S119	CellTypist_Low	Naive B cells	1
+kwok	kwok__S119	CellTypist_High	Monocytes	3345
+kwok	kwok__S119	CellTypist_High	T cells	8
+kwok	kwok__S119	CellTypist_High	Macrophages	1
+plaque	plaque__GSM8029950	CellTypist_Low	Classical monocytes	9
+plaque	plaque__GSM8029950	CellTypist_Low	Promyelocytes	2
+plaque	plaque__GSM8029950	CellTypist_Low	CD16- NK cells	1
+plaque	plaque__GSM8029950	CellTypist_Low	Intermediate macrophages	1
+plaque	plaque__GSM8029950	CellTypist_High	Monocytes	9
+plaque	plaque__GSM8029950	CellTypist_High	Promyelocytes	2
+plaque	plaque__GSM8029950	CellTypist_High	HSC/MPP	1
+plaque	plaque__GSM8029950	CellTypist_High	Macrophages	1
+plaque	plaque__GSM8029952	CellTypist_Low	ILC3	1
+plaque	plaque__GSM8029952	CellTypist_Low	Fibroblasts	1
+plaque	plaque__GSM8029952	CellTypist_Low	Classical monocytes	1
+plaque	plaque__GSM8029952	CellTypist_High	B cells	1
+plaque	plaque__GSM8029952	CellTypist_High	Fibroblasts	1
+plaque	plaque__GSM8029952	CellTypist_High	Monocytes	1
+plaque	plaque__GSM8029954	CellTypist_Low	Classical monocytes	2
+plaque	plaque__GSM8029954	CellTypist_Low	Mast cells	2
+plaque	plaque__GSM8029954	CellTypist_Low	Endothelial cells	1
+plaque	plaque__GSM8029954	CellTypist_Low	CD16+ NK cells	1
+plaque	plaque__GSM8029954	CellTypist_Low	Alveolar macrophages	1
+plaque	plaque__GSM8029954	CellTypist_High	Monocytes	2
+plaque	plaque__GSM8029954	CellTypist_High	Mast cells	2
+plaque	plaque__GSM8029954	CellTypist_High	Endothelial cells	1
+plaque	plaque__GSM8029954	CellTypist_High	ILC	1
+plaque	plaque__GSM8029954	CellTypist_High	B cells	1
+plaque	plaque__GSM8029956	CellTypist_Low	Classical monocytes	4
+plaque	plaque__GSM8029956	CellTypist_High	Monocytes	4
+plaque	plaque__GSM8029958	CellTypist_Low	Classical monocytes	6
+plaque	plaque__GSM8029958	CellTypist_Low	Intermediate macrophages	1
+plaque	plaque__GSM8029958	CellTypist_Low	Alveolar macrophages	1
+plaque	plaque__GSM8029958	CellTypist_Low	Endothelial cells	1
+plaque	plaque__GSM8029958	CellTypist_Low	NK cells	1
+plaque	plaque__GSM8029958	CellTypist_High	Monocytes	8
+plaque	plaque__GSM8029958	CellTypist_High	Macrophages	1
+plaque	plaque__GSM8029958	CellTypist_High	Endothelial cells	1
+plaque	plaque__GSM8029960	CellTypist_Low	Classical monocytes	20
+plaque	plaque__GSM8029960	CellTypist_Low	Endothelial cells	6
+plaque	plaque__GSM8029960	CellTypist_Low	Myelocytes	1
+plaque	plaque__GSM8029960	CellTypist_Low	Alveolar macrophages	1
+plaque	plaque__GSM8029960	CellTypist_Low	Fibroblasts	1
+plaque	plaque__GSM8029960	CellTypist_High	Monocytes	20
+plaque	plaque__GSM8029960	CellTypist_High	Endothelial cells	3
+plaque	plaque__GSM8029960	CellTypist_High	Fibroblasts	3
+plaque	plaque__GSM8029960	CellTypist_High	Myelocytes	1
+plaque	plaque__GSM8029960	CellTypist_High	Epithelial cells	1
+plaque	plaque__GSM8029960	CellTypist_High	Macrophages	1

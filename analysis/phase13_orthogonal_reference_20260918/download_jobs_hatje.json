@@ -1,0 +1,31 @@
+[
+  {
+    "path": "hatje/evaluation_all_merged_bbknn.ipynb",
+    "url": "https://zenodo.org/api/records/15373124/files/evaluation_all_merged_bbknn.ipynb/content",
+    "expected_md5": "5ae7e3940b9c86793154c679e7f6804f",
+    "expected_bytes": 46148279
+  },
+  {
+    "path": "hatje/merge_all_annotated.py",
+    "url": "https://zenodo.org/api/records/15373124/files/merge_all_annotated.py/content",
+    "expected_md5": "72e78cbc4cc94627b5c54b58472e7b7c",
+    "expected_bytes": 3137
+  },
+  {
+    "path": "hatje/annotated.all_merged.h5ad",
+    "url": "https://zenodo.org/api/records/15373124/files/annotated.all_merged.h5ad/content",
+    "expected_md5": "65c5c8c3eb912ed3c5529233fad35144",
+    "expected_bytes": 3796338227
+  },
+  {
+    "path": "hatje/merge_all.py",
+    "url": "https://zenodo.org/api/records/15373124/files/merge_all.py/content",
+    "expected_md5": "556fddb97da7ad5707c73a97d7b1bca3",
+    "expected_bytes": 3371
+  },
+  {
+    "path": "source_raw/Hatje_supplementary.zip",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12539239/supplementaryFiles",
+    "magic_hex": "504b"
+  }
+]

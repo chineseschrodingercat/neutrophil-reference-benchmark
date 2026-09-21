@@ -1,0 +1,11 @@
+negative_group	method	n	false_positive	rejected	FPR
+B_T_monocyte_sorted	CellTypist_High	1778	0	0	0.0
+B_T_monocyte_sorted	CellTypist_Low	1778	0	0	0.0
+B_T_monocyte_sorted	M4_anchor	1778	8	0	0.0044994375703037125
+B_T_monocyte_sorted	SingleR_pruned	1778	1	17	0.0005624296962879641
+B_T_monocyte_sorted	SingleR_raw	1778	1	0	0.0005624296962879641
+NK_sorted	CellTypist_High	230	19	0	0.08260869565217391
+NK_sorted	CellTypist_Low	230	16	0	0.06956521739130435
+NK_sorted	M4_anchor	230	12	0	0.05217391304347826
+NK_sorted	SingleR_pruned	230	64	8	0.2782608695652174
+NK_sorted	SingleR_raw	230	66	0	0.28695652173913044

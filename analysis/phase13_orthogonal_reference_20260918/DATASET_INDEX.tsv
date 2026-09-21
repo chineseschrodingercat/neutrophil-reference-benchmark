@@ -1,0 +1,7 @@
+dataset	role	biological_scope	data_local	audit_local	source_url
+Hatje_2025	primary_composition	6 donors; 21 preparations	hatje/annotated.all_merged.h5ad;hatje/raw.tar.gz;hatje/raw_matrix.mtx	audit/hatje_flow_reference_medians.tsv	https://zenodo.org/records/15373124
+Kwok_2023	primary_paired_patient	39 participants; 48 samples; 9 acute/recovery pairs	kwok/	audit/kwok_sample_inventory.tsv;audit/kwok_acute_recovery_pairs.tsv	https://zenodo.org/records/7924238
+ABC_GSE149938	physical_identity_controls	2 neutrophil aliases; 103 mature and 382 earlier-stage matched cells	abc_atlas/GSE149938_umi_matrix.csv.gz	audit/abc_sort_identity_map.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE149938
+Bashore_GSE253904	tissue_ADT_validation	6 multimodal and 12 RNA-only samples	atherosclerosis/	audit/atherosclerosis_sample_inventory.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253904
+Liu_GSE161918	PBMC_ADT_transfer	47 subject aliases; 260456 unsorted cells; final clinical exclusions pending	covid19/GSE161918_AllBatches_SeuratObj.rds.gz	audit/covid_sample_inventory.tsv	https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE161918
+OConnell_SRP429744	bulk_backup_metadata_only	138 donors; all matched flow attributes; FASTQs not downloaded	source_raw/SRP429744_sra_records.xml	audit/SRP429744_matched_counts_metadata.tsv	https://identifiers.org/ncbi/insdc.sra:SRP429744

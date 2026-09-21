@@ -1,0 +1,103 @@
+{
+  "validation_date": "2026-09-20",
+  "frozen_files": 97,
+  "png_figures_identical_to_manuscript": [
+    {
+      "file": "Figure_1_References_and_QC.png",
+      "identical": true
+    },
+    {
+      "file": "Figure_2_Identity_and_depth.png",
+      "identical": true
+    },
+    {
+      "file": "Figure_3_Flow_and_filtering.png",
+      "identical": true
+    },
+    {
+      "file": "Figure_4_Patient_consequences.png",
+      "identical": true
+    },
+    {
+      "file": "Figure_5_Physical_and_tissue_controls.png",
+      "identical": true
+    },
+    {
+      "file": "Graphical_Abstract.png",
+      "identical": true
+    }
+  ],
+  "panel_tables_identical": [
+    {
+      "file": "Figure1_A.tsv",
+      "identical": true
+    },
+    {
+      "file": "Figure1_B.tsv",
+      "identical": true
+    },
+    {
+      "file": "Figure1_CDEF.tsv",
+      "identical": true
+    },
+    {
+      "file": "Figure2_A.tsv",
+      "identical": true
+    },
+    {
+      "file": "Figure2_B.tsv",
+      "identical": true
+    },
+    {
+      "file": "Figure2_CD.tsv",
+      "identical": true
+    },
+    {
+      "file": "Figure3_AB.tsv",
+      "identical": true
+    },
+    {
+      "file": "Figure3_C.tsv",
+      "identical": true
+    },
+    {
+      "file": "Figure4_A.tsv",
+      "identical": true
+    },
+    {
+      "file": "Figure4_B.tsv",
+      "identical": true
+    },
+    {
+      "file": "Figure4_C.tsv",
+      "identical": true
+    },
+    {
+      "file": "Figure4_D.tsv",
+      "identical": true
+    },
+    {
+      "file": "Figure5_A.tsv",
+      "identical": true
+    },
+    {
+      "file": "Figure5_B.tsv",
+      "identical": true
+    },
+    {
+      "file": "Figure5_CD.tsv",
+      "identical": true
+    },
+    {
+      "file": "Graphical_Abstract_patient_data.tsv",
+      "identical": true
+    },
+    {
+      "file": "statistical_annotations.tsv",
+      "identical": true
+    }
+  ],
+  "seven_sign_tests_reproduced": true,
+  "secret_pattern_hits": [],
+  "full_annotation_rerun": false
+}

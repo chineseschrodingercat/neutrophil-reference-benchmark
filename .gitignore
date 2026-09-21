@@ -1,0 +1,7 @@
+results/
+workspace/
+__pycache__/
+*.pyc
+.venv/
+.env
+*.partial

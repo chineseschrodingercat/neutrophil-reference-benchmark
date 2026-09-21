@@ -1,0 +1,31 @@
+{
+  "utc": "2026-09-19T04:37:28.376751+00:00",
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+  "executable": "C:\\ProgramData\\anaconda3\\python.exe",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "packages": {
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "anndata": "0.13.3.post0",
+    "scanpy": "1.12.4",
+    "celltypist": "1.7.1",
+    "h5py": "3.16.0",
+    "matplotlib": "3.11.2",
+    "PyMuPDF": null
+  },
+  "annotation_dependency_path": "C:/P003/phase9_20260913/deps",
+  "default_Anaconda_packages": {
+    "numpy": "2.4.3",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.7.2",
+    "anndata": "0.12.6",
+    "scanpy": null,
+    "celltypist": null,
+    "h5py": "3.12.1",
+    "matplotlib": "3.10.0"
+  },
+  "scope": "Records both currently installed package contexts. Frozen CellTypist annotations explicitly use the phase9 dependency path; the default Anaconda context is available for general processing. PDF export audit records its separate bundled runtime."
+}

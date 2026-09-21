@@ -1,0 +1,18 @@
+[
+  {
+    "file": "phase11_identity_recovery_20260913/IDENTITY_RECOVERY_RULE_V1.json",
+    "sha256": "81fca9c8b69ebb52cb2687bb4894c0091a451b6211a30197a17b6cf98c16039f"
+  },
+  {
+    "file": "phase11_identity_recovery_20260913/lock_identity_rule.py",
+    "sha256": "4119c61be9dae7dcbedc056d7c5ad2c775842e669cee573e71f036d8a5ec6880"
+  },
+  {
+    "file": "phase9_20260913/reference_model/Immune_All_Low.pkl",
+    "sha256": "290874d35dac039d4c9218c343fde4aac1077709b72a331ce7266f6828c36502"
+  },
+  {
+    "file": "phase10_20260913/reference_model/Immune_All_High.pkl",
+    "sha256": "a715fec36c2c421f7c4e31cf4cb4bea883eedab7fd7b20a4b76f091c22660448"
+  }
+]

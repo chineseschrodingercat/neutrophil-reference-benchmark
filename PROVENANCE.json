@@ -1,0 +1,595 @@
+{
+  "format": "1.0",
+  "release": "v1.0.0",
+  "source_package": "P003 Phase16 2026-09-19",
+  "unchanged_source_files": [
+    {
+      "path": "analysis/phase9_20260913/annotate_chang_rna_only.py",
+      "original": "code/phase9_20260913/annotate_chang_rna_only.py",
+      "sha256": "90e87f16ba15a9bd95de6ed9ad98559eb1b34efa68bb4c63be4974e5f0a07a2d",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase11_identity_recovery_20260913/IDENTITY_RECOVERY_RULE_V1.json",
+      "original": "code/phase11_identity_recovery_20260913/IDENTITY_RECOVERY_RULE_V1.json",
+      "sha256": "81fca9c8b69ebb52cb2687bb4894c0091a451b6211a30197a17b6cf98c16039f",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase11_identity_recovery_20260913/lock_identity_rule.py",
+      "original": "code/phase11_identity_recovery_20260913/lock_identity_rule.py",
+      "sha256": "4119c61be9dae7dcbedc056d7c5ad2c775842e669cee573e71f036d8a5ec6880",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase12_external_identity_20260918/aggregate_benchmark.py",
+      "original": "code/phase12_external_identity_20260918/aggregate_benchmark.py",
+      "sha256": "90340a606f7ef9633c4d1c2ce5fe3d08281e72f9fd6a3858481abf44813bdd01",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase12_external_identity_20260918/annotate_locked.py",
+      "original": "code/phase12_external_identity_20260918/annotate_locked.py",
+      "sha256": "4d6bff6fa093cec73c092087795e22823c89ce6c724d81efe62a42e386a1dd15",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase12_external_identity_20260918/audit_celltypist_api.py",
+      "original": "code/phase12_external_identity_20260918/audit_celltypist_api.py",
+      "sha256": "9a65e73a54994bd8821863e90a351d049755b1e69bbc4ffb14184122ef4e4548",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase12_external_identity_20260918/celltypist_official_api_parity.json",
+      "original": "code/phase12_external_identity_20260918/celltypist_official_api_parity.json",
+      "sha256": "2db10a19c99337256c539ae523994e6a89033809d238e6e43d1b632cba8f8087",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase12_external_identity_20260918/download_manifest.json",
+      "original": "code/phase12_external_identity_20260918/download_manifest.json",
+      "sha256": "689e84d9e7d05f97c4095e6a507627372adbd96804a5560b9766d284bec5dedf",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase12_external_identity_20260918/download_sources.py",
+      "original": "code/phase12_external_identity_20260918/download_sources.py",
+      "sha256": "f4448cbc9f283e877b57e2dea61d46353079b396f82a8ccff54dae731a8362dd",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase12_external_identity_20260918/export_R_inputs.py",
+      "original": "code/phase12_external_identity_20260918/export_R_inputs.py",
+      "sha256": "9ed009f650675d10515d2608bdd4d41dc8dd23af03f0835409872da7e0cbcab3",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase12_external_identity_20260918/export_depth_inputs.py",
+      "original": "code/phase12_external_identity_20260918/export_depth_inputs.py",
+      "sha256": "d05d9e6f3e10c85c8dfe6ff98ee3351f67879d0ee1b14514ced2090e39d64949",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase12_external_identity_20260918/frozen_input_hashes.json",
+      "original": "code/phase12_external_identity_20260918/frozen_input_hashes.json",
+      "sha256": "568fe99d8a67f6d01af6a70d09cce157e6baf20e1f745e44273130a6e05fc866",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase12_external_identity_20260918/prepare_R_reference.R",
+      "original": "code/phase12_external_identity_20260918/prepare_R_reference.R",
+      "sha256": "612a3139bbb8c3fdd0d37b3e0232333039f90668b2271607eeca76dc02bc1fbd",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase12_external_identity_20260918/prepare_matrices.py",
+      "original": "code/phase12_external_identity_20260918/prepare_matrices.py",
+      "sha256": "32ed239009f57b8268d24e27ffdda035e276e627e89f5ddda4371fdb75444f3e",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase12_external_identity_20260918/run_R_benchmark.R",
+      "original": "code/phase12_external_identity_20260918/run_R_benchmark.R",
+      "sha256": "a0e846869877292fe4f580cd495ec497f8224b8646f9ad9b1bcaf986c5eeb09c",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase12_external_identity_20260918/sample_manifest.json",
+      "original": "code/phase12_external_identity_20260918/sample_manifest.json",
+      "sha256": "061546a3274a969b8904f730fe218ac8e832e2e9e33343b6aab7e5348f125878",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase13_orthogonal_reference_20260918/REFERENCE_DISCREPANCIES.md",
+      "original": "code/phase13_orthogonal_reference_20260918/REFERENCE_DISCREPANCIES.md",
+      "sha256": "2db0fd816e85896a148945b55ffdec87539a33ee67f54853e714c06083b17c68",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase13_orthogonal_reference_20260918/audit_atherosclerosis.py",
+      "original": "code/phase13_orthogonal_reference_20260918/audit_atherosclerosis.py",
+      "sha256": "0fc59bad1ca291b02fc0f5570b83ef46d53743ac833608d2897f41eedc43ed36",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase13_orthogonal_reference_20260918/audit_metadata.py",
+      "original": "code/phase13_orthogonal_reference_20260918/audit_metadata.py",
+      "sha256": "160c271baf2605e4cea6ff022cf10ab763fddabb80bf3fa348817686c770a083",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase13_orthogonal_reference_20260918/download_jobs_hatje.json",
+      "original": "code/phase13_orthogonal_reference_20260918/download_jobs_hatje.json",
+      "sha256": "b490535f7d4a507097a9966c912e17c4a5f7aeee05a12637c31c3b74d98e276d",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase13_orthogonal_reference_20260918/download_jobs_kwok.json",
+      "original": "code/phase13_orthogonal_reference_20260918/download_jobs_kwok.json",
+      "sha256": "1c22c83bcfaf4531db15d4e3d1eebddfbc99fb3a7440d093ec8cdaaf04f2c9cd",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase13_orthogonal_reference_20260918/download_jobs_kwok_supp.json",
+      "original": "code/phase13_orthogonal_reference_20260918/download_jobs_kwok_supp.json",
+      "sha256": "9542e635dc051a0ce265895a5f67b98d544e6437fe83f49ea75f7362e960967c",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase13_orthogonal_reference_20260918/download_public.py",
+      "original": "code/phase13_orthogonal_reference_20260918/download_public.py",
+      "sha256": "be32fb51c7b1fdab214fb01b199cf4e33c31f5db31075ab125c3567a70ecb305",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase13_orthogonal_reference_20260918/verify_kwok_counts.py",
+      "original": "code/phase13_orthogonal_reference_20260918/verify_kwok_counts.py",
+      "sha256": "65e6f304fb507889146e9cca93114f885ff78f4e6e5580fe363ebef99328dd9f",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase14_orthogonal_benchmark_20260918/ANALYSIS_LOCK.json",
+      "original": "code/phase14_orthogonal_benchmark_20260918/ANALYSIS_LOCK.json",
+      "sha256": "b9e72efe63931058731568ae867c8c284dca3364201392aecd60f402b6a424a6",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase14_orthogonal_benchmark_20260918/ANALYSIS_PROTOCOL.md",
+      "original": "code/phase14_orthogonal_benchmark_20260918/ANALYSIS_PROTOCOL.md",
+      "sha256": "6c1885549867ffc34b3efd4d35399c6b1d2d58a0df4769a49e68b95092bfcd6b",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase14_orthogonal_benchmark_20260918/RUNTIME_CORRECTIONS.md",
+      "original": "code/phase14_orthogonal_benchmark_20260918/RUNTIME_CORRECTIONS.md",
+      "sha256": "072a883e992ed0fd760a51ba933c8d2f3d9f3d8bcaee9ebf21ca3a9cd4a45b39",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase14_orthogonal_benchmark_20260918/RUNTIME_CORRECTIONS_HASHES.json",
+      "original": "code/phase14_orthogonal_benchmark_20260918/RUNTIME_CORRECTIONS_HASHES.json",
+      "sha256": "21f46005b7d96ea0c6b79f2f2a7d09924dfdc26eaa24a999daacc20069bb92e8",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase14_orthogonal_benchmark_20260918/VERIFICATION.json",
+      "original": "code/phase14_orthogonal_benchmark_20260918/VERIFICATION.json",
+      "sha256": "5a93db0696169cdc1c070db7f04ef09716b0d09ca4841e1b7835c30d1ad76ffb",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase14_orthogonal_benchmark_20260918/add_diagnostics.py",
+      "original": "code/phase14_orthogonal_benchmark_20260918/add_diagnostics.py",
+      "sha256": "8955b3d27d662834a14561f928ebced7db15a022082ab20f46395aee486c88a1",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase14_orthogonal_benchmark_20260918/aggregate_results.py",
+      "original": "code/phase14_orthogonal_benchmark_20260918/aggregate_results.py",
+      "sha256": "f50a7e277f03db880e416998f164fccbb324ef3d65a37e1e534eabff1457f558",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase14_orthogonal_benchmark_20260918/annotate_rna.py",
+      "original": "code/phase14_orthogonal_benchmark_20260918/annotate_rna.py",
+      "sha256": "15b3bd67cd66af99f70f43fb758777f218f157590a92eda46c86568ed037ed63",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase14_orthogonal_benchmark_20260918/audit_singleR_native.R",
+      "original": "code/phase14_orthogonal_benchmark_20260918/audit_singleR_native.R",
+      "sha256": "61779f4187399f086a9a5208d964d230ce4d5a5d9b73028fdb6a0d8b4659b93f",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase14_orthogonal_benchmark_20260918/build_protein_reference.py",
+      "original": "code/phase14_orthogonal_benchmark_20260918/build_protein_reference.py",
+      "sha256": "a4227086882b8c8ea3f8f4cac3fb7d65873ffd72a958657d87df8476773578a2",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase14_orthogonal_benchmark_20260918/decompose_filter_effects.py",
+      "original": "code/phase14_orthogonal_benchmark_20260918/decompose_filter_effects.py",
+      "sha256": "2257a0234b2526df410ff99ebe45dac36485b62912d44877e34f07955f9c738c",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase14_orthogonal_benchmark_20260918/diagnose_annotation_losses.py",
+      "original": "code/phase14_orthogonal_benchmark_20260918/diagnose_annotation_losses.py",
+      "sha256": "e402711ca92acf8cd091fc931c5b6225ad35268316df262ba1159b8a92143d2f",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase14_orthogonal_benchmark_20260918/export_figure_data.py",
+      "original": "code/phase14_orthogonal_benchmark_20260918/export_figure_data.py",
+      "sha256": "bde5f15b79b81a1094e544b0060461c91bbbd631ecbbd362b03e58ad90c8935e",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase14_orthogonal_benchmark_20260918/label_semantic_sensitivity.py",
+      "original": "code/phase14_orthogonal_benchmark_20260918/label_semantic_sensitivity.py",
+      "sha256": "56ac7252568713dbc97b4902297d01aa33c48ddd7f4132175a6cfc90f1013da5",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase14_orthogonal_benchmark_20260918/prepare_inputs.py",
+      "original": "code/phase14_orthogonal_benchmark_20260918/prepare_inputs.py",
+      "sha256": "ce91cedb35c238bc91437427a1ee537285311152d440c82d3f28ce28f0645e0a",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase14_orthogonal_benchmark_20260918/run_reference_methods.R",
+      "original": "code/phase14_orthogonal_benchmark_20260918/run_reference_methods.R",
+      "sha256": "cc37150bee02af9cd75a5c8a11360ca40a61414a2eafbc5634395977729f612b",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase14_orthogonal_benchmark_20260918/run_singleR_priority.R",
+      "original": "code/phase14_orthogonal_benchmark_20260918/run_singleR_priority.R",
+      "sha256": "a05d71ced8f2152477ebe035bc15d849cec1b16db51938afb7d61d64f36bcc96",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase14_orthogonal_benchmark_20260918/summarize_inference.py",
+      "original": "code/phase14_orthogonal_benchmark_20260918/summarize_inference.py",
+      "sha256": "0f33c43bd5c08b600932a0f074ff2567c4bfb63496d8198fb8ab6798934a46f2",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase14_orthogonal_benchmark_20260918/verify_phase14.py",
+      "original": "code/phase14_orthogonal_benchmark_20260918/verify_phase14.py",
+      "sha256": "6e7f57cf0f9c290243049fba9232825cf7da754db5c051c77cf95420f3a7d4f4",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase13_orthogonal_reference_20260918/DATASET_INDEX.tsv",
+      "original": "code/phase13_orthogonal_reference_20260918/DATASET_INDEX.tsv",
+      "sha256": "a23b1e29ab6d80da22aa8c68fdc70a5f931e62696426c7491f9e6650009e9e60",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase13_orthogonal_reference_20260918/audit/abc_sort_identity_map.tsv",
+      "original": "code/phase13_orthogonal_reference_20260918/audit/abc_sort_identity_map.tsv",
+      "sha256": "e043534c45edb18800b2578791be521c0f409ca982406d881e3e51987f051eea",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase13_orthogonal_reference_20260918/audit/atherosclerosis_sample_inventory.tsv",
+      "original": "code/phase13_orthogonal_reference_20260918/audit/atherosclerosis_sample_inventory.tsv",
+      "sha256": "10c67c8969667bc15984d50e3cb523d00a8da80f9998793217c03f5a45456531",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase13_orthogonal_reference_20260918/audit/hatje_author_cached_fractions.tsv",
+      "original": "code/phase13_orthogonal_reference_20260918/audit/hatje_author_cached_fractions.tsv",
+      "sha256": "3d216fce1cf2c314162eb9bdab7afd60acc17297a85bb19fa65c155349c8bbb8",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase13_orthogonal_reference_20260918/audit/hatje_flow_reference_medians.tsv",
+      "original": "code/phase13_orthogonal_reference_20260918/audit/hatje_flow_reference_medians.tsv",
+      "sha256": "5d254f35e9dc1154731cd7677893ece4a3d970d0cf0a4e9ce650ab376802aa5f",
+      "copied_without_change": true
+    },
+    {
+      "path": "analysis/phase13_orthogonal_reference_20260918/audit/kwok_acute_recovery_pairs.tsv",
+      "original": "code/phase13_orthogonal_reference_20260918/audit/kwok_acute_recovery_pairs.tsv",
+      "sha256": "6cad40e2b13fdb2a13748791371e897497d1659210f9c7c45947e3bf17f81c7e",
+      "copied_without_change": true
+    },
+    {
+      "path": "environment/environment_python.json",
+      "original": "code/environment/environment_python.json",
+      "sha256": "6817b8267642b913018fba44cfe1e975ac97f1365d9032fbb3e027b949a1298c",
+      "copied_without_change": true
+    },
+    {
+      "path": "environment/R_priority_session_0.txt",
+      "original": "code/environment/R_priority_session_0.txt",
+      "sha256": "31e290772349d5f1c889107a4bc47019cd87a019290c426498eaaf370aa82c9a",
+      "copied_without_change": true
+    },
+    {
+      "path": "environment/R_priority_session_1.txt",
+      "original": "code/environment/R_priority_session_1.txt",
+      "sha256": "31e290772349d5f1c889107a4bc47019cd87a019290c426498eaaf370aa82c9a",
+      "copied_without_change": true
+    },
+    {
+      "path": "environment/R_session_group0_.txt",
+      "original": "code/environment/R_session_group0_.txt",
+      "sha256": "78635d475c74f707b3259d23057db4f060ef6dbab41ce54a582b8926c1e68406",
+      "copied_without_change": true
+    },
+    {
+      "path": "environment/R_session_group0_hatje.txt",
+      "original": "code/environment/R_session_group0_hatje.txt",
+      "sha256": "78635d475c74f707b3259d23057db4f060ef6dbab41ce54a582b8926c1e68406",
+      "copied_without_change": true
+    },
+    {
+      "path": "environment/R_session_group0_kwok_plaque.txt",
+      "original": "code/environment/R_session_group0_kwok_plaque.txt",
+      "sha256": "78635d475c74f707b3259d23057db4f060ef6dbab41ce54a582b8926c1e68406",
+      "copied_without_change": true
+    },
+    {
+      "path": "environment/R_session_group1_hatje.txt",
+      "original": "code/environment/R_session_group1_hatje.txt",
+      "sha256": "78635d475c74f707b3259d23057db4f060ef6dbab41ce54a582b8926c1e68406",
+      "copied_without_change": true
+    },
+    {
+      "path": "environment/R_session_group1_kwok_plaque.txt",
+      "original": "code/environment/R_session_group1_kwok_plaque.txt",
+      "sha256": "78635d475c74f707b3259d23057db4f060ef6dbab41ce54a582b8926c1e68406",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/sources/p12_depth_by_library.tsv",
+      "original": "code/phase15_main_figures_20260919/sources/p12_depth_by_library.tsv",
+      "sha256": "db89803933ffd3d1f403590df41d5766ab3a980c11117a8991fb7024c0455652",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/sources/p12_method_comparison_by_library.tsv",
+      "original": "code/phase15_main_figures_20260919/sources/p12_method_comparison_by_library.tsv",
+      "sha256": "2177bd1d44e26fa2f817fb0460b5b93680e9f6941184578c7cd6629b4f7bdb9c",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/sources/p14_abc_by_donor_subtype.tsv",
+      "original": "code/phase15_main_figures_20260919/sources/p14_abc_by_donor_subtype.tsv",
+      "sha256": "d06d26300fddd7006fed75b0152025a4e22b25e0d83cb738d7a74ef3e5ee7894",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/sources/p14_abc_control_summary.tsv",
+      "original": "code/phase15_main_figures_20260919/sources/p14_abc_control_summary.tsv",
+      "sha256": "15630db54a11aad4e772638f0f5e064a2be804ffaa7fdfadc949caf6f9260190",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/sources/p14_abc_negative_lineage_error.tsv",
+      "original": "code/phase15_main_figures_20260919/sources/p14_abc_negative_lineage_error.tsv",
+      "sha256": "0b71fc877f3482481d12bf75bce88ff109081717db040e62f6c7b9c1de02c565",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/sources/p14_abc_sort_discordant_cells.tsv",
+      "original": "code/phase15_main_figures_20260919/sources/p14_abc_sort_discordant_cells.tsv",
+      "sha256": "c85fdbcf30a41441ce9f6d67ef5376518314b53c2d27dbd08ed6b9e63c8140aa",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/sources/p14_CellTypist_label_scope_by_sample.tsv",
+      "original": "code/phase15_main_figures_20260919/sources/p14_CellTypist_label_scope_by_sample.tsv",
+      "sha256": "10f732278914b480791503c78b537540c7c94516a6bf0db7d09c1c3488869ffe",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/sources/p14_CellTypist_label_scope_summary.tsv",
+      "original": "code/phase15_main_figures_20260919/sources/p14_CellTypist_label_scope_summary.tsv",
+      "sha256": "9b345c77272c63f34ac9e84534190f3d6299e063f55e81739445659333602adf",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/sources/p14_CellTypist_missed_positive_confidence.tsv",
+      "original": "code/phase15_main_figures_20260919/sources/p14_CellTypist_missed_positive_confidence.tsv",
+      "sha256": "955e023efb672cc14846da2af41c2a6b0cd5df0494754c7666be705992cf2663",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/sources/p14_completion_by_sample.tsv",
+      "original": "code/phase15_main_figures_20260919/sources/p14_completion_by_sample.tsv",
+      "sha256": "8ded8c810466d3b51fafeab5001b5b0d308619319ca6637376c50221d4ec5b1c",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/sources/p14_hatje_author_fraction_reconciliation.tsv",
+      "original": "code/phase15_main_figures_20260919/sources/p14_hatje_author_fraction_reconciliation.tsv",
+      "sha256": "53ac904f8fc2d917bfcb128dfb4fa9b733317b98eea21f24d1a08d3d78b99cbc",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/sources/p14_hatje_donor_errors.tsv",
+      "original": "code/phase15_main_figures_20260919/sources/p14_hatje_donor_errors.tsv",
+      "sha256": "9af296aa07b1af5be2268170c1cbf0ccb5fa4c9e57d1e832f3b693d374df4d2a",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/sources/p14_hatje_error_summary.tsv",
+      "original": "code/phase15_main_figures_20260919/sources/p14_hatje_error_summary.tsv",
+      "sha256": "f6ace4e9c5f229db6e86684f0618ccdaf5c1931ba70db7ba59b5ca0dbf782f8b",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/sources/p14_hatje_paired_method_comparison.tsv",
+      "original": "code/phase15_main_figures_20260919/sources/p14_hatje_paired_method_comparison.tsv",
+      "sha256": "689836b1f57cbd358fe90e7af1d9f211ee0748f638f519856a91970b546f796f",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/sources/p14_hatje_QC_error_change.tsv",
+      "original": "code/phase15_main_figures_20260919/sources/p14_hatje_QC_error_change.tsv",
+      "sha256": "3f43837951e41e3e77fbacd03e9449559b27a62f0a3ba8565b582e379e7f4336",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/sources/p14_hatje_sample_errors.tsv",
+      "original": "code/phase15_main_figures_20260919/sources/p14_hatje_sample_errors.tsv",
+      "sha256": "ea9b710e52acd4b25ca86bd70b8c86c699ae230d4cd9b9ccadbf8930df22b0d2",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/sources/p14_hatje_source_label_QC_decomposition.tsv",
+      "original": "code/phase15_main_figures_20260919/sources/p14_hatje_source_label_QC_decomposition.tsv",
+      "sha256": "6504db2ec0709ce86dcdf5e40b9ad6645031264c627c818254168cc0aa13ce0a",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/sources/p14_kwok_all_patient_pairs.tsv",
+      "original": "code/phase15_main_figures_20260919/sources/p14_kwok_all_patient_pairs.tsv",
+      "sha256": "7b73480b249036b51ff59bd65dcef8bb80b163c066c660c67371ca5deaa26587",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/sources/p14_Kwok_filter_pruning_decomposition.tsv",
+      "original": "code/phase15_main_figures_20260919/sources/p14_Kwok_filter_pruning_decomposition.tsv",
+      "sha256": "85d30017e6328e36aed7859836896fa7d3008a7d9449a95adfe8a8d07e41a0cc",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/sources/p14_kwok_joint_annotation_context_only.tsv",
+      "original": "code/phase15_main_figures_20260919/sources/p14_kwok_joint_annotation_context_only.tsv",
+      "sha256": "1a3c088fd5c9b6f4d0b3838cbdbba148dd886998b5ca9086b5a0c9f0f8a7b99f",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/sources/p14_Kwok_paired_filter_pruning_decomposition.tsv",
+      "original": "code/phase15_main_figures_20260919/sources/p14_Kwok_paired_filter_pruning_decomposition.tsv",
+      "sha256": "7e331b78b4dae282b2237c6da6e4f422864b7e0a31b13ebf425001cf34fb224a",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/sources/p14_kwok_patient_pair_summary.tsv",
+      "original": "code/phase15_main_figures_20260919/sources/p14_kwok_patient_pair_summary.tsv",
+      "sha256": "b241dd9fc22668b6ac9245989a5cf4ffa58b3c9000ec585c6eb61dc4bc3527c1",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/sources/p14_Kwok_protein_QC_failure_reasons.tsv",
+      "original": "code/phase15_main_figures_20260919/sources/p14_Kwok_protein_QC_failure_reasons.tsv",
+      "sha256": "48c7a6e0925ef5bd610bf1fd45a5a07b279bffc184277921da696fbf1f3b33ab",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/sources/p14_M4_positive_loss_reasons.tsv",
+      "original": "code/phase15_main_figures_20260919/sources/p14_M4_positive_loss_reasons.tsv",
+      "sha256": "b83fdfe07ac6473427c252c4c6f9862602d440233f9c5277edc448a12ec4ff78",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/sources/p14_paired_change_bootstrap.tsv",
+      "original": "code/phase15_main_figures_20260919/sources/p14_paired_change_bootstrap.tsv",
+      "sha256": "b387efd5b8bad62329afcf9d29436b564e07a459cb1436eb98e205ac798f4c25",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/sources/p14_participant_bootstrap_estimates.tsv",
+      "original": "code/phase15_main_figures_20260919/sources/p14_participant_bootstrap_estimates.tsv",
+      "sha256": "5c2d420cdbb98d4d9800fc1dc342bd704beba8339eb18ede9d3e6c3939eb98b3",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/sources/p14_participant_paired_method_differences.tsv",
+      "original": "code/phase15_main_figures_20260919/sources/p14_participant_paired_method_differences.tsv",
+      "sha256": "d50c3026874403ffbe24d78f9c6731f9a8109a28850964a71c4d9337cc1fd7d4",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/sources/p14_protein_method_metrics_by_sample.tsv",
+      "original": "code/phase15_main_figures_20260919/sources/p14_protein_method_metrics_by_sample.tsv",
+      "sha256": "f852739eb66927017adecac6280fc581d743ae69f79fec3e9966c4cd2665a9c1",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/sources/p14_protein_method_summary.tsv",
+      "original": "code/phase15_main_figures_20260919/sources/p14_protein_method_summary.tsv",
+      "sha256": "d694f685f1e9842195ea6ecf9b75898068db37942bf45358a90280d58fc0b7f5",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/sources/p14_protein_positive_CellTypist_labels.tsv",
+      "original": "code/phase15_main_figures_20260919/sources/p14_protein_positive_CellTypist_labels.tsv",
+      "sha256": "068164a45b3720ff685293ea17535cdae36f6dc91374367fe444a8a38bddbc69",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/sources/p14_protein_QC_retention.tsv",
+      "original": "code/phase15_main_figures_20260919/sources/p14_protein_QC_retention.tsv",
+      "sha256": "558455d9f3313776f23b124e2b1e06384c62207321349199d949c2f85042e63c",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/sources/p14_QC_by_sample.tsv",
+      "original": "code/phase15_main_figures_20260919/sources/p14_QC_by_sample.tsv",
+      "sha256": "35c19e7b82cea15bee4110f91600e28da2585b03191a5e6ddc6b94bc5e9c615c",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/sources/phase14_verification.json",
+      "original": "code/phase15_main_figures_20260919/sources/phase14_verification.json",
+      "sha256": "5a93db0696169cdc1c070db7f04ef09716b0d09ca4841e1b7835c30d1ad76ffb",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/sources/protein_S066.tsv.gz",
+      "original": "code/phase15_main_figures_20260919/sources/protein_S066.tsv.gz",
+      "sha256": "1e8eb707763b36c979c86baa33b6de9cf7f46c952052e67fe7b681c42fe2706d",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/sources/protein_S066_CONV.tsv.gz",
+      "original": "code/phase15_main_figures_20260919/sources/protein_S066_CONV.tsv.gz",
+      "sha256": "6fdade4dde8b89d04ed971be2b205eb4e2583ea451edda338aae85cfe963f319",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/sources/protein_S090.tsv.gz",
+      "original": "code/phase15_main_figures_20260919/sources/protein_S090.tsv.gz",
+      "sha256": "c92dd428a5ba94ccec5eba7c4804797b3f5a62d138753a26639f7fe24a0fe74a",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/sources/protein_S090_CONV.tsv.gz",
+      "original": "code/phase15_main_figures_20260919/sources/protein_S090_CONV.tsv.gz",
+      "sha256": "be10e88f66c33e49594bd7d70b6e7f65934ed1a25e9a3783e29861a88143a6d8",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/sources/reference_coverage.tsv",
+      "original": "code/phase15_main_figures_20260919/sources/reference_coverage.tsv",
+      "sha256": "6a857a262766e5df61b45a44266d39be59167c59ad95391174b5ab3fc93f5c28",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/statistical_annotations.tsv",
+      "original": "source_data/statistical_annotations.tsv",
+      "sha256": "30ff8bba4ac3acb28ed111521596fb513f3a27a3a9d5a143086fbc1d1728ce20",
+      "copied_without_change": true
+    },
+    {
+      "path": "figure_inputs/STATISTICAL_ANNOTATION_PLAN.md",
+      "original": "code/phase15_main_figures_20260919/STATISTICAL_ANNOTATION_PLAN.md",
+      "sha256": "200abcb9a31b588ad7cbb10e32750d870fe16184884e4e47a4b78edc8dac339e",
+      "copied_without_change": true
+    }
+  ],
+  "adapted_files": {
+    "reproduce_figures.py": "Only input/output roots and font fallback changed; scientific plotting/statistical calculations retained.",
+    "reproduce_statistics.py": "Only input/output roots changed."
+  },
+  "large_matrices_and_models_included": false,
+  "manuscript_and_literature_included": false
+}
