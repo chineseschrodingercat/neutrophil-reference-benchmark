@@ -1,0 +1,15 @@
+{
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+  "packages": {
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "anndata": "0.13.3.post0",
+    "scanpy": "1.12.4",
+    "celltypist": "1.7.1",
+    "h5py": "3.16.0",
+    "matplotlib": "3.11.2",
+    "PyMuPDF": null
+  }
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "file": "markers/identity_rule.json",
+    "sha256": "7edbf5f025e7bb4f37759b7a921a9603d2fac0ab5a80518ac70a28dad95dbead",
+    "source_sha256": "81fca9c8b69ebb52cb2687bb4894c0091a451b6211a30197a17b6cf98c16039f"
+  },
+  {
+    "file": "markers/marker_rule.py",
+    "sha256": "533c60cd4c22760f031913ebfcbef0e1b02560f51fdf6346ceb7012e7a179b0f",
+    "source_sha256": "4119c61be9dae7dcbedc056d7c5ad2c775842e669cee573e71f036d8a5ec6880"
+  },
+  {
+    "file": "markers/reference_model/Immune_All_Low.pkl",
+    "sha256": "290874d35dac039d4c9218c343fde4aac1077709b72a331ce7266f6828c36502"
+  },
+  {
+    "file": "markers/reference_model/Immune_All_High.pkl",
+    "sha256": "a715fec36c2c421f7c4e31cf4cb4bea883eedab7fd7b20a4b76f091c22660448"
+  }
+]

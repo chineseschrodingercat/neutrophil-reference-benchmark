@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.gz binary
+*.rds binary
+*.Rds binary
+*.npz binary
+environment/models/*.txt -text
+environment/models/*.tsv -text

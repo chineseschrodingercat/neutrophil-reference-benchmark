@@ -1,0 +1,6 @@
+# Tested reference installation for the offline replay, CPython 3.13.5
+numpy==2.4.3
+pandas==3.1.1
+matplotlib==3.10.0
+scipy==1.18.1
+Pillow==11.1.0

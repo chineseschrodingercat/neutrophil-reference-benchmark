@@ -1,6 +1,6 @@
 # Statistical annotations for the main figures
 
-This is a presentation-stage addition requested on 19 September 2026 after the completed descriptive results had been inspected. It is explanatory, not a prospectively registered confirmatory analysis. It preserves every original method, reference label, QC rule, sample and reported result.
+The seven explanatory comparisons were specified after inspecting descriptive results. They were defined before computing their P values. No cell was treated as an independent participant.
 
 The complete comparison family is fixed here before calculating its p values:
 

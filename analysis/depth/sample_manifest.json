@@ -1,0 +1,65 @@
+[
+  {
+    "study": "GSE188288",
+    "GSM": "GSM5676978",
+    "files": [
+      "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5676nnn/GSM5676978/suppl/GSM5676978_Neut_F1_sc_50K.h5"
+    ],
+    "title": "Neut_F1_sc_50K",
+    "organism": "Homo sapiens"
+  },
+  {
+    "study": "GSE188288",
+    "GSM": "GSM5676979",
+    "files": [
+      "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5676nnn/GSM5676979/suppl/GSM5676979_Neut_F2_sc_50K.h5"
+    ],
+    "title": "Neut_F2_sc_50K",
+    "organism": "Homo sapiens"
+  },
+  {
+    "study": "GSE188288",
+    "GSM": "GSM5676980",
+    "files": [
+      "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5676nnn/GSM5676980/suppl/GSM5676980_Neut_F3_sc_50K.h5"
+    ],
+    "title": "Neut_F3_sc_50K",
+    "organism": "Homo sapiens"
+  },
+  {
+    "study": "GSE188288",
+    "GSM": "GSM5676981",
+    "files": [
+      "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5676nnn/GSM5676981/suppl/GSM5676981_Neut_M0_sc_50K.h5"
+    ],
+    "title": "Neut_M0_sc_50K",
+    "organism": "Homo sapiens"
+  },
+  {
+    "study": "GSE188288",
+    "GSM": "GSM5676982",
+    "files": [
+      "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5676nnn/GSM5676982/suppl/GSM5676982_Neut_M1_sc_25K.h5"
+    ],
+    "title": "Neut_M1_sc_25K",
+    "organism": "Homo sapiens"
+  },
+  {
+    "study": "GSE188288",
+    "GSM": "GSM5676983",
+    "files": [
+      "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5676nnn/GSM5676983/suppl/GSM5676983_Neut_M2_sc_50K.h5"
+    ],
+    "title": "Neut_M2_sc_50K",
+    "organism": "Homo sapiens"
+  },
+  {
+    "study": "GSE188288",
+    "GSM": "GSM5676984",
+    "files": [
+      "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5676nnn/GSM5676984/suppl/GSM5676984_Neut_M3_sc_50K.h5"
+    ],
+    "title": "Neut_M3_sc_50K",
+    "organism": "Homo sapiens"
+  }
+]

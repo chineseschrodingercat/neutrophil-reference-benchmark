@@ -1,0 +1,47 @@
+[
+  {
+    "path": "abc_atlas/GSE149938_barcodes_for_B_NK_Mo_Neu.txt.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE149nnn/GSE149938/suppl/GSE149938_barcodes_for_B_NK_Mo_Neu.txt.gz",
+    "magic_hex": "1f8b"
+  },
+  {
+    "path": "abc_atlas/GSE149938_barcodes_for_ery_T.txt.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE149nnn/GSE149938/suppl/GSE149938_barcodes_for_ery_T.txt.gz",
+    "magic_hex": "1f8b"
+  },
+  {
+    "path": "abc_atlas/GSE149938_umi_matrix.csv.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE149nnn/GSE149938/suppl/GSE149938_umi_matrix.csv.gz",
+    "magic_hex": "1f8b"
+  },
+  {
+    "path": "abc_atlas/GSM4793029_B.txt.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4793nnn/GSM4793029/suppl/GSM4793029_B.txt.gz",
+    "magic_hex": "1f8b"
+  },
+  {
+    "path": "abc_atlas/GSM4793030_NK.txt.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4793nnn/GSM4793030/suppl/GSM4793030_NK.txt.gz",
+    "magic_hex": "1f8b"
+  },
+  {
+    "path": "abc_atlas/GSM4793031_T.txt.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4793nnn/GSM4793031/suppl/GSM4793031_T.txt.gz",
+    "magic_hex": "1f8b"
+  },
+  {
+    "path": "abc_atlas/GSM4793032_Mo.txt.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4793nnn/GSM4793032/suppl/GSM4793032_Mo.txt.gz",
+    "magic_hex": "1f8b"
+  },
+  {
+    "path": "abc_atlas/GSM4793033_Neu.txt.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4793nnn/GSM4793033/suppl/GSM4793033_Neu.txt.gz",
+    "magic_hex": "1f8b"
+  },
+  {
+    "path": "abc_atlas/GSM4793034_Ery.txt.gz",
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM4793nnn/GSM4793034/suppl/GSM4793034_Ery.txt.gz",
+    "magic_hex": "1f8b"
+  }
+]

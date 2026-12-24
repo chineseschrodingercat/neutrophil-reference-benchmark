@@ -1,0 +1,1071 @@
+sample	cell	primary	alt	reference	call	main_after	alt_after	count
+CS01	g1	False	False	negative	other			12
+CS01	g2	False	False	positive	target			5
+CS01	g3	False	False	unknown	other			13
+CS01	g4	False	False	unknown	reject			4
+CS01	g5	False	False	unknown	target			6
+CS01	g6	True	False	negative	other	other		303
+CS01	g7	True	False	negative	reject	reject		2
+CS01	g8	True	False	positive	reject	reject		3
+CS01	g9	True	False	positive	target	target		291
+CS01	g10	True	False	unknown	other	other		116
+CS01	g11	True	False	unknown	other	reject		1
+CS01	g12	True	False	unknown	reject	reject		10
+CS01	g13	True	False	unknown	target	reject		1
+CS01	g14	True	False	unknown	target	target		514
+CS01	g15	True	True	negative	other	other	other	5
+CS01	g16	True	True	negative	reject	reject	other	1
+CS01	g17	True	True	positive	reject	reject	reject	5
+CS01	g18	True	True	positive	target	target	reject	1
+CS01	g19	True	True	positive	target	target	target	1481
+CS01	g20	True	True	unknown	other	other	other	2
+CS01	g21	True	True	unknown	reject	reject	reject	10
+CS01	g22	True	True	unknown	target	target	reject	5
+CS01	g23	True	True	unknown	target	target	target	3762
+CS02	g24	False	False	positive	target			2
+CS02	g25	False	False	unknown	other			10
+CS02	g26	False	False	unknown	target			6
+CS02	g27	True	False	positive	target	target		180
+CS02	g28	True	False	unknown	other	other		237
+CS02	g29	True	False	unknown	reject	reject		11
+CS02	g30	True	False	unknown	target	target		422
+CS02	g31	True	True	positive	reject	reject	reject	1
+CS02	g32	True	True	positive	target	target	target	964
+CS02	g33	True	True	unknown	other	other	other	3
+CS02	g34	True	True	unknown	other	reject	other	1
+CS02	g35	True	True	unknown	reject	reject	other	2
+CS02	g36	True	True	unknown	target	reject	reject	1
+CS02	g37	True	True	unknown	target	target	target	3095
+CS03	g38	False	False	negative	other			1
+CS03	g39	False	False	positive	reject			1
+CS03	g40	False	False	unknown	other			22
+CS03	g41	False	False	unknown	target			1
+CS03	g42	True	False	negative	other	other		47
+CS03	g43	True	False	positive	other	other		2
+CS03	g44	True	False	positive	target	reject		1
+CS03	g45	True	False	positive	target	target		279
+CS03	g46	True	False	unknown	other	other		680
+CS03	g47	True	False	unknown	reject	reject		21
+CS03	g48	True	False	unknown	target	target		141
+CS03	g49	True	True	negative	other	other	other	5
+CS03	g50	True	True	positive	reject	reject	reject	1
+CS03	g51	True	True	positive	target	target	reject	2
+CS03	g52	True	True	positive	target	target	target	3303
+CS03	g53	True	True	unknown	other	other	other	50
+CS03	g54	True	True	unknown	other	other	reject	1
+CS03	g55	True	True	unknown	reject	reject	other	1
+CS03	g56	True	True	unknown	reject	reject	reject	5
+CS03	g57	True	True	unknown	target	target	target	1568
+CS05	g58	False	False	negative	other			3
+CS05	g59	False	False	positive	target			1
+CS05	g60	False	False	unknown	other			10
+CS05	g61	False	False	unknown	reject			1
+CS05	g62	False	False	unknown	target			2
+CS05	g63	True	False	negative	other	other		490
+CS05	g64	True	False	negative	reject	reject		7
+CS05	g65	True	False	negative	target	target		1
+CS05	g66	True	False	positive	reject	reject		4
+CS05	g67	True	False	positive	target	target		223
+CS05	g68	True	False	unknown	other	other		300
+CS05	g69	True	False	unknown	reject	other		1
+CS05	g70	True	False	unknown	reject	reject		26
+CS05	g71	True	False	unknown	target	target		73
+CS05	g72	True	True	negative	other	other	other	31
+CS05	g73	True	True	negative	other	other	reject	1
+CS05	g74	True	True	negative	reject	reject	reject	1
+CS05	g75	True	True	positive	reject	reject	reject	22
+CS05	g76	True	True	positive	target	target	reject	2
+CS05	g77	True	True	positive	target	target	target	3827
+CS05	g78	True	True	unknown	other	other	other	26
+CS05	g79	True	True	unknown	reject	reject	other	3
+CS05	g80	True	True	unknown	reject	reject	reject	17
+CS05	g81	True	True	unknown	target	target	reject	7
+CS05	g82	True	True	unknown	target	target	target	1153
+CS08	g83	False	False	positive	reject			2
+CS08	g84	False	False	positive	target			3
+CS08	g85	False	False	unknown	other			22
+CS08	g86	False	False	unknown	reject			3
+CS08	g87	False	False	unknown	target			2
+CS08	g88	True	False	negative	other	other		17
+CS08	g89	True	False	positive	reject	reject		6
+CS08	g90	True	False	positive	target	target		259
+CS08	g91	True	False	unknown	other	other		326
+CS08	g92	True	False	unknown	other	reject		1
+CS08	g93	True	False	unknown	reject	reject		30
+CS08	g94	True	False	unknown	target	target		258
+CS08	g95	True	True	negative	other	other	other	2
+CS08	g96	True	True	positive	reject	reject	reject	6
+CS08	g97	True	True	positive	target	target	reject	11
+CS08	g98	True	True	positive	target	target	target	2144
+CS08	g99	True	True	unknown	other	other	other	7
+CS08	g100	True	True	unknown	reject	reject	reject	26
+CS08	g101	True	True	unknown	target	target	reject	23
+CS08	g102	True	True	unknown	target	target	target	1889
+CS11	g103	False	False	negative	other			2
+CS11	g104	False	False	positive	target			12
+CS11	g105	False	False	unknown	other			28
+CS11	g106	False	False	unknown	reject			1
+CS11	g107	False	False	unknown	target			6
+CS11	g108	True	False	negative	other	other		296
+CS11	g109	True	False	negative	reject	reject		4
+CS11	g110	True	False	positive	reject	reject		2
+CS11	g111	True	False	positive	target	target		754
+CS11	g112	True	False	unknown	other	other		373
+CS11	g113	True	False	unknown	reject	reject		26
+CS11	g114	True	False	unknown	target	reject		1
+CS11	g115	True	False	unknown	target	target		474
+CS11	g116	True	True	negative	other	other	other	4
+CS11	g117	True	True	negative	reject	reject	other	1
+CS11	g118	True	True	positive	target	target	reject	2
+CS11	g119	True	True	positive	target	target	target	2830
+CS11	g120	True	True	unknown	other	other	other	8
+CS11	g121	True	True	unknown	reject	reject	other	1
+CS11	g122	True	True	unknown	target	target	reject	2
+CS11	g123	True	True	unknown	target	target	target	1400
+CS14	g124	False	False	positive	target			9
+CS14	g125	False	False	unknown	other			36
+CS14	g126	False	False	unknown	reject			1
+CS14	g127	False	False	unknown	target			1
+CS14	g128	True	False	negative	other	other		5
+CS14	g129	True	False	positive	reject	reject		1
+CS14	g130	True	False	positive	target	target		661
+CS14	g131	True	False	unknown	other	other		307
+CS14	g132	True	False	unknown	other	reject		1
+CS14	g133	True	False	unknown	reject	reject		15
+CS14	g134	True	False	unknown	target	target		374
+CS14	g135	True	True	positive	target	target	reject	1
+CS14	g136	True	True	positive	target	target	target	2914
+CS14	g137	True	True	unknown	other	other	other	1
+CS14	g138	True	True	unknown	target	target	reject	3
+CS14	g139	True	True	unknown	target	target	target	1279
+HV58	g140	False	False	negative	other			103
+HV58	g141	False	False	negative	reject			5
+HV58	g142	False	False	positive	other			1
+HV58	g143	False	False	positive	target			4
+HV58	g144	False	False	unknown	other			72
+HV58	g145	False	False	unknown	reject			6
+HV58	g146	False	False	unknown	target			6
+HV58	g147	True	False	negative	other	other		753
+HV58	g148	True	False	negative	other	reject		2
+HV58	g149	True	False	negative	reject	reject		5
+HV58	g150	True	False	positive	other	other		1
+HV58	g151	True	False	positive	target	target		319
+HV58	g152	True	False	unknown	other	other		403
+HV58	g153	True	False	unknown	other	reject		1
+HV58	g154	True	False	unknown	reject	reject		18
+HV58	g155	True	False	unknown	target	target		314
+HV58	g156	True	True	negative	other	other	other	12
+HV58	g157	True	True	negative	other	other	reject	1
+HV58	g158	True	True	negative	reject	reject	other	2
+HV58	g159	True	True	positive	target	target	reject	1
+HV58	g160	True	True	positive	target	target	target	1602
+HV58	g161	True	True	unknown	other	other	other	10
+HV58	g162	True	True	unknown	reject	reject	other	3
+HV58	g163	True	True	unknown	reject	reject	reject	1
+HV58	g164	True	True	unknown	target	target	reject	1
+HV58	g165	True	True	unknown	target	target	target	1308
+HV68	g166	False	False	negative	other			68
+HV68	g167	False	False	negative	reject			4
+HV68	g168	False	False	positive	other			2
+HV68	g169	False	False	positive	target			61
+HV68	g170	False	False	unknown	other			142
+HV68	g171	False	False	unknown	reject			7
+HV68	g172	False	False	unknown	target			67
+HV68	g173	True	False	negative	other	other		847
+HV68	g174	True	False	negative	other	reject		3
+HV68	g175	True	False	negative	reject	reject		16
+HV68	g176	True	False	positive	other	other		3
+HV68	g177	True	False	positive	reject	reject		1
+HV68	g178	True	False	positive	target	target		1139
+HV68	g179	True	False	unknown	other	other		449
+HV68	g180	True	False	unknown	other	reject		3
+HV68	g181	True	False	unknown	reject	reject		28
+HV68	g182	True	False	unknown	target	target		821
+HV68	g183	True	True	negative	other	other	other	12
+HV68	g184	True	True	negative	reject	reject	reject	1
+HV68	g185	True	True	positive	target	target	reject	2
+HV68	g186	True	True	positive	target	target	target	982
+HV68	g187	True	True	unknown	other	other	other	13
+HV68	g188	True	True	unknown	other	other	reject	1
+HV68	g189	True	True	unknown	reject	reject	other	3
+HV68	g190	True	True	unknown	target	target	reject	4
+HV68	g191	True	True	unknown	target	target	target	579
+HV69	g192	False	False	negative	other			2
+HV69	g193	False	False	negative	reject			1
+HV69	g194	False	False	positive	target			29
+HV69	g195	False	False	unknown	other			14
+HV69	g196	False	False	unknown	reject			1
+HV69	g197	False	False	unknown	target			26
+HV69	g198	True	False	negative	other	other		635
+HV69	g199	True	False	negative	reject	reject		4
+HV69	g200	True	False	positive	reject	reject		1
+HV69	g201	True	False	positive	target	target		644
+HV69	g202	True	False	unknown	other	other		363
+HV69	g203	True	False	unknown	reject	reject		11
+HV69	g204	True	False	unknown	target	target		263
+HV69	g205	True	True	negative	other	other	other	139
+HV69	g206	True	True	negative	reject	reject	other	3
+HV69	g207	True	True	negative	reject	reject	reject	1
+HV69	g208	True	True	positive	target	target	target	1412
+HV69	g209	True	True	unknown	other	other	other	41
+HV69	g210	True	True	unknown	other	other	reject	1
+HV69	g211	True	True	unknown	reject	reject	other	1
+HV69	g212	True	True	unknown	reject	reject	reject	4
+HV69	g213	True	True	unknown	target	target	target	517
+HV78	g214	False	False	negative	other			4
+HV78	g215	False	False	positive	target			4
+HV78	g216	False	False	unknown	other			63
+HV78	g217	False	False	unknown	reject			1
+HV78	g218	False	False	unknown	target			1
+HV78	g219	True	False	negative	other	other		64
+HV78	g220	True	False	positive	reject	reject		1
+HV78	g221	True	False	positive	target	target		577
+HV78	g222	True	False	unknown	other	other		754
+HV78	g223	True	False	unknown	other	reject		1
+HV78	g224	True	False	unknown	reject	reject		34
+HV78	g225	True	False	unknown	target	target		311
+HV78	g226	True	True	negative	other	other	other	1
+HV78	g227	True	True	positive	reject	reject	reject	2
+HV78	g228	True	True	positive	target	target	reject	2
+HV78	g229	True	True	positive	target	target	target	2005
+HV78	g230	True	True	unknown	other	other	other	39
+HV78	g231	True	True	unknown	reject	reject	other	1
+HV78	g232	True	True	unknown	target	target	reject	5
+HV78	g233	True	True	unknown	target	target	target	954
+HV89	g234	False	False	negative	other			89
+HV89	g235	False	False	positive	reject			1
+HV89	g236	False	False	unknown	other			41
+HV89	g237	False	False	unknown	reject			5
+HV89	g238	True	False	negative	other	other		1444
+HV89	g239	True	False	negative	reject	other		1
+HV89	g240	True	False	negative	reject	reject		32
+HV89	g241	True	False	positive	other	other		1
+HV89	g242	True	False	positive	reject	reject		3
+HV89	g243	True	False	positive	target	target		27
+HV89	g244	True	False	unknown	other	other		339
+HV89	g245	True	False	unknown	other	reject		1
+HV89	g246	True	False	unknown	reject	reject		29
+HV89	g247	True	False	unknown	reject	target		1
+HV89	g248	True	False	unknown	target	target		14
+HV89	g249	True	True	negative	other	other	other	68
+HV89	g250	True	True	negative	other	other	reject	2
+HV89	g251	True	True	negative	reject	reject	other	1
+HV89	g252	True	True	negative	reject	reject	reject	1
+HV89	g253	True	True	positive	reject	reject	reject	13
+HV89	g254	True	True	positive	target	target	reject	2
+HV89	g255	True	True	positive	target	target	target	1544
+HV89	g256	True	True	unknown	other	other	other	18
+HV89	g257	True	True	unknown	reject	reject	other	2
+HV89	g258	True	True	unknown	reject	reject	reject	26
+HV89	g259	True	True	unknown	target	target	target	1595
+HV96	g260	False	False	negative	other			62
+HV96	g261	False	False	positive	target			14
+HV96	g262	False	False	unknown	other			103
+HV96	g263	False	False	unknown	reject			2
+HV96	g264	False	False	unknown	target			6
+HV96	g265	True	False	negative	other	other		230
+HV96	g266	True	False	negative	reject	other		1
+HV96	g267	True	False	negative	reject	reject		3
+HV96	g268	True	False	positive	target	target		746
+HV96	g269	True	False	unknown	other	other		538
+HV96	g270	True	False	unknown	other	reject		4
+HV96	g271	True	False	unknown	reject	other		1
+HV96	g272	True	False	unknown	reject	reject		15
+HV96	g273	True	False	unknown	target	target		235
+HV96	g274	True	True	negative	other	other	other	1
+HV96	g275	True	True	positive	target	target	target	1299
+HV96	g276	True	True	unknown	other	other	other	18
+HV96	g277	True	True	unknown	reject	other	other	1
+HV96	g278	True	True	unknown	reject	reject	other	2
+HV96	g279	True	True	unknown	target	target	target	420
+S066	g280	False	False	negative	other			3
+S066	g281	False	False	positive	reject			3
+S066	g282	False	False	positive	target			11
+S066	g283	False	False	unknown	other			68
+S066	g284	False	False	unknown	reject			2
+S066	g285	False	False	unknown	target			4
+S066	g286	True	False	negative	other	other		16
+S066	g287	True	False	positive	reject	reject		17
+S066	g288	True	False	positive	target	target		1227
+S066	g289	True	False	unknown	other	other		360
+S066	g290	True	False	unknown	reject	reject		19
+S066	g291	True	False	unknown	target	target		348
+S066	g292	True	True	positive	reject	reject	reject	19
+S066	g293	True	True	positive	target	target	reject	10
+S066	g294	True	True	positive	target	target	target	2819
+S066	g295	True	True	unknown	other	other	other	7
+S066	g296	True	True	unknown	reject	reject	other	1
+S066	g297	True	True	unknown	reject	reject	reject	13
+S066	g298	True	True	unknown	target	target	reject	5
+S066	g299	True	True	unknown	target	target	target	596
+S066_CONV	g300	False	False	negative	other			251
+S066_CONV	g301	False	False	negative	reject			3
+S066_CONV	g302	False	False	positive	reject			1
+S066_CONV	g303	False	False	positive	target			3
+S066_CONV	g304	False	False	unknown	other			141
+S066_CONV	g305	False	False	unknown	reject			3
+S066_CONV	g306	False	False	unknown	target			5
+S066_CONV	g307	True	False	negative	other	other		986
+S066_CONV	g308	True	False	negative	other	reject		3
+S066_CONV	g309	True	False	negative	reject	reject		12
+S066_CONV	g310	True	False	positive	other	other		1
+S066_CONV	g311	True	False	positive	reject	reject		2
+S066_CONV	g312	True	False	positive	target	target		599
+S066_CONV	g313	True	False	unknown	other	other		353
+S066_CONV	g314	True	False	unknown	reject	reject		16
+S066_CONV	g315	True	False	unknown	target	target		240
+S066_CONV	g316	True	True	negative	other	other	other	9
+S066_CONV	g317	True	True	negative	reject	reject	other	1
+S066_CONV	g318	True	True	positive	reject	reject	reject	5
+S066_CONV	g319	True	True	positive	target	target	reject	2
+S066_CONV	g320	True	True	positive	target	target	target	2567
+S066_CONV	g321	True	True	unknown	other	other	other	15
+S066_CONV	g322	True	True	unknown	reject	reject	reject	1
+S066_CONV	g323	True	True	unknown	target	target	reject	6
+S066_CONV	g324	True	True	unknown	target	target	target	1029
+S072	g325	False	False	positive	reject			3
+S072	g326	False	False	positive	target			15
+S072	g327	False	False	unknown	other			23
+S072	g328	False	False	unknown	reject			1
+S072	g329	False	False	unknown	target			2
+S072	g330	True	False	positive	reject	reject		21
+S072	g331	True	False	positive	target	reject		2
+S072	g332	True	False	positive	target	target		809
+S072	g333	True	False	unknown	other	other		201
+S072	g334	True	False	unknown	reject	reject		32
+S072	g335	True	False	unknown	target	reject		1
+S072	g336	True	False	unknown	target	target		278
+S072	g337	True	True	positive	other	other	other	1
+S072	g338	True	True	positive	reject	reject	reject	23
+S072	g339	True	True	positive	target	reject	reject	1
+S072	g340	True	True	positive	target	target	reject	14
+S072	g341	True	True	positive	target	target	target	4247
+S072	g342	True	True	unknown	other	other	other	3
+S072	g343	True	True	unknown	reject	reject	other	3
+S072	g344	True	True	unknown	reject	reject	reject	39
+S072	g345	True	True	unknown	target	target	reject	20
+S072	g346	True	True	unknown	target	target	target	1132
+S076	g347	False	False	negative	other			7
+S076	g348	False	False	negative	reject			1
+S076	g349	False	False	positive	reject			1
+S076	g350	False	False	positive	target			1
+S076	g351	False	False	unknown	other			27
+S076	g352	False	False	unknown	reject			1
+S076	g353	False	False	unknown	target			4
+S076	g354	True	False	negative	other	other		64
+S076	g355	True	False	positive	reject	reject		7
+S076	g356	True	False	positive	target	target		355
+S076	g357	True	False	unknown	other	other		345
+S076	g358	True	False	unknown	reject	reject		14
+S076	g359	True	False	unknown	target	target		133
+S076	g360	True	True	positive	reject	reject	reject	9
+S076	g361	True	True	positive	target	target	reject	7
+S076	g362	True	True	positive	target	target	target	3290
+S076	g363	True	True	unknown	other	other	other	2
+S076	g364	True	True	unknown	other	other	reject	1
+S076	g365	True	True	unknown	reject	reject	reject	8
+S076	g366	True	True	unknown	target	reject	reject	1
+S076	g367	True	True	unknown	target	target	reject	2
+S076	g368	True	True	unknown	target	target	target	1292
+S078	g369	False	False	negative	other			22
+S078	g370	False	False	negative	reject			2
+S078	g371	False	False	positive	reject			2
+S078	g372	False	False	positive	target			8
+S078	g373	False	False	unknown	other			15
+S078	g374	False	False	unknown	reject			2
+S078	g375	False	False	unknown	target			2
+S078	g376	True	False	negative	other	other		687
+S078	g377	True	False	negative	reject	reject		3
+S078	g378	True	False	positive	reject	reject		8
+S078	g379	True	False	positive	target	target		463
+S078	g380	True	False	unknown	other	other		195
+S078	g381	True	False	unknown	other	reject		2
+S078	g382	True	False	unknown	reject	reject		22
+S078	g383	True	False	unknown	target	target		192
+S078	g384	True	True	negative	other	other	other	14
+S078	g385	True	True	positive	reject	reject	reject	12
+S078	g386	True	True	positive	target	target	reject	4
+S078	g387	True	True	positive	target	target	target	2690
+S078	g388	True	True	unknown	other	other	other	8
+S078	g389	True	True	unknown	other	other	reject	1
+S078	g390	True	True	unknown	reject	reject	other	3
+S078	g391	True	True	unknown	reject	reject	reject	13
+S078	g392	True	True	unknown	target	target	reject	9
+S078	g393	True	True	unknown	target	target	target	884
+S080	g394	False	False	negative	other			19
+S080	g395	False	False	positive	reject			2
+S080	g396	False	False	positive	target			2
+S080	g397	False	False	unknown	other			77
+S080	g398	False	False	unknown	reject			3
+S080	g399	False	False	unknown	target			3
+S080	g400	True	False	negative	other	other		654
+S080	g401	True	False	negative	other	reject		1
+S080	g402	True	False	negative	reject	reject		11
+S080	g403	True	False	positive	reject	reject		15
+S080	g404	True	False	positive	target	target		689
+S080	g405	True	False	unknown	other	other		410
+S080	g406	True	False	unknown	reject	reject		31
+S080	g407	True	False	unknown	target	target		296
+S080	g408	True	True	negative	other	other	other	15
+S080	g409	True	True	negative	reject	reject	other	2
+S080	g410	True	True	positive	reject	reject	reject	16
+S080	g411	True	True	positive	target	reject	reject	1
+S080	g412	True	True	positive	target	target	reject	12
+S080	g413	True	True	positive	target	target	target	2755
+S080	g414	True	True	unknown	other	other	other	14
+S080	g415	True	True	unknown	reject	reject	other	1
+S080	g416	True	True	unknown	reject	reject	reject	14
+S080	g417	True	True	unknown	target	target	reject	9
+S080	g418	True	True	unknown	target	target	target	871
+S082	g419	False	False	positive	reject			3
+S082	g420	False	False	positive	target			2
+S082	g421	False	False	unknown	other			6
+S082	g422	False	False	unknown	reject			3
+S082	g423	False	False	unknown	target			2
+S082	g424	True	False	positive	reject	reject		6
+S082	g425	True	False	positive	target	target		334
+S082	g426	True	False	unknown	other	other		181
+S082	g427	True	False	unknown	reject	reject		20
+S082	g428	True	False	unknown	target	target		117
+S082	g429	True	True	positive	reject	reject	reject	12
+S082	g430	True	True	positive	target	reject	reject	1
+S082	g431	True	True	positive	target	target	reject	6
+S082	g432	True	True	positive	target	target	target	3541
+S082	g433	True	True	unknown	other	other	other	9
+S082	g434	True	True	unknown	reject	reject	other	3
+S082	g435	True	True	unknown	reject	reject	reject	11
+S082	g436	True	True	unknown	target	target	reject	6
+S082	g437	True	True	unknown	target	target	target	1328
+S089	g438	False	False	negative	other			2
+S089	g439	False	False	positive	reject			2
+S089	g440	False	False	positive	target			42
+S089	g441	False	False	unknown	other			8
+S089	g442	False	False	unknown	target			13
+S089	g443	True	False	negative	other	other		215
+S089	g444	True	False	negative	reject	reject		2
+S089	g445	True	False	positive	reject	reject		10
+S089	g446	True	False	positive	target	target		2195
+S089	g447	True	False	unknown	other	other		232
+S089	g448	True	False	unknown	other	reject		1
+S089	g449	True	False	unknown	reject	reject		28
+S089	g450	True	False	unknown	target	target		899
+S089	g451	True	True	negative	other	other	other	3
+S089	g452	True	True	positive	reject	reject	reject	3
+S089	g453	True	True	positive	target	reject	reject	1
+S089	g454	True	True	positive	target	target	reject	5
+S089	g455	True	True	positive	target	target	target	1629
+S089	g456	True	True	unknown	other	other	other	5
+S089	g457	True	True	unknown	reject	reject	other	2
+S089	g458	True	True	unknown	reject	reject	reject	6
+S089	g459	True	True	unknown	target	target	reject	12
+S089	g460	True	True	unknown	target	target	target	569
+S089_CONV	g461	False	False	negative	other			96
+S089_CONV	g462	False	False	negative	reject			1
+S089_CONV	g463	False	False	positive	target			7
+S089_CONV	g464	False	False	unknown	other			77
+S089_CONV	g465	False	False	unknown	reject			3
+S089_CONV	g466	False	False	unknown	target			1
+S089_CONV	g467	True	False	negative	other	other		451
+S089_CONV	g468	True	False	negative	reject	reject		5
+S089_CONV	g469	True	False	positive	reject	reject		3
+S089_CONV	g470	True	False	positive	target	target		954
+S089_CONV	g471	True	False	unknown	other	other		755
+S089_CONV	g472	True	False	unknown	other	reject		5
+S089_CONV	g473	True	False	unknown	reject	reject		35
+S089_CONV	g474	True	False	unknown	target	target		390
+S089_CONV	g475	True	True	negative	other	other	other	1
+S089_CONV	g476	True	True	negative	reject	reject	other	1
+S089_CONV	g477	True	True	positive	reject	reject	reject	4
+S089_CONV	g478	True	True	positive	target	target	reject	3
+S089_CONV	g479	True	True	positive	target	target	target	2861
+S089_CONV	g480	True	True	unknown	other	other	other	13
+S089_CONV	g481	True	True	unknown	reject	reject	other	1
+S089_CONV	g482	True	True	unknown	reject	reject	reject	5
+S089_CONV	g483	True	True	unknown	target	target	reject	4
+S089_CONV	g484	True	True	unknown	target	target	target	1085
+S090	g485	False	False	negative	other			8
+S090	g486	False	False	positive	reject			1
+S090	g487	False	False	unknown	other			4
+S090	g488	False	False	unknown	reject			1
+S090	g489	False	False	unknown	target			1
+S090	g490	True	False	negative	other	other		70
+S090	g491	True	False	positive	reject	reject		9
+S090	g492	True	False	positive	target	target		59
+S090	g493	True	False	unknown	other	other		381
+S090	g494	True	False	unknown	reject	other		1
+S090	g495	True	False	unknown	reject	reject		30
+S090	g496	True	False	unknown	target	target		80
+S090	g497	True	True	negative	other	other	other	3
+S090	g498	True	True	positive	reject	reject	reject	44
+S090	g499	True	True	positive	target	target	reject	4
+S090	g500	True	True	positive	target	target	target	2878
+S090	g501	True	True	unknown	other	other	other	31
+S090	g502	True	True	unknown	other	other	reject	1
+S090	g503	True	True	unknown	reject	reject	other	1
+S090	g504	True	True	unknown	reject	reject	reject	71
+S090	g505	True	True	unknown	target	target	reject	3
+S090	g506	True	True	unknown	target	target	target	2692
+S090_CONV	g507	False	False	negative	other			1
+S090_CONV	g508	False	False	positive	target			3
+S090_CONV	g509	False	False	unknown	other			26
+S090_CONV	g510	False	False	unknown	reject			1
+S090_CONV	g511	True	False	negative	other	other		213
+S090_CONV	g512	True	False	positive	target	target		91
+S090_CONV	g513	True	False	unknown	other	other		740
+S090_CONV	g514	True	False	unknown	other	reject		1
+S090_CONV	g515	True	False	unknown	reject	reject		35
+S090_CONV	g516	True	False	unknown	target	target		44
+S090_CONV	g517	True	True	negative	other	other	other	8
+S090_CONV	g518	True	True	positive	reject	reject	reject	2
+S090_CONV	g519	True	True	positive	target	target	reject	1
+S090_CONV	g520	True	True	positive	target	target	target	2790
+S090_CONV	g521	True	True	unknown	other	other	other	94
+S090_CONV	g522	True	True	unknown	reject	reject	other	3
+S090_CONV	g523	True	True	unknown	reject	reject	reject	6
+S090_CONV	g524	True	True	unknown	target	target	target	1057
+S091	g525	False	False	negative	other			4
+S091	g526	False	False	positive	reject			3
+S091	g527	False	False	positive	target			10
+S091	g528	False	False	unknown	other			40
+S091	g529	False	False	unknown	reject			4
+S091	g530	False	False	unknown	target			6
+S091	g531	True	False	negative	other	other		29
+S091	g532	True	False	negative	reject	reject		1
+S091	g533	True	False	positive	reject	reject		6
+S091	g534	True	False	positive	target	target		345
+S091	g535	True	False	unknown	other	other		316
+S091	g536	True	False	unknown	reject	reject		23
+S091	g537	True	False	unknown	target	target		388
+S091	g538	True	True	positive	other	other	other	1
+S091	g539	True	True	positive	reject	reject	reject	4
+S091	g540	True	True	positive	target	target	reject	4
+S091	g541	True	True	positive	target	target	target	2147
+S091	g542	True	True	unknown	other	other	other	6
+S091	g543	True	True	unknown	reject	reject	other	3
+S091	g544	True	True	unknown	reject	reject	reject	8
+S091	g545	True	True	unknown	target	reject	reject	1
+S091	g546	True	True	unknown	target	target	reject	9
+S091	g547	True	True	unknown	target	target	target	1509
+S091_CONV	g548	False	False	negative	other			109
+S091_CONV	g549	False	False	negative	reject			4
+S091_CONV	g550	False	False	unknown	other			9
+S091_CONV	g551	False	False	unknown	reject			8
+S091_CONV	g552	False	False	unknown	target			1
+S091_CONV	g553	True	False	negative	other	other		1266
+S091_CONV	g554	True	False	negative	other	reject		1
+S091_CONV	g555	True	False	negative	reject	reject		19
+S091_CONV	g556	True	False	positive	reject	reject		1
+S091_CONV	g557	True	False	positive	target	reject		1
+S091_CONV	g558	True	False	positive	target	target		44
+S091_CONV	g559	True	False	unknown	other	other		250
+S091_CONV	g560	True	False	unknown	other	reject		1
+S091_CONV	g561	True	False	unknown	reject	reject		29
+S091_CONV	g562	True	False	unknown	target	target		25
+S091_CONV	g563	True	True	negative	other	other	other	27
+S091_CONV	g564	True	True	negative	reject	reject	other	2
+S091_CONV	g565	True	True	negative	reject	reject	reject	1
+S091_CONV	g566	True	True	positive	reject	reject	reject	10
+S091_CONV	g567	True	True	positive	target	target	reject	5
+S091_CONV	g568	True	True	positive	target	target	target	2857
+S091_CONV	g569	True	True	unknown	other	other	other	10
+S091_CONV	g570	True	True	unknown	other	other	reject	1
+S091_CONV	g571	True	True	unknown	reject	reject	other	7
+S091_CONV	g572	True	True	unknown	reject	reject	reject	13
+S091_CONV	g573	True	True	unknown	target	target	target	951
+S094	g574	False	False	negative	other			7
+S094	g575	False	False	negative	reject			1
+S094	g576	False	False	positive	target			5
+S094	g577	False	False	unknown	other			5
+S094	g578	False	False	unknown	reject			3
+S094	g579	False	False	unknown	target			2
+S094	g580	True	False	negative	other	other		43
+S094	g581	True	False	positive	reject	reject		1
+S094	g582	True	False	positive	target	target		744
+S094	g583	True	False	unknown	other	other		389
+S094	g584	True	False	unknown	reject	reject		16
+S094	g585	True	False	unknown	target	target		155
+S094	g586	True	True	negative	other	other	other	5
+S094	g587	True	True	positive	target	target	reject	1
+S094	g588	True	True	positive	target	target	target	4367
+S094	g589	True	True	unknown	other	other	other	64
+S094	g590	True	True	unknown	reject	reject	other	3
+S094	g591	True	True	unknown	reject	reject	reject	2
+S094	g592	True	True	unknown	target	target	target	952
+S094_CONV	g593	False	False	negative	other			68
+S094_CONV	g594	False	False	negative	reject			2
+S094_CONV	g595	False	False	unknown	other			85
+S094_CONV	g596	False	False	unknown	reject			1
+S094_CONV	g597	True	False	negative	other	other		773
+S094_CONV	g598	True	False	negative	reject	reject		6
+S094_CONV	g599	True	False	positive	other	other		1
+S094_CONV	g600	True	False	positive	reject	reject		1
+S094_CONV	g601	True	False	positive	target	target		222
+S094_CONV	g602	True	False	unknown	other	other		383
+S094_CONV	g603	True	False	unknown	reject	reject		11
+S094_CONV	g604	True	False	unknown	target	target		111
+S094_CONV	g605	True	True	negative	other	other	other	24
+S094_CONV	g606	True	True	positive	target	target	target	2410
+S094_CONV	g607	True	True	unknown	other	other	other	14
+S094_CONV	g608	True	True	unknown	target	target	target	1045
+S095	g609	False	False	positive	reject			3
+S095	g610	False	False	positive	target			1
+S095	g611	False	False	unknown	other			22
+S095	g612	False	False	unknown	reject			5
+S095	g613	True	False	negative	other	other		32
+S095	g614	True	False	negative	target	target		2
+S095	g615	True	False	positive	reject	reject		6
+S095	g616	True	False	positive	target	target		13
+S095	g617	True	False	unknown	other	other		550
+S095	g618	True	False	unknown	reject	reject		43
+S095	g619	True	False	unknown	target	target		20
+S095	g620	True	True	negative	other	other	other	1
+S095	g621	True	True	positive	reject	reject	reject	43
+S095	g622	True	True	positive	target	target	reject	1
+S095	g623	True	True	positive	target	target	target	2812
+S095	g624	True	True	unknown	other	other	other	32
+S095	g625	True	True	unknown	reject	reject	other	5
+S095	g626	True	True	unknown	reject	reject	reject	124
+S095	g627	True	True	unknown	target	reject	reject	1
+S095	g628	True	True	unknown	target	target	reject	3
+S095	g629	True	True	unknown	target	target	target	1148
+S095_CONV	g630	False	False	negative	other			94
+S095_CONV	g631	False	False	negative	reject			4
+S095_CONV	g632	False	False	unknown	other			25
+S095_CONV	g633	False	False	unknown	reject			1
+S095_CONV	g634	False	False	unknown	target			2
+S095_CONV	g635	True	False	negative	other	other		1406
+S095_CONV	g636	True	False	negative	reject	reject		18
+S095_CONV	g637	True	False	positive	other	other		2
+S095_CONV	g638	True	False	positive	target	target		150
+S095_CONV	g639	True	False	unknown	other	other		190
+S095_CONV	g640	True	False	unknown	reject	reject		17
+S095_CONV	g641	True	False	unknown	target	target		98
+S095_CONV	g642	True	True	negative	other	other	other	88
+S095_CONV	g643	True	True	negative	reject	reject	other	5
+S095_CONV	g644	True	True	negative	reject	reject	reject	4
+S095_CONV	g645	True	True	positive	target	target	reject	1
+S095_CONV	g646	True	True	positive	target	target	target	2187
+S095_CONV	g647	True	True	unknown	other	other	other	13
+S095_CONV	g648	True	True	unknown	reject	reject	other	2
+S095_CONV	g649	True	True	unknown	reject	reject	reject	3
+S095_CONV	g650	True	True	unknown	target	target	target	987
+S096	g651	False	False	negative	other			21
+S096	g652	False	False	negative	reject			4
+S096	g653	False	False	positive	other			1
+S096	g654	False	False	positive	target			42
+S096	g655	False	False	unknown	other			80
+S096	g656	False	False	unknown	reject			13
+S096	g657	False	False	unknown	target			26
+S096	g658	True	False	negative	other	other		407
+S096	g659	True	False	negative	other	reject		3
+S096	g660	True	False	negative	reject	reject		3
+S096	g661	True	False	positive	other	other		3
+S096	g662	True	False	positive	reject	reject		12
+S096	g663	True	False	positive	target	reject		1
+S096	g664	True	False	positive	target	target		1651
+S096	g665	True	False	unknown	other	other		312
+S096	g666	True	False	unknown	other	reject		1
+S096	g667	True	False	unknown	reject	reject		44
+S096	g668	True	False	unknown	target	reject		1
+S096	g669	True	False	unknown	target	target		725
+S096	g670	True	True	negative	other	other	other	5
+S096	g671	True	True	positive	other	other	other	1
+S096	g672	True	True	positive	reject	reject	reject	2
+S096	g673	True	True	positive	target	target	reject	10
+S096	g674	True	True	positive	target	target	target	1929
+S096	g675	True	True	unknown	other	other	other	3
+S096	g676	True	True	unknown	reject	reject	other	3
+S096	g677	True	True	unknown	reject	reject	reject	3
+S096	g678	True	True	unknown	target	target	reject	13
+S096	g679	True	True	unknown	target	target	target	651
+S097	g680	False	False	negative	other			3
+S097	g681	False	False	positive	reject			2
+S097	g682	False	False	positive	target			8
+S097	g683	False	False	unknown	other			116
+S097	g684	False	False	unknown	reject			9
+S097	g685	False	False	unknown	target			4
+S097	g686	True	False	negative	other	other		10
+S097	g687	True	False	positive	other	other		5
+S097	g688	True	False	positive	reject	reject		74
+S097	g689	True	False	positive	target	reject		1
+S097	g690	True	False	positive	target	target		1286
+S097	g691	True	False	unknown	other	other		477
+S097	g692	True	False	unknown	other	reject		3
+S097	g693	True	False	unknown	reject	reject		96
+S097	g694	True	False	unknown	target	reject		2
+S097	g695	True	False	unknown	target	target		866
+S097	g696	True	True	positive	other	other	other	1
+S097	g697	True	True	positive	reject	reject	reject	42
+S097	g698	True	True	positive	target	target	reject	22
+S097	g699	True	True	positive	target	target	target	1675
+S097	g700	True	True	unknown	other	other	other	29
+S097	g701	True	True	unknown	reject	reject	other	1
+S097	g702	True	True	unknown	reject	reject	reject	47
+S097	g703	True	True	unknown	target	target	reject	21
+S097	g704	True	True	unknown	target	target	target	1031
+S098	g705	False	False	negative	other			13
+S098	g706	False	False	positive	reject			1
+S098	g707	False	False	positive	target			9
+S098	g708	False	False	unknown	other			9
+S098	g709	False	False	unknown	reject			4
+S098	g710	False	False	unknown	target			2
+S098	g711	True	False	negative	other	other		87
+S098	g712	True	False	positive	reject	reject		15
+S098	g713	True	False	positive	target	target		1510
+S098	g714	True	False	unknown	other	other		235
+S098	g715	True	False	unknown	reject	reject		29
+S098	g716	True	False	unknown	target	target		470
+S098	g717	True	True	positive	reject	reject	reject	25
+S098	g718	True	True	positive	reject	reject	target	4
+S098	g719	True	True	positive	target	target	target	2776
+S098	g720	True	True	unknown	other	other	other	4
+S098	g721	True	True	unknown	reject	reject	other	3
+S098	g722	True	True	unknown	reject	reject	reject	43
+S098	g723	True	True	unknown	reject	reject	target	1
+S098	g724	True	True	unknown	target	target	target	774
+S098_CONV	g725	False	False	negative	other			156
+S098_CONV	g726	False	False	negative	reject			3
+S098_CONV	g727	False	False	unknown	other			129
+S098_CONV	g728	False	False	unknown	reject			4
+S098_CONV	g729	False	False	unknown	target			1
+S098_CONV	g730	True	False	negative	other	other		797
+S098_CONV	g731	True	False	negative	other	reject		6
+S098_CONV	g732	True	False	negative	reject	reject		8
+S098_CONV	g733	True	False	positive	other	other		1
+S098_CONV	g734	True	False	positive	reject	reject		2
+S098_CONV	g735	True	False	positive	target	target		614
+S098_CONV	g736	True	False	unknown	other	other		994
+S098_CONV	g737	True	False	unknown	other	reject		4
+S098_CONV	g738	True	False	unknown	reject	reject		29
+S098_CONV	g739	True	False	unknown	target	target		238
+S098_CONV	g740	True	True	negative	other	other	other	29
+S098_CONV	g741	True	True	negative	reject	reject	reject	1
+S098_CONV	g742	True	True	negative	target	target	target	1
+S098_CONV	g743	True	True	positive	reject	reject	reject	7
+S098_CONV	g744	True	True	positive	target	target	reject	2
+S098_CONV	g745	True	True	positive	target	target	target	2153
+S098_CONV	g746	True	True	unknown	other	other	other	11
+S098_CONV	g747	True	True	unknown	reject	reject	other	1
+S098_CONV	g748	True	True	unknown	reject	reject	reject	1
+S098_CONV	g749	True	True	unknown	target	target	target	764
+S099	g750	False	False	positive	other			1
+S099	g751	False	False	positive	reject			5
+S099	g752	False	False	positive	target			7
+S099	g753	False	False	unknown	other			79
+S099	g754	False	False	unknown	reject			10
+S099	g755	False	False	unknown	target			12
+S099	g756	True	False	negative	other	other		21
+S099	g757	True	False	positive	other	other		2
+S099	g758	True	False	positive	reject	reject		14
+S099	g759	True	False	positive	target	target		1013
+S099	g760	True	False	unknown	other	other		587
+S099	g761	True	False	unknown	reject	reject		37
+S099	g762	True	False	unknown	target	target		455
+S099	g763	True	True	positive	reject	reject	reject	10
+S099	g764	True	True	positive	target	reject	reject	1
+S099	g765	True	True	positive	target	target	reject	15
+S099	g766	True	True	positive	target	target	target	2738
+S099	g767	True	True	unknown	other	other	other	7
+S099	g768	True	True	unknown	reject	reject	other	2
+S099	g769	True	True	unknown	reject	reject	reject	9
+S099	g770	True	True	unknown	target	target	reject	16
+S099	g771	True	True	unknown	target	target	target	1013
+S099_CONV	g772	False	False	negative	other			148
+S099_CONV	g773	False	False	negative	reject			5
+S099_CONV	g774	False	False	positive	target			33
+S099_CONV	g775	False	False	unknown	other			193
+S099_CONV	g776	False	False	unknown	reject			8
+S099_CONV	g777	False	False	unknown	target			29
+S099_CONV	g778	True	False	negative	other	other		591
+S099_CONV	g779	True	False	negative	other	reject		2
+S099_CONV	g780	True	False	negative	reject	other		1
+S099_CONV	g781	True	False	negative	reject	reject		5
+S099_CONV	g782	True	False	positive	reject	reject		3
+S099_CONV	g783	True	False	positive	target	reject		1
+S099_CONV	g784	True	False	positive	target	target		1225
+S099_CONV	g785	True	False	unknown	other	other		1425
+S099_CONV	g786	True	False	unknown	reject	other		1
+S099_CONV	g787	True	False	unknown	reject	reject		42
+S099_CONV	g788	True	False	unknown	target	reject		2
+S099_CONV	g789	True	False	unknown	target	target		715
+S099_CONV	g790	True	True	negative	other	other	other	15
+S099_CONV	g791	True	True	negative	other	other	reject	1
+S099_CONV	g792	True	True	negative	reject	reject	reject	2
+S099_CONV	g793	True	True	positive	reject	reject	reject	2
+S099_CONV	g794	True	True	positive	target	target	reject	6
+S099_CONV	g795	True	True	positive	target	target	target	1640
+S099_CONV	g796	True	True	unknown	other	other	other	41
+S099_CONV	g797	True	True	unknown	reject	reject	other	1
+S099_CONV	g798	True	True	unknown	reject	reject	reject	4
+S099_CONV	g799	True	True	unknown	target	reject	reject	1
+S099_CONV	g800	True	True	unknown	target	target	reject	4
+S099_CONV	g801	True	True	unknown	target	target	target	829
+S101	g802	False	False	negative	other			5
+S101	g803	False	False	positive	reject			1
+S101	g804	False	False	positive	target			26
+S101	g805	False	False	unknown	other			15
+S101	g806	False	False	unknown	reject			6
+S101	g807	False	False	unknown	target			13
+S101	g808	True	False	negative	other	other		34
+S101	g809	True	False	positive	reject	reject		8
+S101	g810	True	False	positive	target	target		2640
+S101	g811	True	False	unknown	other	other		261
+S101	g812	True	False	unknown	reject	reject		55
+S101	g813	True	False	unknown	target	reject		4
+S101	g814	True	False	unknown	target	target		1602
+S101	g815	True	True	negative	other	other	other	3
+S101	g816	True	True	positive	reject	reject	reject	7
+S101	g817	True	True	positive	target	target	target	1332
+S101	g818	True	True	unknown	other	other	other	5
+S101	g819	True	True	unknown	reject	reject	other	2
+S101	g820	True	True	unknown	reject	reject	reject	28
+S101	g821	True	True	unknown	target	reject	target	1
+S101	g822	True	True	unknown	target	target	target	1394
+S102	g823	False	False	negative	other			1
+S102	g824	False	False	positive	reject			1
+S102	g825	False	False	unknown	other			4
+S102	g826	False	False	unknown	reject			8
+S102	g827	False	False	unknown	target			6
+S102	g828	True	False	negative	other	other		23
+S102	g829	True	False	positive	reject	reject		4
+S102	g830	True	False	positive	target	target		288
+S102	g831	True	False	unknown	other	other		226
+S102	g832	True	False	unknown	reject	reject		25
+S102	g833	True	False	unknown	target	target		475
+S102	g834	True	True	negative	other	other	other	1
+S102	g835	True	True	positive	reject	reject	reject	2
+S102	g836	True	True	positive	target	target	reject	4
+S102	g837	True	True	positive	target	target	target	1739
+S102	g838	True	True	unknown	other	other	other	40
+S102	g839	True	True	unknown	other	reject	reject	1
+S102	g840	True	True	unknown	reject	reject	other	1
+S102	g841	True	True	unknown	reject	reject	reject	28
+S102	g842	True	True	unknown	target	target	reject	11
+S102	g843	True	True	unknown	target	target	target	2854
+S103	g844	False	False	unknown	other			11
+S103	g845	False	False	unknown	reject			1
+S103	g846	True	False	positive	reject	reject		2
+S103	g847	True	False	positive	target	target		45
+S103	g848	True	False	unknown	other	other		136
+S103	g849	True	False	unknown	reject	reject		4
+S103	g850	True	False	unknown	target	target		56
+S103	g851	True	True	positive	reject	reject	reject	13
+S103	g852	True	True	positive	target	target	reject	1
+S103	g853	True	True	positive	target	target	target	4373
+S103	g854	True	True	unknown	other	other	other	6
+S103	g855	True	True	unknown	reject	reject	reject	24
+S103	g856	True	True	unknown	target	target	reject	1
+S103	g857	True	True	unknown	target	target	target	1358
+S104	g858	False	False	negative	other			33
+S104	g859	False	False	negative	reject			1
+S104	g860	False	False	positive	reject			3
+S104	g861	False	False	positive	target			7
+S104	g862	False	False	unknown	other			43
+S104	g863	False	False	unknown	reject			3
+S104	g864	False	False	unknown	target			4
+S104	g865	True	False	negative	other	other		429
+S104	g866	True	False	negative	reject	other		1
+S104	g867	True	False	negative	reject	reject		9
+S104	g868	True	False	positive	other	other		1
+S104	g869	True	False	positive	reject	reject		7
+S104	g870	True	False	positive	target	target		604
+S104	g871	True	False	unknown	other	other		473
+S104	g872	True	False	unknown	reject	other		3
+S104	g873	True	False	unknown	reject	reject		46
+S104	g874	True	False	unknown	target	reject		1
+S104	g875	True	False	unknown	target	target		643
+S104	g876	True	True	negative	other	other	other	5
+S104	g877	True	True	negative	reject	reject	other	1
+S104	g878	True	True	positive	other	other	other	1
+S104	g879	True	True	positive	reject	reject	reject	7
+S104	g880	True	True	positive	target	reject	reject	1
+S104	g881	True	True	positive	target	target	reject	7
+S104	g882	True	True	positive	target	target	target	2219
+S104	g883	True	True	unknown	other	other	other	12
+S104	g884	True	True	unknown	reject	reject	other	5
+S104	g885	True	True	unknown	reject	reject	reject	22
+S104	g886	True	True	unknown	target	reject	reject	1
+S104	g887	True	True	unknown	target	target	reject	21
+S104	g888	True	True	unknown	target	target	target	1531
+S104_CONV	g889	False	False	negative	other			121
+S104_CONV	g890	False	False	negative	reject			4
+S104_CONV	g891	False	False	unknown	other			33
+S104_CONV	g892	False	False	unknown	reject			2
+S104_CONV	g893	False	False	unknown	target			2
+S104_CONV	g894	True	False	negative	other	other		1297
+S104_CONV	g895	True	False	negative	other	reject		2
+S104_CONV	g896	True	False	negative	reject	reject		12
+S104_CONV	g897	True	False	negative	target	target		1
+S104_CONV	g898	True	False	positive	reject	reject		2
+S104_CONV	g899	True	False	positive	target	target		127
+S104_CONV	g900	True	False	unknown	other	other		211
+S104_CONV	g901	True	False	unknown	other	reject		4
+S104_CONV	g902	True	False	unknown	reject	reject		15
+S104_CONV	g903	True	False	unknown	target	target		177
+S104_CONV	g904	True	True	negative	other	other	other	35
+S104_CONV	g905	True	True	negative	reject	reject	other	4
+S104_CONV	g906	True	True	positive	other	other	other	1
+S104_CONV	g907	True	True	positive	reject	reject	reject	1
+S104_CONV	g908	True	True	positive	target	target	target	1487
+S104_CONV	g909	True	True	unknown	other	other	other	18
+S104_CONV	g910	True	True	unknown	reject	reject	other	2
+S104_CONV	g911	True	True	unknown	target	target	reject	1
+S104_CONV	g912	True	True	unknown	target	target	target	1554
+S105	g913	False	False	negative	other			44
+S105	g914	False	False	positive	reject			1
+S105	g915	False	False	positive	target			3
+S105	g916	False	False	unknown	other			99
+S105	g917	False	False	unknown	reject			21
+S105	g918	False	False	unknown	target			2
+S105	g919	True	False	negative	other	other		36
+S105	g920	True	False	positive	other	other		2
+S105	g921	True	False	positive	reject	reject		27
+S105	g922	True	False	positive	target	target		215
+S105	g923	True	False	unknown	other	other		515
+S105	g924	True	False	unknown	other	reject		1
+S105	g925	True	False	unknown	reject	reject		67
+S105	g926	True	False	unknown	target	target		209
+S105	g927	True	True	positive	reject	reject	reject	16
+S105	g928	True	True	positive	target	target	reject	6
+S105	g929	True	True	positive	target	target	target	2637
+S105	g930	True	True	unknown	other	other	other	6
+S105	g931	True	True	unknown	reject	reject	other	2
+S105	g932	True	True	unknown	reject	reject	reject	46
+S105	g933	True	True	unknown	target	target	reject	8
+S105	g934	True	True	unknown	target	target	target	1710
+S107	g935	False	False	negative	other			15
+S107	g936	False	False	positive	target			1
+S107	g937	False	False	unknown	other			16
+S107	g938	False	False	unknown	reject			4
+S107	g939	False	False	unknown	target			2
+S107	g940	True	False	negative	other	other		100
+S107	g941	True	False	positive	other	other		1
+S107	g942	True	False	positive	reject	reject		9
+S107	g943	True	False	positive	target	target		265
+S107	g944	True	False	unknown	other	other		346
+S107	g945	True	False	unknown	reject	other		2
+S107	g946	True	False	unknown	reject	reject		62
+S107	g947	True	False	unknown	target	target		830
+S107	g948	True	True	negative	other	other	other	17
+S107	g949	True	True	negative	reject	reject	reject	1
+S107	g950	True	True	positive	other	other	other	1
+S107	g951	True	True	positive	reject	reject	reject	11
+S107	g952	True	True	positive	target	target	reject	1
+S107	g953	True	True	positive	target	target	target	1353
+S107	g954	True	True	unknown	other	other	other	66
+S107	g955	True	True	unknown	reject	reject	other	2
+S107	g956	True	True	unknown	reject	reject	reject	85
+S107	g957	True	True	unknown	target	target	reject	24
+S107	g958	True	True	unknown	target	target	target	2300
+S109	g959	False	False	negative	other			42
+S109	g960	False	False	negative	reject			2
+S109	g961	False	False	positive	reject			1
+S109	g962	False	False	positive	target			37
+S109	g963	False	False	unknown	other			67
+S109	g964	False	False	unknown	reject			9
+S109	g965	False	False	unknown	target			18
+S109	g966	True	False	negative	other	other		52
+S109	g967	True	False	positive	other	other		1
+S109	g968	True	False	positive	reject	reject		16
+S109	g969	True	False	positive	target	reject		1
+S109	g970	True	False	positive	target	target		2299
+S109	g971	True	False	unknown	other	other		355
+S109	g972	True	False	unknown	other	reject		1
+S109	g973	True	False	unknown	reject	reject		53
+S109	g974	True	False	unknown	target	reject		2
+S109	g975	True	False	unknown	target	target		773
+S109	g976	True	True	positive	reject	reject	reject	2
+S109	g977	True	True	positive	target	target	reject	7
+S109	g978	True	True	positive	target	target	target	1771
+S109	g979	True	True	unknown	other	other	other	2
+S109	g980	True	True	unknown	reject	other	other	1
+S109	g981	True	True	unknown	reject	reject	other	1
+S109	g982	True	True	unknown	reject	reject	reject	12
+S109	g983	True	True	unknown	target	reject	reject	1
+S109	g984	True	True	unknown	target	target	reject	12
+S109	g985	True	True	unknown	target	target	target	447
+S113	g986	False	False	positive	reject			2
+S113	g987	False	False	positive	target			34
+S113	g988	False	False	unknown	other			10
+S113	g989	False	False	unknown	reject			5
+S113	g990	False	False	unknown	target			13
+S113	g991	True	False	positive	reject	reject		3
+S113	g992	True	False	positive	target	reject		2
+S113	g993	True	False	positive	target	target		988
+S113	g994	True	False	unknown	other	other		307
+S113	g995	True	False	unknown	reject	reject		31
+S113	g996	True	False	unknown	target	target		528
+S113	g997	True	True	positive	target	target	reject	7
+S113	g998	True	True	positive	target	target	target	2464
+S113	g999	True	True	unknown	other	other	other	3
+S113	g1000	True	True	unknown	other	reject	other	1
+S113	g1001	True	True	unknown	reject	reject	other	2
+S113	g1002	True	True	unknown	reject	reject	reject	2
+S113	g1003	True	True	unknown	target	reject	reject	3
+S113	g1004	True	True	unknown	target	target	reject	12
+S113	g1005	True	True	unknown	target	target	target	1348
+S115	g1006	False	False	negative	other			7
+S115	g1007	False	False	positive	reject			1
+S115	g1008	False	False	positive	target			4
+S115	g1009	False	False	unknown	other			68
+S115	g1010	False	False	unknown	reject			13
+S115	g1011	False	False	unknown	target			6
+S115	g1012	True	False	negative	other	other		29
+S115	g1013	True	False	negative	reject	reject		1
+S115	g1014	True	False	positive	other	other		1
+S115	g1015	True	False	positive	reject	reject		7
+S115	g1016	True	False	positive	target	reject		1
+S115	g1017	True	False	positive	target	target		698
+S115	g1018	True	False	unknown	other	other		395
+S115	g1019	True	False	unknown	other	reject		3
+S115	g1020	True	False	unknown	reject	other		4
+S115	g1021	True	False	unknown	reject	reject		58
+S115	g1022	True	False	unknown	target	reject		2
+S115	g1023	True	False	unknown	target	target		1452
+S115	g1024	True	True	negative	other	other	other	1
+S115	g1025	True	True	positive	reject	reject	reject	1
+S115	g1026	True	True	positive	target	target	reject	2
+S115	g1027	True	True	positive	target	target	target	1064
+S115	g1028	True	True	unknown	other	other	other	7
+S115	g1029	True	True	unknown	reject	reject	reject	17
+S115	g1030	True	True	unknown	target	reject	reject	3
+S115	g1031	True	True	unknown	target	target	reject	13
+S115	g1032	True	True	unknown	target	target	target	1654
+S117	g1033	False	False	negative	other			3
+S117	g1034	False	False	positive	reject			1
+S117	g1035	False	False	unknown	other			6
+S117	g1036	False	False	unknown	reject			2
+S117	g1037	False	False	unknown	target			1
+S117	g1038	True	False	negative	other	other		41
+S117	g1039	True	False	negative	other	reject		1
+S117	g1040	True	False	positive	target	target		9
+S117	g1041	True	False	unknown	other	other		329
+S117	g1042	True	False	unknown	reject	reject		20
+S117	g1043	True	False	unknown	target	target		8
+S117	g1044	True	True	negative	other	other	other	2
+S117	g1045	True	True	positive	reject	reject	reject	4
+S117	g1046	True	True	positive	target	target	target	3893
+S117	g1047	True	True	unknown	other	other	other	92
+S117	g1048	True	True	unknown	reject	reject	reject	6
+S117	g1049	True	True	unknown	target	target	target	1054
+S119	g1050	False	False	negative	other			3
+S119	g1051	False	False	positive	target			1
+S119	g1052	False	False	unknown	other			1
+S119	g1053	False	False	unknown	target			1
+S119	g1054	True	False	negative	other	other		457
+S119	g1055	True	False	negative	reject	reject		8
+S119	g1056	True	False	positive	reject	reject		2
+S119	g1057	True	False	positive	target	target		51
+S119	g1058	True	False	unknown	other	other		88
+S119	g1059	True	False	unknown	reject	reject		25
+S119	g1060	True	False	unknown	target	target		29
+S119	g1061	True	True	negative	other	other	other	15
+S119	g1062	True	True	negative	reject	reject	other	2
+S119	g1063	True	True	negative	target	target	target	1
+S119	g1064	True	True	positive	reject	reject	reject	6
+S119	g1065	True	True	positive	target	target	reject	1
+S119	g1066	True	True	positive	target	target	target	3294
+S119	g1067	True	True	unknown	other	other	other	13
+S119	g1068	True	True	unknown	reject	reject	other	6
+S119	g1069	True	True	unknown	reject	reject	reject	11
+S119	g1070	True	True	unknown	target	target	target	1149

@@ -1,0 +1,298 @@
+sample	cell	primary	alt	call	main_after	alt_after	count
+Donor1_PBMC_10X3prime	g1	False	False	other			226
+Donor1_PBMC_10X3prime	g2	False	False	reject			7
+Donor1_PBMC_10X3prime	g3	False	False	target			1
+Donor1_PBMC_10X3prime	g4	False	True	other		other	3
+Donor1_PBMC_10X3prime	g5	False	True	reject		reject	7
+Donor1_PBMC_10X3prime	g6	True	False	other	other		5699
+Donor1_PBMC_10X3prime	g7	True	False	other	reject		4
+Donor1_PBMC_10X3prime	g8	True	False	reject	reject		25
+Donor1_PBMC_10X3prime	g9	True	True	other	other	other	520
+Donor1_PBMC_10X3prime	g10	True	True	other	reject	other	4
+Donor1_PBMC_10X3prime	g11	True	True	reject	reject	other	3
+Donor1_PBMC_10X3prime	g12	True	True	reject	reject	reject	3
+Donor1_PBMC_10X3prime	g13	True	True	target	target	target	1
+Donor1_PBMC_10Xfixed	g14	False	False	other			1
+Donor1_PBMC_10Xfixed	g15	False	False	reject			1
+Donor1_PBMC_10Xfixed	g16	False	False	target			4
+Donor1_PBMC_10Xfixed	g17	False	True	other		other	2
+Donor1_PBMC_10Xfixed	g18	False	True	reject		reject	12
+Donor1_PBMC_10Xfixed	g19	False	True	target		target	9
+Donor1_PBMC_10Xfixed	g20	True	False	other	other		434
+Donor1_PBMC_10Xfixed	g21	True	False	other	reject		2
+Donor1_PBMC_10Xfixed	g22	True	False	reject	reject		1
+Donor1_PBMC_10Xfixed	g23	True	True	other	other	other	13505
+Donor1_PBMC_10Xfixed	g24	True	True	other	other	reject	1
+Donor1_PBMC_10Xfixed	g25	True	True	other	reject	other	6
+Donor1_PBMC_10Xfixed	g26	True	True	reject	reject	other	4
+Donor1_PBMC_10Xfixed	g27	True	True	reject	reject	reject	106
+Donor1_PBMC_10Xfixed	g28	True	True	target	target	target	21
+Donor1_PBMC_Parse	g29	False	False	other			37
+Donor1_PBMC_Parse	g30	False	False	reject			407
+Donor1_PBMC_Parse	g31	False	False	target			53
+Donor1_PBMC_Parse	g32	False	True	other		other	36
+Donor1_PBMC_Parse	g33	False	True	other		reject	52
+Donor1_PBMC_Parse	g34	False	True	reject		reject	1095
+Donor1_PBMC_Parse	g35	False	True	target		reject	2
+Donor1_PBMC_Parse	g36	False	True	target		target	20
+Donor1_PBMC_Parse	g37	True	False	other	other		4216
+Donor1_PBMC_Parse	g38	True	True	other	other	other	22870
+Donor1_PBMC_Parse	g39	True	True	other	other	reject	21
+Donor1_PBMC_Parse	g40	True	True	other	reject	other	25
+Donor1_PBMC_Parse	g41	True	True	other	reject	reject	90
+Donor1_PBMC_Parse	g42	True	True	reject	reject	reject	250
+Donor1_PBMC_Parse	g43	True	True	target	reject	target	2
+Donor1_PBMC_Parse	g44	True	True	target	target	target	69
+Donor1_RBCdepl_10X3prime	g45	False	False	other			441
+Donor1_RBCdepl_10X3prime	g46	False	False	reject			20
+Donor1_RBCdepl_10X3prime	g47	False	False	target			526
+Donor1_RBCdepl_10X3prime	g48	False	True	other		other	36
+Donor1_RBCdepl_10X3prime	g49	False	True	reject		other	7
+Donor1_RBCdepl_10X3prime	g50	False	True	reject		reject	1
+Donor1_RBCdepl_10X3prime	g51	False	True	target		target	165
+Donor1_RBCdepl_10X3prime	g52	True	False	other	other		3095
+Donor1_RBCdepl_10X3prime	g53	True	False	other	reject		10
+Donor1_RBCdepl_10X3prime	g54	True	False	reject	reject		5
+Donor1_RBCdepl_10X3prime	g55	True	False	target	target		8
+Donor1_RBCdepl_10X3prime	g56	True	True	other	other	other	153
+Donor1_RBCdepl_10X3prime	g57	True	True	other	reject	other	5
+Donor1_RBCdepl_10X3prime	g58	True	True	reject	reject	other	1
+Donor1_RBCdepl_10X3prime	g59	True	True	reject	reject	reject	2
+Donor1_RBCdepl_10X3prime	g60	True	True	target	target	target	22
+Donor1_RBCdepl_10Xfixed	g61	False	False	other			22
+Donor1_RBCdepl_10Xfixed	g62	False	False	reject			29
+Donor1_RBCdepl_10Xfixed	g63	False	False	target			11
+Donor1_RBCdepl_10Xfixed	g64	False	True	other		other	131
+Donor1_RBCdepl_10Xfixed	g65	False	True	reject		other	9
+Donor1_RBCdepl_10Xfixed	g66	False	True	reject		reject	29
+Donor1_RBCdepl_10Xfixed	g67	False	True	target		reject	5
+Donor1_RBCdepl_10Xfixed	g68	False	True	target		target	539
+Donor1_RBCdepl_10Xfixed	g69	True	False	other	other		1022
+Donor1_RBCdepl_10Xfixed	g70	True	False	other	reject		3
+Donor1_RBCdepl_10Xfixed	g71	True	False	reject	reject		10
+Donor1_RBCdepl_10Xfixed	g72	True	False	target	target		1
+Donor1_RBCdepl_10Xfixed	g73	True	True	other	other	other	6639
+Donor1_RBCdepl_10Xfixed	g74	True	True	other	other	reject	6
+Donor1_RBCdepl_10Xfixed	g75	True	True	other	reject	reject	2
+Donor1_RBCdepl_10Xfixed	g76	True	True	reject	reject	other	7
+Donor1_RBCdepl_10Xfixed	g77	True	True	reject	reject	reject	90
+Donor1_RBCdepl_10Xfixed	g78	True	True	target	target	target	4577
+Donor1_RBCdepl_Parse	g79	False	False	other			493
+Donor1_RBCdepl_Parse	g80	False	False	reject			36
+Donor1_RBCdepl_Parse	g81	False	False	target			1148
+Donor1_RBCdepl_Parse	g82	False	True	other		other	2850
+Donor1_RBCdepl_Parse	g83	False	True	other		reject	8
+Donor1_RBCdepl_Parse	g84	False	True	reject		reject	5
+Donor1_RBCdepl_Parse	g85	False	True	target		reject	7
+Donor1_RBCdepl_Parse	g86	False	True	target		target	5886
+Donor1_RBCdepl_Parse	g87	True	False	other	other		60
+Donor1_RBCdepl_Parse	g88	True	False	target	target		2
+Donor1_RBCdepl_Parse	g89	True	True	other	other	other	16678
+Donor1_RBCdepl_Parse	g90	True	True	other	reject	other	6
+Donor1_RBCdepl_Parse	g91	True	True	target	reject	target	50
+Donor1_RBCdepl_Parse	g92	True	True	target	target	target	3717
+Donor1_WB_D0_HIVE	g93	True	False	other	other		205
+Donor1_WB_D0_HIVE	g94	True	False	target	target		27
+Donor1_WB_D0_HIVE	g95	True	True	other	other	other	955
+Donor1_WB_D0_HIVE	g96	True	True	other	other	reject	5
+Donor1_WB_D0_HIVE	g97	True	True	reject	reject	reject	1
+Donor1_WB_D0_HIVE	g98	True	True	target	target	target	1978
+Donor2_PBMC_10X3prime	g99	False	False	other			123
+Donor2_PBMC_10X3prime	g100	False	False	reject			3
+Donor2_PBMC_10X3prime	g101	False	False	target			11
+Donor2_PBMC_10X3prime	g102	False	True	other		other	8
+Donor2_PBMC_10X3prime	g103	False	True	reject		reject	1
+Donor2_PBMC_10X3prime	g104	False	True	target		target	14
+Donor2_PBMC_10X3prime	g105	True	False	other	other		5527
+Donor2_PBMC_10X3prime	g106	True	False	other	reject		7
+Donor2_PBMC_10X3prime	g107	True	False	reject	reject		17
+Donor2_PBMC_10X3prime	g108	True	False	target	target		2
+Donor2_PBMC_10X3prime	g109	True	True	other	other	other	1106
+Donor2_PBMC_10X3prime	g110	True	True	other	other	reject	2
+Donor2_PBMC_10X3prime	g111	True	True	other	reject	other	5
+Donor2_PBMC_10X3prime	g112	True	True	reject	reject	reject	6
+Donor2_PBMC_10X3prime	g113	True	True	target	target	target	14
+Donor2_PBMC_10Xfixed	g114	False	False	reject			3
+Donor2_PBMC_10Xfixed	g115	False	False	target			7
+Donor2_PBMC_10Xfixed	g116	False	True	other		other	3
+Donor2_PBMC_10Xfixed	g117	False	True	reject		reject	23
+Donor2_PBMC_10Xfixed	g118	False	True	target		target	21
+Donor2_PBMC_10Xfixed	g119	True	False	other	other		921
+Donor2_PBMC_10Xfixed	g120	True	False	other	reject		2
+Donor2_PBMC_10Xfixed	g121	True	False	reject	reject		9
+Donor2_PBMC_10Xfixed	g122	True	True	other	other	other	14302
+Donor2_PBMC_10Xfixed	g123	True	True	other	other	reject	3
+Donor2_PBMC_10Xfixed	g124	True	True	other	reject	other	6
+Donor2_PBMC_10Xfixed	g125	True	True	other	reject	reject	3
+Donor2_PBMC_10Xfixed	g126	True	True	reject	reject	other	5
+Donor2_PBMC_10Xfixed	g127	True	True	reject	reject	reject	134
+Donor2_PBMC_10Xfixed	g128	True	True	target	target	target	97
+Donor2_PBMC_Parse	g129	False	False	other			26
+Donor2_PBMC_Parse	g130	False	False	reject			416
+Donor2_PBMC_Parse	g131	False	False	target			80
+Donor2_PBMC_Parse	g132	False	True	other		other	29
+Donor2_PBMC_Parse	g133	False	True	other		reject	71
+Donor2_PBMC_Parse	g134	False	True	reject		reject	878
+Donor2_PBMC_Parse	g135	False	True	target		reject	4
+Donor2_PBMC_Parse	g136	False	True	target		target	64
+Donor2_PBMC_Parse	g137	True	False	other	other		3944
+Donor2_PBMC_Parse	g138	True	False	target	target		1
+Donor2_PBMC_Parse	g139	True	True	other	other	other	24536
+Donor2_PBMC_Parse	g140	True	True	other	other	reject	26
+Donor2_PBMC_Parse	g141	True	True	other	reject	other	13
+Donor2_PBMC_Parse	g142	True	True	other	reject	reject	82
+Donor2_PBMC_Parse	g143	True	True	reject	reject	reject	170
+Donor2_PBMC_Parse	g144	True	True	target	target	target	294
+Donor2_RBCdepl_10X3prime	g145	False	False	other			224
+Donor2_RBCdepl_10X3prime	g146	False	False	reject			18
+Donor2_RBCdepl_10X3prime	g147	False	False	target			437
+Donor2_RBCdepl_10X3prime	g148	False	True	other		other	43
+Donor2_RBCdepl_10X3prime	g149	False	True	reject		other	1
+Donor2_RBCdepl_10X3prime	g150	False	True	reject		reject	7
+Donor2_RBCdepl_10X3prime	g151	False	True	target		target	178
+Donor2_RBCdepl_10X3prime	g152	True	False	other	other		3238
+Donor2_RBCdepl_10X3prime	g153	True	False	other	reject		12
+Donor2_RBCdepl_10X3prime	g154	True	False	reject	reject		14
+Donor2_RBCdepl_10X3prime	g155	True	False	target	target		6
+Donor2_RBCdepl_10X3prime	g156	True	True	other	other	other	493
+Donor2_RBCdepl_10X3prime	g157	True	True	other	other	reject	1
+Donor2_RBCdepl_10X3prime	g158	True	True	other	reject	other	9
+Donor2_RBCdepl_10X3prime	g159	True	True	reject	reject	other	4
+Donor2_RBCdepl_10X3prime	g160	True	True	reject	reject	reject	10
+Donor2_RBCdepl_10X3prime	g161	True	True	target	target	target	21
+Donor2_RBCdepl_10Xfixed	g162	False	False	other			3
+Donor2_RBCdepl_10Xfixed	g163	False	False	reject			15
+Donor2_RBCdepl_10Xfixed	g164	False	False	target			1
+Donor2_RBCdepl_10Xfixed	g165	False	True	other		other	160
+Donor2_RBCdepl_10Xfixed	g166	False	True	reject		other	4
+Donor2_RBCdepl_10Xfixed	g167	False	True	reject		reject	59
+Donor2_RBCdepl_10Xfixed	g168	False	True	target		reject	2
+Donor2_RBCdepl_10Xfixed	g169	False	True	target		target	222
+Donor2_RBCdepl_10Xfixed	g170	True	False	other	other		1458
+Donor2_RBCdepl_10Xfixed	g171	True	False	other	reject		9
+Donor2_RBCdepl_10Xfixed	g172	True	False	reject	reject		15
+Donor2_RBCdepl_10Xfixed	g173	True	False	target	target		11
+Donor2_RBCdepl_10Xfixed	g174	True	True	other	other	other	5987
+Donor2_RBCdepl_10Xfixed	g175	True	True	other	other	reject	11
+Donor2_RBCdepl_10Xfixed	g176	True	True	other	reject	other	4
+Donor2_RBCdepl_10Xfixed	g177	True	True	other	reject	reject	2
+Donor2_RBCdepl_10Xfixed	g178	True	True	reject	reject	other	4
+Donor2_RBCdepl_10Xfixed	g179	True	True	reject	reject	reject	69
+Donor2_RBCdepl_10Xfixed	g180	True	True	target	reject	target	1
+Donor2_RBCdepl_10Xfixed	g181	True	True	target	target	target	5250
+Donor2_RBCdepl_Parse	g182	False	False	other			833
+Donor2_RBCdepl_Parse	g183	False	False	reject			2
+Donor2_RBCdepl_Parse	g184	False	False	target			2400
+Donor2_RBCdepl_Parse	g185	False	True	other		other	5127
+Donor2_RBCdepl_Parse	g186	False	True	reject		reject	1
+Donor2_RBCdepl_Parse	g187	False	True	target		reject	3
+Donor2_RBCdepl_Parse	g188	False	True	target		target	5583
+Donor2_RBCdepl_Parse	g189	True	False	other	other		4
+Donor2_RBCdepl_Parse	g190	True	False	target	target		1
+Donor2_RBCdepl_Parse	g191	True	True	other	other	other	12520
+Donor2_RBCdepl_Parse	g192	True	True	other	reject	other	2
+Donor2_RBCdepl_Parse	g193	True	True	target	reject	target	42
+Donor2_RBCdepl_Parse	g194	True	True	target	target	target	2760
+Donor2_WB_D0_HIVE	g195	False	False	other			2
+Donor2_WB_D0_HIVE	g196	False	False	target			1
+Donor2_WB_D0_HIVE	g197	False	True	other		other	12
+Donor2_WB_D0_HIVE	g198	False	True	other		reject	2
+Donor2_WB_D0_HIVE	g199	False	True	target		target	66
+Donor2_WB_D0_HIVE	g200	True	False	other	other		167
+Donor2_WB_D0_HIVE	g201	True	False	target	target		19
+Donor2_WB_D0_HIVE	g202	True	True	other	other	other	1922
+Donor2_WB_D0_HIVE	g203	True	True	other	other	reject	3
+Donor2_WB_D0_HIVE	g204	True	True	target	target	target	2010
+Donor3_PBMC_10X3prime	g205	False	False	other			95
+Donor3_PBMC_10X3prime	g206	False	False	reject			26
+Donor3_PBMC_10X3prime	g207	False	False	target			15
+Donor3_PBMC_10X3prime	g208	False	True	other		other	2
+Donor3_PBMC_10X3prime	g209	False	True	reject		other	9
+Donor3_PBMC_10X3prime	g210	False	True	target		reject	2
+Donor3_PBMC_10X3prime	g211	False	True	target		target	3
+Donor3_PBMC_10X3prime	g212	True	False	other	other		5341
+Donor3_PBMC_10X3prime	g213	True	False	other	reject		10
+Donor3_PBMC_10X3prime	g214	True	False	reject	reject		16
+Donor3_PBMC_10X3prime	g215	True	True	other	other	other	710
+Donor3_PBMC_10X3prime	g216	True	True	other	reject	other	7
+Donor3_PBMC_10X3prime	g217	True	True	other	reject	reject	1
+Donor3_PBMC_10X3prime	g218	True	True	reject	reject	other	3
+Donor3_PBMC_10X3prime	g219	True	True	reject	reject	reject	5
+Donor3_PBMC_10X3prime	g220	True	True	target	target	target	1
+Donor3_PBMC_10Xfixed	g221	False	False	other			1
+Donor3_PBMC_10Xfixed	g222	False	False	reject			1
+Donor3_PBMC_10Xfixed	g223	False	False	target			14
+Donor3_PBMC_10Xfixed	g224	False	True	other		other	6
+Donor3_PBMC_10Xfixed	g225	False	True	other		reject	2
+Donor3_PBMC_10Xfixed	g226	False	True	reject		reject	13
+Donor3_PBMC_10Xfixed	g227	False	True	target		target	44
+Donor3_PBMC_10Xfixed	g228	True	False	other	other		1132
+Donor3_PBMC_10Xfixed	g229	True	False	reject	reject		2
+Donor3_PBMC_10Xfixed	g230	True	True	other	other	other	12473
+Donor3_PBMC_10Xfixed	g231	True	True	other	other	reject	2
+Donor3_PBMC_10Xfixed	g232	True	True	other	reject	other	3
+Donor3_PBMC_10Xfixed	g233	True	True	other	reject	reject	1
+Donor3_PBMC_10Xfixed	g234	True	True	reject	reject	other	14
+Donor3_PBMC_10Xfixed	g235	True	True	reject	reject	reject	186
+Donor3_PBMC_10Xfixed	g236	True	True	target	target	target	92
+Donor3_PBMC_Parse	g237	False	False	other			112
+Donor3_PBMC_Parse	g238	False	False	reject			778
+Donor3_PBMC_Parse	g239	False	False	target			235
+Donor3_PBMC_Parse	g240	False	True	other		other	607
+Donor3_PBMC_Parse	g241	False	True	other		reject	318
+Donor3_PBMC_Parse	g242	False	True	reject		reject	713
+Donor3_PBMC_Parse	g243	False	True	target		reject	4
+Donor3_PBMC_Parse	g244	False	True	target		target	254
+Donor3_PBMC_Parse	g245	True	False	other	other		4997
+Donor3_PBMC_Parse	g246	True	True	other	other	other	34559
+Donor3_PBMC_Parse	g247	True	True	other	reject	other	91
+Donor3_PBMC_Parse	g248	True	True	other	reject	reject	68
+Donor3_PBMC_Parse	g249	True	True	reject	reject	reject	46
+Donor3_PBMC_Parse	g250	True	True	target	reject	target	8
+Donor3_PBMC_Parse	g251	True	True	target	target	target	613
+Donor3_RBCdepl_10X3prime	g252	False	False	other			297
+Donor3_RBCdepl_10X3prime	g253	False	False	reject			12
+Donor3_RBCdepl_10X3prime	g254	False	False	target			15
+Donor3_RBCdepl_10X3prime	g255	False	True	other		other	21
+Donor3_RBCdepl_10X3prime	g256	False	True	reject		reject	5
+Donor3_RBCdepl_10X3prime	g257	False	True	target		target	2
+Donor3_RBCdepl_10X3prime	g258	True	False	other	other		2211
+Donor3_RBCdepl_10X3prime	g259	True	False	other	reject		1
+Donor3_RBCdepl_10X3prime	g260	True	False	reject	reject		3
+Donor3_RBCdepl_10X3prime	g261	True	True	other	other	other	598
+Donor3_RBCdepl_10X3prime	g262	True	True	other	other	reject	1
+Donor3_RBCdepl_10X3prime	g263	True	True	other	reject	reject	1
+Donor3_RBCdepl_10Xfixed	g264	False	False	other			5
+Donor3_RBCdepl_10Xfixed	g265	False	False	reject			71
+Donor3_RBCdepl_10Xfixed	g266	False	False	target			7
+Donor3_RBCdepl_10Xfixed	g267	False	True	other		other	426
+Donor3_RBCdepl_10Xfixed	g268	False	True	reject		other	35
+Donor3_RBCdepl_10Xfixed	g269	False	True	reject		reject	115
+Donor3_RBCdepl_10Xfixed	g270	False	True	target		reject	19
+Donor3_RBCdepl_10Xfixed	g271	False	True	target		target	638
+Donor3_RBCdepl_10Xfixed	g272	True	False	other	other		2978
+Donor3_RBCdepl_10Xfixed	g273	True	False	other	reject		5
+Donor3_RBCdepl_10Xfixed	g274	True	False	reject	reject		21
+Donor3_RBCdepl_10Xfixed	g275	True	False	target	target		26
+Donor3_RBCdepl_10Xfixed	g276	True	True	other	other	other	5176
+Donor3_RBCdepl_10Xfixed	g277	True	True	other	other	reject	10
+Donor3_RBCdepl_10Xfixed	g278	True	True	other	reject	other	7
+Donor3_RBCdepl_10Xfixed	g279	True	True	reject	reject	other	14
+Donor3_RBCdepl_10Xfixed	g280	True	True	reject	reject	reject	87
+Donor3_RBCdepl_10Xfixed	g281	True	True	target	reject	target	4
+Donor3_RBCdepl_10Xfixed	g282	True	True	target	target	target	8295
+Donor3_RBCdepl_Parse	g283	False	False	other			1094
+Donor3_RBCdepl_Parse	g284	False	False	target			2928
+Donor3_RBCdepl_Parse	g285	False	True	other		other	4684
+Donor3_RBCdepl_Parse	g286	False	True	target		reject	5
+Donor3_RBCdepl_Parse	g287	False	True	target		target	2363
+Donor3_RBCdepl_Parse	g288	True	True	other	other	other	6800
+Donor3_RBCdepl_Parse	g289	True	True	other	reject	other	4
+Donor3_RBCdepl_Parse	g290	True	True	target	target	target	220
+Donor3_WB_D0_HIVE	g291	False	False	other			9
+Donor3_WB_D0_HIVE	g292	False	True	other		other	48
+Donor3_WB_D0_HIVE	g293	False	True	target		target	78
+Donor3_WB_D0_HIVE	g294	True	False	other	other		214
+Donor3_WB_D0_HIVE	g295	True	False	target	target		14
+Donor3_WB_D0_HIVE	g296	True	True	other	other	other	1937
+Donor3_WB_D0_HIVE	g297	True	True	target	target	target	1273

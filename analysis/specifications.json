@@ -1,0 +1,38 @@
+{
+  "annotation/CT_SECONDARY.md": {
+    "sha256": "3493e2c97e3d6f3a2742011228eb2a1b4913be7985240cc8e826ba94263b5ae6",
+    "original_sha256": "3496b435473f30d81f612ec857e8f153e08d14c0fd09cbb995cd22ca0f533198"
+  },
+  "annotation/FILTERS.md": {
+    "sha256": "60b29a6d7ca6b11cc1b718f192f64ee9bc37bf9cac46daaf1b87dd74e5632aa9",
+    "original_sha256": "7c840d1499a9725a690354b2815702b30466a2ed1f6105e0663a8765635a2e2c"
+  },
+  "annotation/KAISER_AMENDMENT.md": {
+    "sha256": "9c5a618bec496b7ca2717429c4c5c139b5eb92806c136ef0ee254a3021eb54dd",
+    "original_sha256": "adbc32f8fc0a8462ac9b78d9d1db1d9ca7c7badff5c4d8830cee830545513dbe"
+  },
+  "annotation/KAISER_POOLED_EXPLORATORY.md": {
+    "sha256": "67fad00365d21884e6a60fcb2589cb562f0a466759f56e373c30d2c0c2080499",
+    "original_sha256": "67fad00365d21884e6a60fcb2589cb562f0a466759f56e373c30d2c0c2080499"
+  },
+  "annotation/LIU_AMENDMENT.md": {
+    "sha256": "e9ae94786245c69889d14c7defec8bfeefd641249aee91d2319faa82fbee3e86",
+    "original_sha256": "e9ae94786245c69889d14c7defec8bfeefd641249aee91d2319faa82fbee3e86"
+  },
+  "annotation/PROTOCOL.md": {
+    "sha256": "900c9120e789f1f1e279921c083bfffec755e0cd43fe08ba2205c89b1481bcd2",
+    "original_sha256": "cb3798f0693dfe04267259fa1568ef87816ef0aef3fb78ef8bbea9bb5e159566"
+  },
+  "benchmark/ANALYSIS_PROTOCOL.md": {
+    "sha256": "8c06c3b0d5d204d14bec11118b05309dc6a1b9cbbf6464e42d54db00dc485327",
+    "original_sha256": "6c1885549867ffc34b3efd4d35399c6b1d2d58a0df4769a49e68b95092bfcd6b"
+  },
+  "controls/PROTOCOL.md": {
+    "sha256": "ad463a95370b8674faedc3d8fb43104238ffa012fcdc5a24494b3fa532905af0",
+    "original_sha256": "d011578f3dead8950f2fae4e5fd52561e9038413ebdb08f8c0c7057531b37e92"
+  },
+  "quality/PROTOCOL.md": {
+    "sha256": "1e9cf22b075be9f4d54d354d8fdbf33922c8875ff777467b5e6755b24e88900b",
+    "original_sha256": "67d2f075d8bcc8f29a461027a62f7f27ac7505ddd8daf7bd410eba7ad9b7f185"
+  }
+}

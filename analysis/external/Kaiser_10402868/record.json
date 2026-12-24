@@ -1,0 +1,13 @@
+{
+  "files": [
+    {
+      "id": "2cc63381-0572-4276-b961-66770b685dfe",
+      "key": "sepsis_final.Rds",
+      "size": 9296266876,
+      "checksum": "md5:6eacff3bec03ead1702c31a36478448d",
+      "links": {
+        "self": "https://zenodo.org/api/records/10402868/files/sepsis_final.Rds/content"
+      }
+    }
+  ]
+}

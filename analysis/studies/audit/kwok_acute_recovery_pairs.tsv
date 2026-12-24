@@ -1,0 +1,10 @@
+patient_id	acute_id	recovery_id	acute_cells	recovery_cells	sex_match	age_match	acute_batch	recovery_batch
+S066	S066	S066_CONV	5548	6254	True	True	batchD	batchD
+S089	S089	S089_CONV	5884	6761	True	True	batchB	batchC
+S090	S090	S090_CONV	6373	5116	True	True	batchB	batchF
+S091	S091	S091_CONV	4867	5652	True	True	batchA	batchC
+S094	S094	S094_CONV	6765	5157	True	True	batchB	batchF
+S095	S095	S095_CONV	4867	5297	True	True	batchA	batchE
+S098	S098	S098_CONV	6014	5956	True	True	batchB	batchE
+S099	S099	S099_CONV	6054	6975	True	True	batchD	batchD
+S104	S104	S104_CONV	6144	5113	True	True	batchD	batchD

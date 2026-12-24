@@ -1,0 +1,76 @@
+Public studies, reference materials and methods
+Reference numbers match the article.
+
+[5] Kwok, A. J. et al. Neutrophils and emergency granulopoiesis drive immune suppression and an extreme response endotype during sepsis. Nat. Immunol. 24, 767–779 (2023). https://doi.org/10.1038/s41590-023-01490-5
+
+[9] Wigerblad, G. et al. Single-Cell Analysis Reveals the Range of Transcriptional States of Circulating Human Neutrophils. J. Immunol. 209, 772–782 (2022). https://doi.org/10.4049/jimmunol.2200154
+
+[10] Hatje, K. et al. Comparison of single-cell RNA-seq methods to enable transcriptome profiling of neutrophils in clinical samples. Cell Rep. Methods 5, 101173 (2025). https://doi.org/10.1016/j.crmeth.2025.101173
+
+[11] Aran, D. et al. Reference-based analysis of lung single-cell sequencing reveals a transitional profibrotic macrophage. Nat. Immunol. 20, 163–172 (2019). https://doi.org/10.1038/s41590-018-0276-y
+
+[12] Domínguez Conde, C. et al. Cross-tissue immune cell analysis reveals tissue-specific features in humans. Science 376, eabl5197 (2022). https://doi.org/10.1126/science.abl5197
+
+[15] Xie, X. et al. Single-cell transcriptomic landscape of human blood cells. Natl Sci. Rev. 8, nwaa180 (2021). https://doi.org/10.1093/nsr/nwaa180
+
+[16] Bashore, A. C. et al. High-Dimensional Single-Cell Multimodal Landscape of Human Carotid Atherosclerosis. Arterioscler. Thromb. Vasc. Biol. 44, 930–945 (2024). https://doi.org/10.1161/ATVBAHA.123.320524
+
+[17] Kaiser, R. et al. Peripheral priming induces plastic transcriptomic and proteomic responses in circulating neutrophils required for pathogen containment. Sci. Adv. 10, eadl1710 (2024). https://doi.org/10.1126/sciadv.adl1710
+
+[18] Liu, C. et al. Time-resolved systems immunology reveals a late juncture linked to fatal COVID-19. Cell 184, 1836–1857.e22 (2021). https://doi.org/10.1016/j.cell.2021.02.018
+
+[19] Stuart, T. et al. Comprehensive Integration of Single-Cell Data. Cell 177, 1888–1902.e21 (2019). https://doi.org/10.1016/j.cell.2019.05.031
+
+[20] Xu, C. et al. Probabilistic harmonization and annotation of single-cell transcriptomics data with deep generative models. Mol. Syst. Biol. 17, e9620 (2021). https://doi.org/10.15252/msb.20209620
+
+[21] Lotfollahi, M. et al. Mapping single-cell data to reference atlases by transfer learning. Nat. Biotechnol. 40, 121–130 (2022). https://doi.org/10.1038/s41587-021-01001-7
+
+[22] Ianevski, A., Giri, A. K. & Aittokallio, T. Fully-automated and ultra-fast cell-type identification using specific marker combinations from single-cell transcriptomic data. Nat. Commun. 13, 1246 (2022). https://doi.org/10.1038/s41467-022-28803-w
+
+[23] Tan, Y. & Cahan, P. SingleCellNet: A Computational Tool to Classify Single Cell RNA-Seq Data Across Platforms and Across Species. Cell Syst. 9, 207–213.e2 (2019). https://doi.org/10.1016/j.cels.2019.06.004
+
+[24] Sinha, S. et al. Dexamethasone modulates immature neutrophils and interferon programming in severe COVID-19. Nat. Med. 28, 201–211 (2022). https://doi.org/10.1038/s41591-021-01576-3
+
+[25] Sinha, S. et al. Dexamethasone modulates immature neutrophils and interferon programming in severe COVID-19. Figshare, version 14 (2022). https://doi.org/10.6084/m9.figshare.14330795.v14
+
+[38] Mulè, M. P., Martins, A. J. & Tsang, J. S. Normalizing and denoising protein expression data from droplet-based single cell profiling. Nat. Commun. 13, 2099 (2022). https://doi.org/10.1038/s41467-022-29356-8
+
+[41] Hatje, K. & Bell, E. Comparison of Fixed Single Cell RNA-seq Methods to Enable Transcriptome Profiling of Neutrophils in Clinical Samples. Zenodo https://doi.org/10.5281/zenodo.15373124 (2025).
+
+[42] Kwok, A. J. et al. Neutrophil and emergency granulopoietic drivers of sepsis immune suppression and an extreme response to infection. Zenodo https://doi.org/10.5281/zenodo.7924238 (2023).
+
+[43] Zhu, P. & Cheng, T. Single-cell Transcriptomic Landscape of Human Blood Cells. Gene Expression Omnibus GSE149938 (2020). https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE149938
+
+[44] NCBI Gene Expression Omnibus. High-Dimensional Single-Cell Multimodal Landscape of Human Carotid Atherosclerosis. Gene Expression Omnibus GSE253904 (2024). https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253904
+
+[45] Wigerblad, G. et al. Single-Cell Analysis Reveals the Range of Transcriptional States of Circulating Human Neutrophils. Gene Expression Omnibus GSE188288 (2022). https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE188288
+
+[46] Joppich, M. et al. Peripheral priming induces plastic transcriptomic and proteomic responses in circulating neutrophils required for pathogen containment. Zenodo (2023). https://doi.org/10.5281/zenodo.10402868
+
+[47] Stoeckius, M. et al. Cell Hashing with barcoded antibodies enables multiplexing and doublet detection for single cell genomics. Genome Biol. 19, 224 (2018). https://doi.org/10.1186/s13059-018-1603-1
+
+[48] Wolf, F. A., Angerer, P. & Theis, F. J. SCANPY: large-scale single-cell gene expression data analysis. Genome Biol. 19, 15 (2018). https://doi.org/10.1186/s13059-017-1382-0
+
+[49] Martens, J. H. A. & Stunnenberg, H. G. BLUEPRINT: mapping human blood cell epigenomes. Haematologica 98, 1487–1489 (2013). https://doi.org/10.3324/haematol.2013.094243
+
+[50] ENCODE Project Consortium. An integrated encyclopedia of DNA elements in the human genome. Nature 489, 57–74 (2012). https://doi.org/10.1038/nature11247
+
+[51] Traag, V. A., Waltman, L. & van Eck, N. J. From Louvain to Leiden: guaranteeing well-connected communities. Sci. Rep. 9, 5233 (2019). https://doi.org/10.1038/s41598-019-41695-z
+
+[52] Germain, P.-L., Lun, A., Garcia Meixide, C., Macnair, W. & Robinson, M. D. Doublet identification in single-cell sequencing data using scDblFinder. F1000Res. 10, 979 (2022). https://doi.org/10.12688/f1000research.73600.2
+
+[53] Lun, A. T. L. et al. EmptyDrops: distinguishing cells from empty droplets in droplet-based single-cell RNA sequencing data. Genome Biol. 20, 63 (2019). https://doi.org/10.1186/s13059-019-1662-y
+
+[54] Young, M. D. & Behjati, S. SoupX removes ambient RNA contamination from droplet-based single-cell RNA sequencing data. GigaScience 9, giaa151 (2020). https://doi.org/10.1093/gigascience/giaa151
+
+[55] Holm, S. A Simple Sequentially Rejective Multiple Test Procedure. Scand. J. Stat. 6, 65–70 (1979). https://www.jstor.org/stable/4615733
+
+[56] Liu, C. et al. Time-resolved Systems Immunology Reveals a Late Juncture Linked to Fatal COVID-19. Gene Expression Omnibus GSE161918 (2021). https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE161918
+
+[57] Lattanzi, C. et al. Uncovering common transcriptional features shared by mature peripheral blood PMN-MDSCs and tumor-infiltrating neutrophils in humans. Oncoimmunology 14, 2521396 (2025). https://doi.org/10.1080/2162402x.2025.2521396
+
+[58] Zilionis, R. et al. Single-Cell Transcriptomics of Human and Mouse Lung Cancers Reveals Conserved Myeloid Populations across Individuals and Species. Immunity 50, 1317–1334.e10 (2019). https://doi.org/10.1016/j.immuni.2019.03.009
+
+[59] Lattanzi, C. et al. Uncovering common transcriptional features shared by mature PMN-MDSCs and tumor-associated neutrophils in humans. Gene Expression Omnibus GSE293018 (2025). https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE293018
+
+[60] Zilionis, R. et al. Single cell transcriptomics of human and mouse lung cancers reveals conserved myeloid populations across individuals and species. Gene Expression Omnibus GSE127465 (2019). https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE127465
