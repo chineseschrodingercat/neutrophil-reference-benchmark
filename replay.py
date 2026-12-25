@@ -293,6 +293,7 @@ def retention_checks():
 def verify_retention_strata(hatje, abc):
     """Include platelets in Hatje source counts but not in the flow comparison."""
     strata = tsv(DIR / "strata.tsv.gz")
+    unpruned_retention(hatje, strata)
     h = strata[strata.cohort == "Hatje"]
     kept = h[(h.gene_floor >= 100) & (h.gene_ceiling <= 2500) & (h.mt_lt10 == 1)]
     for key, frame in [("cells", h), ("cells_retained", kept), ("mt_ge10", h[h.mt_lt10 == 0])]:
@@ -306,28 +307,82 @@ def verify_retention_strata(hatje, abc):
         check(counts, abc[key], key)
 
 
-def flow_reference_sensitivity():
-    """Use the two reported flow values for donor 2, holding the RNA estimates fixed."""
+def unpruned_retention(hatje, strata=None):
+    """Hold the source SingleR calls fixed. The input here includes Hatje platelets."""
+    expected = tsv(BASE / "data/controls/SingleR_retention.tsv")
+    keys = ["study", "group"]
+    ref = expected.set_index(keys).sort_index()
+    assert len(ref) == 5 and ref.index.is_unique
+    qc = tsv(BASE / "figure_inputs/sources/QC_by_sample.tsv")
+    q = qc[qc.dataset.isin(["kwok", "hatje"])].copy()
+    q["study"] = q.dataset.str.capitalize()
+    q["group"] = q["sample"].map(hatje.technology)
+    q.loc[q.study == "Kwok", "group"] = "whole_blood"
+    assert q.group.notna().all() and not q.duplicated(["study", "sample"]).any()
+    totals = q.groupby(keys).agg(
+        samples=("sample", "size"), cells=("provided", "sum"), retained=("alternative_QC", "sum")
+    )
+    assert totals.index.equals(ref.index)
+    for k in totals:
+        check(totals[k], ref[k], k)
+    assert (ref.retained_other <= ref.source_other).all()
+    assert (ref.retained_other <= ref.retained).all()
+    check(100 * ref.retained_other / ref.source_other, ref.retained_other_pct, "retention")
+
+    if strata is not None:
+        a = strata[strata.cohort.isin(["Kwok", "Hatje"])].copy()
+        assert a.SingleR_raw.isin([0, 1]).all()
+        a["study"] = a.cohort
+        a = a.merge(q[["study", "sample", "group"]], on=["study", "sample"],
+                    how="left", validate="many_to_one")
+        assert a.group.notna().all()
+        other = a.SingleR_raw == 0
+        keep = (a.gene_floor >= 100) & (a.gene_ceiling <= 2500) & (a.mt_lt10 == 1)
+        a["retained"] = a["count"].where(keep, 0)
+        a["source_other"] = a["count"].where(other, 0)
+        a["retained_other"] = a["count"].where(keep & other, 0)
+        result = a.groupby(keys).agg(
+            samples=("sample", "nunique"), cells=("count", "sum"), retained=("retained", "sum"),
+            source_other=("source_other", "sum"), retained_other=("retained_other", "sum")
+        )
+        result["retained_other_pct"] = 100 * result.retained_other / result.source_other
+        assert result.index.equals(ref.index)
+        for k in result:
+            check(result[k], ref[k], k)
+        export(result.reset_index(), "singleR_retention")
+        print("Reconstructed retention for unpruned source calls from all Kwok and Hatje cells")
+    else:
+        export(expected, "singleR_retention")
+        print("Checked pooled unpruned retention against sample totals; --full also uses joint counts")
+
+
+def flow_donor_exclusion():
+    """Keep recorded medians fixed and omit all preparations of donor 2 together."""
     flow = tsv(BASE / "data/controls/tool_Hatje.tsv")
-    x = flow[flow.domain == "alt"]
-    donor2 = x.donor == "Donor2"
-    assert len(x) == 12 and donor2.sum() == 3 and (x.loc[donor2, "flow_pct"] == 36.4).all()
-    alarm = (x.estimate_pct - x.source_pct).abs() > 5
+    flow = flow[flow.domain == "alt"]
+    donor2 = flow.donor == "Donor2"
+    assert donor2.sum() == 3 and (flow.loc[donor2, "flow_pct"] == 36.4).all()
     rows = []
-    for value in [36.4, 13.1]:
-        reference = x.flow_pct.mask(donor2, value)
-        change = (x.estimate_pct - reference).abs() - (x.source_pct - reference).abs()
+    for exclude, frame in [(False, flow), (True, flow.loc[~donor2])]:
+        flag = (frame.estimate_pct - frame.source_pct).abs() > 5
+        delta = (frame.estimate_pct - frame.flow_pct).abs() - (frame.source_pct - frame.flow_pct).abs()
         rows.append({
-            "donor2_flow_pct": value,
-            "flags": alarm.sum(),
-            "flagged_worse_gt5": (alarm & (change > 5)).sum(),
-            "flagged_improved": (alarm & (change < 0)).sum(),
-            "unflagged_worse_gt0": (~alarm & (change > 0)).sum(),
+            "exclude_donor2": exclude,
+            "donors": frame.donor.nunique(),
+            "preparations": len(frame),
+            "flags": flag.sum(),
+            "flagged_worse_gt5": (flag & (delta > 5)).sum(),
+            "flagged_improved": (flag & (delta < 0)).sum(),
+            "unflagged_worse_gt0": (~flag & (delta > 0)).sum(),
         })
     result = pd.DataFrame(rows)
-    check(result.flagged_improved, [2, 1], "Hatje reference sensitivity")
-    check(result.flagged_worse_gt5, [3, 4], "Hatje flagged changes")
-    export(result, "hatje_flow_reference")
+    check(result.donors, [6, 5], "independent Hatje donors")
+    check(result.preparations, [12, 9], "Hatje preparations")
+    check(result["flags"], [5, 3], "RNA warnings")
+    check(result.flagged_worse_gt5, [3, 2], "flagged error increases over five points")
+    check(result.flagged_improved, [2, 1], "flagged improvements")
+    check(result.unflagged_worse_gt0, [5, 4], "unflagged error increases")
+    export(result, "hatje_flow_exclusion")
 
 
 def verify_panels():
@@ -377,7 +432,7 @@ def run():
     diagnostics()
     verify_panels()
     hatje, abc = retention_checks()
-    flow_reference_sensitivity()
+    flow_donor_exclusion()
     summary = dict(tests=7, figures=args.figures, joint_counts=full)
     if full:
         data, units = signature_table()
@@ -396,6 +451,7 @@ def run():
         )
     else:
         print("Joint counts are separate. For sample and method checks, see README.md.")
+        unpruned_retention(hatje)
     if args.figures:
         render_figures()
     DEST.mkdir(parents=True, exist_ok=True)

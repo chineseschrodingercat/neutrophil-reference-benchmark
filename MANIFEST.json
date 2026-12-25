@@ -123,7 +123,7 @@
     "data/controls/tool_Hatje.tsv": "cdf26b9fc775b6d5a39129efff2d07ba67a2402b98d0f7fdb723decae49bbc3e",
     "data/controls/tool_Kwok.tsv": "869b3512d7ba0d112ff77922cb61b81dbbb9f0cdfecc2abe5f03ced83febdb4a",
     "data/controls/tool_pairs.tsv": "f03a6a6aa136eac5f9363e767b4b51764de5810d2ef3261b1cd59a21bdb1725e",
-    "DATA_GUIDE.md": "49e1af157047ab1185853e64e6a3544a38c87f7b28579c919764b5fc8bab7b5b",
+    "DATA_GUIDE.md": "c0958e09616861ad4839acd4c1e7aecce6f4c5b7e761acca8496b4f66b07a7bd",
     "environment/annotation/environment_python.json": "174d65f6241ab5f2ccaa01009d53e5efc4ebf80b2226c2f42ddf4a922713bb4a",
     "environment/input_hashes.tsv": "2afb63603cf584539c893b002d759cae3ff455fe064f2bdb9bab64276264b8e8",
     "environment/models/hvg_selection.tsv": "3a9390cf3e243cc803555c4579d3e373206c4711300d25b89264f144ed0441e0",
@@ -167,8 +167,8 @@
     "FULL_ANALYSIS.md": "44359965a6b709208d22cf5bc4df51ede0cdc221106005aa6e8c31b9793cb765",
     "LICENSE": "79b313bdf731dea58e48db1243b63913b632a9277f6f32a2f55f8801efeace9b",
     "MODEL_CARD.md": "e2671526f5460e890559fc6d45e6b924d2c2bb6d4f7197c320214a312b9f6271",
-    "README.md": "0d07478231c86898a4fd32f344944ae69a08652e35f4d3408d72f4606bed9cc8",
-    "replay.py": "3992ef31b3aae855a02720d42a72682fdac9a53826507c4a4c2201bb472bc684",
+    "README.md": "a8742ccaae6adc7e209d1602a4724b7fbccc72b75dfa41a17c151ce06627f10c",
+    "replay.py": "30b38f9aa6bd22b81d8950f704853db29447046f4fcb5e499eb8ab5767db42fa",
     "replay_metrics.py": "bc804124d8453ae1825b49290caefc0b842d49e3165e2384233ead21cf22d3ef",
     "reproduce_figures.py": "4d1a1ef74a438dbd7892da241e756910b9e12432e2909408b38d69800596d049",
     "reproduce_statistics.py": "e579a55f058e5aa18269a36e64d20afd53a36baba7b7847683e8e95c0f9f91f5",
@@ -182,6 +182,7 @@
     "tool/README.md": "d814c8243e42776de5acf266c2d1aabe45d879e11ad66c96ce7ed70e4726d3e1",
     "tool/test_audit.py": "da6ad5301683b47545c1d20f365d52d0bfe9763b535ece07d9da84cc054270bf",
     "tools/prepare_workspace.py": "d8b09a716b934c1d4268808793a503351e36508990ecfa7abf10a024849430f5",
-    "tools/verify_release.py": "ce16bc6e62526cfa29528e4afc74e8654c94ad71f5108c299a1984a4e624101c"
+    "tools/verify_release.py": "ce16bc6e62526cfa29528e4afc74e8654c94ad71f5108c299a1984a4e624101c",
+    "data/controls/SingleR_retention.tsv": "12ab806d2297b72744fb6197555bf6390796dde91fca86560f64f44d6a4c9e2f"
   }
 }
