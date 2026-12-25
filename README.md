@@ -34,6 +34,8 @@ The script checks the example outputs, the seven Holm-adjusted paired tests and 
 
 The additional sample-level checks use the joint counts in **Supplementary Software 1**. In the extracted software directory, run `python replay.py --full --figures`. This verifies 9,405 sample comparisons and 482,760 rows from the fixed-label filter grid. To use the repository scripts with the extracted tables, set `BENCHMARK_DATA` to the absolute path of the supplement's `data` directory. The summary calculations use saved calls. Training and inference from expression matrices have separate requirements.
 
+The default run also checks the 21 Hatje preparations against the source RNA labels and verifies ABC retention from the physical sorts. The results in results/metrics/abc_retention.tsv cover the 14 sorting partitions. The file results/metrics/hatje_flow_reference.tsv shows how the two reported values for donor 2 affect the five-point warning. The main analysis uses the notebook value (36.4%). The sensitivity analysis uses the value in Supplementary Table S3 of the source study (13.1%). Both use non-platelet denominators for flow comparisons. The separate RNA-label retention table includes platelets.
+
 ## Analysis guide
 
 | Question | Code and inputs |

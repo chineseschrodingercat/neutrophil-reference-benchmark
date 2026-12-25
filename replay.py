@@ -233,6 +233,103 @@ def other_controls(z):
     print("Score decomposition, destinations, sorted-cell errors and MT inventory checked")
 
 
+def retention_checks():
+    """Compare source RNA labels and physical sorts with the sample-level QC counts."""
+    inputs = BASE / "figure_inputs/sources"
+    qc = tsv(inputs / "QC_by_sample.tsv")
+    labels = tsv(inputs / "hatje_source_label_QC_decomposition.tsv")
+    labels = labels[labels.domain == "alternative_QC"].set_index("sample").sort_index()
+    v = tsv(BASE / "data/controls/Hatje_retention.tsv").set_index("sample").sort_index()
+    h = qc[qc.dataset == "hatje"].set_index("sample").sort_index()
+    assert len(v) == 21 and v.index.is_unique
+    assert v.index.equals(labels.index) and v.index.equals(h.index)
+    for key in [
+        "donor", "technology", "tissue", "source_neutrophils", "source_other",
+        "source_neutrophils_retained", "source_other_retained",
+    ]:
+        check(v[key], labels[key], key)
+    check(v.cells, h.provided, "Hatje input")
+    check(v.cells_retained, h.alternative_QC, "Hatje retained")
+    check(v.mt_ge10, h.relaxed_fail_mito_ge10, "mitochondrial exclusion")
+    check(v.cells, v.source_neutrophils + v.source_other, "Hatje labels")
+    check(v.cells_retained, v.source_neutrophils_retained + v.source_other_retained, "retained labels")
+    for key, numerator, denominator in [
+        ("retained_pct", "cells_retained", "cells"),
+        ("mt_ge10_pct", "mt_ge10", "cells"),
+        ("neutrophil_retention_pct", "source_neutrophils_retained", "source_neutrophils"),
+        ("other_retention_pct", "source_other_retained", "source_other"),
+    ]:
+        check(100 * v[numerator] / v[denominator], v[key], key)
+    pooled = v.groupby("technology")[["source_other", "source_other_retained"]].sum()
+    pct = (100 * pooled.source_other_retained / pooled.source_other).round(2)
+    assert pct.to_dict() == {"10X3prime": 14.95, "10Xfixed": 87.24, "HIVE": 89.17, "Parse": 88.94}
+
+    # The same sort is reported once per method. Count each partition only once.
+    raw = tsv(inputs / "abc_by_donor_subtype.tsv")
+    raw = raw[raw.domain == "alternative_QC"]
+    keys = ["sample", "subtype", "physical_truth"]
+    assert raw.groupby(keys)[["provided", "qc"]].nunique().eq(1).all().all()
+    sorts = raw.drop_duplicates(keys)
+    a = qc[qc.dataset == "abc"].set_index("sample").sort_index()
+    totals = sorts.groupby("sample")[["provided", "qc"]].sum()
+    assert totals.index.equals(a.index)
+    check(totals.provided, a.provided, "ABC input")
+    check(totals.qc, a.alternative_QC, "ABC retained")
+    assert (a.relaxed_fail_genes_lt100 == 0).all()
+    check(a.provided - a.alternative_QC, a.relaxed_fail_genes_gt2500, "ABC upper gene limit")
+    labelled = sorts[sorts.physical_truth.isin(["positive", "negative"])]
+    negative = labelled[labelled.physical_truth == "negative"]
+    mono = negative[negative.subtype.isin(["claM", "interM", "nonM"])]
+    mature = labelled[labelled.physical_truth == "positive"]
+    for subset, expected in [(negative, (2008, 1380)), (mono, (471, 59)), (mature, (103, 95))]:
+        assert tuple(subset[["provided", "qc"]].sum()) == expected
+    by_sort = labelled.groupby(["sample", "physical_truth"])[["provided", "qc"]].sum()
+    assert len(by_sort) == 14
+    export(by_sort.reset_index(), "abc_retention")
+    print("Checked 21 Hatje preparations and 14 ABC sorting partitions")
+    return v, by_sort
+
+
+def verify_retention_strata(hatje, abc):
+    """Include platelets in Hatje source counts but not in the flow comparison."""
+    strata = tsv(DIR / "strata.tsv.gz")
+    h = strata[strata.cohort == "Hatje"]
+    kept = h[(h.gene_floor >= 100) & (h.gene_ceiling <= 2500) & (h.mt_lt10 == 1)]
+    for key, frame in [("cells", h), ("cells_retained", kept), ("mt_ge10", h[h.mt_lt10 == 0])]:
+        counts = frame.groupby("sample")["count"].sum()
+        check(counts.reindex(hatje.index, fill_value=0), hatje[key], key)
+    a = strata[(strata.cohort == "Abc") & strata.reference.isin(["positive", "negative"])]
+    assert (a.mt_lt10 == -1).all() and (a.gene_floor >= 100).all()
+    for key, frame in [("provided", a), ("qc", a[a.gene_ceiling <= 2500])]:
+        counts = frame.groupby(["sample", "reference"])["count"].sum()
+        assert counts.index.equals(abc.index)
+        check(counts, abc[key], key)
+
+
+def flow_reference_sensitivity():
+    """Use the two reported flow values for donor 2, holding the RNA estimates fixed."""
+    flow = tsv(BASE / "data/controls/tool_Hatje.tsv")
+    x = flow[flow.domain == "alt"]
+    donor2 = x.donor == "Donor2"
+    assert len(x) == 12 and donor2.sum() == 3 and (x.loc[donor2, "flow_pct"] == 36.4).all()
+    alarm = (x.estimate_pct - x.source_pct).abs() > 5
+    rows = []
+    for value in [36.4, 13.1]:
+        reference = x.flow_pct.mask(donor2, value)
+        change = (x.estimate_pct - reference).abs() - (x.source_pct - reference).abs()
+        rows.append({
+            "donor2_flow_pct": value,
+            "flags": alarm.sum(),
+            "flagged_worse_gt5": (alarm & (change > 5)).sum(),
+            "flagged_improved": (alarm & (change < 0)).sum(),
+            "unflagged_worse_gt0": (~alarm & (change > 0)).sum(),
+        })
+    result = pd.DataFrame(rows)
+    check(result.flagged_improved, [2, 1], "Hatje reference sensitivity")
+    check(result.flagged_worse_gt5, [3, 4], "Hatje flagged changes")
+    export(result, "hatje_flow_reference")
+
+
 def verify_panels():
     cmd("reproduce_statistics.py")
     for name in ["statistical_annotations.tsv", "statistical_annotation_unit_differences.tsv"]:
@@ -279,6 +376,8 @@ def run():
         )
     diagnostics()
     verify_panels()
+    hatje, abc = retention_checks()
+    flow_reference_sensitivity()
     summary = dict(tests=7, figures=args.figures, joint_counts=full)
     if full:
         data, units = signature_table()
@@ -286,6 +385,7 @@ def run():
         rows = grid(data)
         metric_test(tests)
         other_controls(data)
+        verify_retention_strata(hatje, abc)
         summary.update(
             input_cells=int(units.input_cells.sum()),
             analysis_cells=int(units.analysis_cells.sum()),

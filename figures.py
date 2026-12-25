@@ -670,7 +670,7 @@ def fig4():
     a.set_ylim(-43, 5)
     a.set_yticks([-40, -30, -20, -10, 0])
     a.set_xlabel("Patient ID")
-    a.set_ylabel("Recovery − acute\n(percentage points)")
+    a.set_ylabel("Convalescent − acute\n(percentage points)")
     style(a, "A", "Nine patient pairs")
     key(a, method_handles(), locs=("lower left", "lower right"), ncol=2, fontsize=8.1)
     source(
@@ -746,7 +746,7 @@ def fig4():
     c.set_xlim(-0.12, 2.12)
     c.set_ylim(-33, 16)
     c.set_yticks([-30, -20, -10, 0, 10])
-    c.set_ylabel("Recovery − acute\n(percentage points)")
+    c.set_ylabel("Convalescent − acute\n(percentage points)")
     style(c, "C", "Same method, fixed QC choices")
     significance(c, 1, 2, 3.6, 0.8, "Figure4_C__alternative_vs_frozen")
     batch_handles = [
@@ -938,7 +938,7 @@ def add_patient(e, f, ids):
     e.set_ylim(min(-10, before.min() - 4), 42)
     e.set_yticks([-10, 0, 10, 20, 30])
     e.set_xlabel("Patient ID")
-    e.set_ylabel("Recovery estimate minus\nsource upper bound (pp)")
+    e.set_ylabel("Convalescent estimate minus\nsource upper bound (pp)")
     style(e, "E", "")
     key(
         e,
@@ -973,7 +973,7 @@ def add_patient(e, f, ids):
     f.set_ylim(-34, 15)
     f.set_yticks([-30, -20, -10, 0, 10])
     f.set_xticks(range(6), ["None", "25", "20", "15", "10", "5"])
-    f.set_ylabel("Recovery − acute (pp)")
+    f.set_ylabel("Convalescent − acute (pp)")
     f.set_xlabel("Mitochondrial limit (%)")
     style(f, "F", "")
     key(
